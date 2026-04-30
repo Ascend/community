@@ -53,6 +53,9 @@ repositories:
   - gitcode_id: xiao-qing123
   - gitcode_id: ella07
   - gitcode_id: hw-zhoutianyang
+  - gitcode_id: Dawn952
+  - gitcode_id: zhaokerui
+  - gitcode_id: stanzzzzz
   branch_configs:
   - branch:
     - master
