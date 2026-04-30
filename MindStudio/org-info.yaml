@@ -141,9 +141,12 @@ sigs:
       - gitcode_id: Martin_M
         name: 毛晨
         email: maochen7@huawei.com
-      - gitcode_id: justice1717
-        name: 郑义
-        email: zhengyi50@huawei.com
+      - gitcode_id: kun_8
+        name: 贺坤坤
+        email: hekunkun@huawei.com
+      - gitcode_id: wangchao285
+        name: 王朝
+        email: wangchao285@huawei.com
   - sig_name: sig-msmodelslim
     maintainers:
       - gitcode_id: panyj1993
