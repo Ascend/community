@@ -353,11 +353,10 @@ repositories:
     - gitcode_id: chengpeng25
     - gitcode_id: daifu1234567
     - gitcode_id: liangsongwei
-    - gitcode_id: yuhaiyan
-    - gitcode_id: AACAES
     - gitcode_id: adrian07110
     - gitcode_id: renyujin
     - gitcode_id: TonyYA
+    - gitcode_id: sunyu-xuan
 - repo:
   - Ascend/op-plugin
   committers:
@@ -373,6 +372,7 @@ repositories:
   - gitcode_id: zichun_ye
   - gitcode_id: adrian07110
   - gitcode_id: chuboning
+  - gitcode_id: yang-binrong
   reviewers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liwei386
@@ -398,9 +398,10 @@ repositories:
   - gitcode_id: songkai111
   - gitcode_id: zichun_ye
   - gitcode_id: adrian07110
-  - gitcode_id: yuhaiyan
-  - gitcode_id: AACAES
   - gitcode_id: TonyYA
+  - gitcode_id: yang-binrong
+  - gitcode_id: shen_weiling
+  - gitcode_id: sunyu-xuan
   entry_configs:
   - path:
     - docs
@@ -417,6 +418,7 @@ repositories:
     - gitcode_id: zichun_ye
     - gitcode_id: adrian07110
     - gitcode_id: chuboning
+    - gitcode_id: yang-binrong
     reviewers:
     - gitcode_id: lee_jihae
     - gitcode_id: LQ1206
