@@ -23,6 +23,7 @@ repositories:
   - gitcode_id: rusyaev-roman
   - gitcode_id: tarvlad
   - gitcode_id: dainbow
+  - gitcode_id: Zackc
   reviewers:
   - gitcode_id: ccdedreams
   - gitcode_id: HaiLijuan
@@ -39,6 +40,7 @@ repositories:
   - gitcode_id: tarvlad
   - gitcode_id: dainbow
   - gitcode_id: blueyi
+  - gitcode_id: Zackc
   entry_configs: []
 - repo:
   - Ascend/triton-ascend
@@ -56,6 +58,7 @@ repositories:
   - gitcode_id: zhucehw
   - gitcode_id: HinPeng
   - gitcode_id: candyhong
+  - gitcode_id: Zackc
   reviewers:
   - gitcode_id: ccdedreams
   - gitcode_id: HaiLijuan
@@ -85,6 +88,7 @@ repositories:
   - gitcode_id: tarvlad
   - gitcode_id: weizhan4
   - gitcode_id: HinPeng
+  - gitcode_id: Zackc
   entry_configs: []
 - repo:
   - Ascend/llvm-project
