@@ -288,6 +288,7 @@ repositories:
     - gitcode_id: gitcode-chenjiao
   - path:
     - test
+    - test_upstream
     committers:
     - gitcode_id: li_jing_hw
     - gitcode_id: liwei386
