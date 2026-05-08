@@ -24,4 +24,4 @@ committers:
     email: xuhang19@huawei.com
 repositories:
   - repo:
-      - release-management
+      - Ascend/release-management
