@@ -23,6 +23,7 @@ repositories:
   - gitcode_id: wydewy
   - gitcode_id: majunwang_huawei
   - gitcode_id: FngSeven
+  - gitcode_id: hjj12345678_
   reviewers:  &recsdk_reviewers
   - gitcode_id: zxorange_321
   - gitcode_id: tanfeng_cc
@@ -166,3 +167,4 @@ repositories:
     branch_keeper:                    #branch_keeper指仓库某个分支的版本经理角色，此角色有权限对PR评论/merge，打上keeper_approved标签
     - gitcode_id: chenyuanming008
     - gitcode_id: xiangjie10
+
