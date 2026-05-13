@@ -41,7 +41,21 @@ repositories:
   - gitcode_id: dainbow
   - gitcode_id: blueyi
   - gitcode_id: Zackc
-  entry_configs: []
+  entry_configs:
+  - path:  
+    - docs
+    committers: 
+    - gitcode_id: wuying211
+    - gitcode_id: huchengbei
+    - gitcode_id: tanshengshun
+    - gitcode_id: ccdedreams
+    - gitcode_id: blueyi       
+    reviewers: 
+    - gitcode_id: wuying211
+    - gitcode_id: huchengbei
+    - gitcode_id: tanshengshun
+    - gitcode_id: ccdedreams
+    - gitcode_id: blueyi       
 - repo:
   - Ascend/triton-ascend
   committers:
