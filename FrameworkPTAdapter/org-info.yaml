@@ -9,16 +9,12 @@ tc_members:
     email: chuhaotian2@huawei.com
   - gitcode_id: dilililiwhy
     email: why.wuhuanyu@huawei.com
-  - gitcode_id: shaoyf
-    email: shaoyifan1@huawei.com
 
 sigs:
   - sig_name: pytorch
     maintainers: 
       - gitcode_id: liwei386
         email: liwei386@huawei.com
-      - gitcode_id: shaoyf
-        email: shaoyifan1@huawei.com
       - gitcode_id: htchu
         email: chuhaotian2@huawei.com
       - gitcode_id: dilililiwhy

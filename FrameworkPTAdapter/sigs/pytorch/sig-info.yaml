@@ -11,7 +11,7 @@ repositories:
   committers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liwei386
-  - gitcode_id: shaoyf
+  - gitcode_id: liangsongwei
   - gitcode_id: zqwenn
   - gitcode_id: dilililiwhy
   - gitcode_id: guoqi1024
@@ -30,7 +30,7 @@ repositories:
   reviewers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liwei386
-  - gitcode_id: shaoyf
+  - gitcode_id: liangsongwei
   - gitcode_id: zqwenn
   - gitcode_id: dilililiwhy
   - gitcode_id: guoqi1024
@@ -50,7 +50,6 @@ repositories:
   - gitcode_id: huangyunlong2022
   - gitcode_id: chengpeng25
   - gitcode_id: daifu1234567
-  - gitcode_id: liangsongwei
   - gitcode_id: adrian07110
   - gitcode_id: renyujin
   - gitcode_id: huangjingwei
@@ -68,7 +67,7 @@ repositories:
     - gitcode_id: adrian07110
     - gitcode_id: li_jing_hw
     - gitcode_id: liwei386
-    - gitcode_id: shaoyf
+    - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy
     - gitcode_id: guoqi1024
@@ -88,7 +87,7 @@ repositories:
     - gitcode_id: weizhan4
     - gitcode_id: li_jing_hw
     - gitcode_id: liwei386
-    - gitcode_id: shaoyf
+    - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy
     - gitcode_id: guoqi1024
@@ -107,7 +106,6 @@ repositories:
     - gitcode_id: crazyDannyBoy
     - gitcode_id: chengpeng25
     - gitcode_id: daifu1234567
-    - gitcode_id: liangsongwei
     - gitcode_id: adrian07110
     - gitcode_id: renyujin
     - gitcode_id: TonyYA
@@ -119,7 +117,7 @@ repositories:
     - gitcode_id: wjlflyer
     - gitcode_id: li_jing_hw
     - gitcode_id: liwei386
-    - gitcode_id: shaoyf
+    - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy
     - gitcode_id: guoqi1024
@@ -140,7 +138,7 @@ repositories:
     - gitcode_id: huangjingwei
     - gitcode_id: li_jing_hw
     - gitcode_id: liwei386
-    - gitcode_id: shaoyf
+    - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy
     - gitcode_id: guoqi1024
@@ -158,7 +156,6 @@ repositories:
     - gitcode_id: huangyunlong2022
     - gitcode_id: chengpeng25
     - gitcode_id: daifu1234567
-    - gitcode_id: liangsongwei
     - gitcode_id: adrian07110
     - gitcode_id: renyujin
   - path:
@@ -166,7 +163,7 @@ repositories:
     committers:
     - gitcode_id: li_jing_hw
     - gitcode_id: liwei386
-    - gitcode_id: shaoyf
+    - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy
     - gitcode_id: guoqi1024
@@ -182,14 +179,13 @@ repositories:
     - gitcode_id: renyujin
     reviewers:
     - gitcode_id: daifu1234567
-    - gitcode_id: liangsongwei
     - gitcode_id: liangchenghui
     - gitcode_id: probiotics_53
     - gitcode_id: ffmh
     - gitcode_id: wanglijun55
     - gitcode_id: li_jing_hw
     - gitcode_id: liwei386
-    - gitcode_id: shaoyf
+    - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy
     - gitcode_id: guoqi1024
@@ -215,7 +211,7 @@ repositories:
     - gitcode_id: wangchao285
     - gitcode_id: li_jing_hw
     - gitcode_id: liwei386
-    - gitcode_id: shaoyf
+    - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy
     - gitcode_id: guoqi1024
@@ -233,7 +229,7 @@ repositories:
     - gitcode_id: wangchao285
     - gitcode_id: li_jing_hw
     - gitcode_id: liwei386
-    - gitcode_id: shaoyf
+    - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy
     - gitcode_id: guoqi1024
@@ -251,7 +247,6 @@ repositories:
     - gitcode_id: huangyunlong2022
     - gitcode_id: chengpeng25
     - gitcode_id: daifu1234567
-    - gitcode_id: liangsongwei
     - gitcode_id: adrian07110
     - gitcode_id: renyujin
   - path:
@@ -259,7 +254,7 @@ repositories:
     committers:
     - gitcode_id: li_jing_hw
     - gitcode_id: liwei386
-    - gitcode_id: shaoyf
+    - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy
     - gitcode_id: guoqi1024
@@ -280,19 +275,21 @@ repositories:
     - gitcode_id: chujinjin
     - gitcode_id: liujunzhu
     - gitcode_id: chuboning
+    - gitcode_id: chenrayray
     reviewers:
     - gitcode_id: lee_jihae
     - gitcode_id: LQ1206
     - gitcode_id: molly123321
     - gitcode_id: lyx324521
     - gitcode_id: gitcode-chenjiao
+    - gitcode_id: chenrayray
   - path:
     - test
     - test_upstream
     committers:
     - gitcode_id: li_jing_hw
     - gitcode_id: liwei386
-    - gitcode_id: shaoyf
+    - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy
     - gitcode_id: guoqi1024
@@ -314,10 +311,11 @@ repositories:
     - gitcode_id: liujunzhu
     - gitcode_id: crazyDannyBoy
     - gitcode_id: chuboning
+    - gitcode_id: chenrayray
     reviewers:
     - gitcode_id: li_jing_hw
     - gitcode_id: liwei386
-    - gitcode_id: shaoyf
+    - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy
     - gitcode_id: guoqi1024
@@ -336,14 +334,12 @@ repositories:
     - gitcode_id: pengjingyou
     - gitcode_id: huangjingwei
     - gitcode_id: daifu1234567
-    - gitcode_id: liangsongwei
     - gitcode_id: liangchenghui
     - gitcode_id: probiotics_53
     - gitcode_id: ffmh
     - gitcode_id: wanglijun55
     - gitcode_id: chenhao_1209
     - gitcode_id: wangchao285
-    - gitcode_id: shi-jiaxin9
     - gitcode_id: culechan
     - gitcode_id: chujinjin
     - gitcode_id: liujunzhu
@@ -353,17 +349,17 @@ repositories:
     - gitcode_id: crazyDannyBoy
     - gitcode_id: chengpeng25
     - gitcode_id: daifu1234567
-    - gitcode_id: liangsongwei
     - gitcode_id: adrian07110
     - gitcode_id: renyujin
     - gitcode_id: TonyYA
     - gitcode_id: sunyu-xuan
+    - gitcode_id: chenrayray
 - repo:
   - Ascend/op-plugin
   committers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liwei386
-  - gitcode_id: shaoyf
+  - gitcode_id: liangsongwei
   - gitcode_id: dilililiwhy
   - gitcode_id: zqwenn
   - gitcode_id: guoqi1024
@@ -377,7 +373,7 @@ repositories:
   reviewers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liwei386
-  - gitcode_id: shaoyf
+  - gitcode_id: liangsongwei
   - gitcode_id: dilililiwhy
   - gitcode_id: zqwenn
   - gitcode_id: guoqi1024
@@ -387,9 +383,7 @@ repositories:
   - gitcode_id: rain-666
   - gitcode_id: yangkaixin
   - gitcode_id: daifu1234567
-  - gitcode_id: shi-jiaxin9
   - gitcode_id: culechan
-  - gitcode_id: liangsongwei
   - gitcode_id: liangchenghui
   - gitcode_id: ffmh
   - gitcode_id: wanglijun55
@@ -403,13 +397,14 @@ repositories:
   - gitcode_id: yang-binrong
   - gitcode_id: shen_weiling
   - gitcode_id: sunyu-xuan
+  - gitcode_id: chenrayray
   entry_configs:
   - path:
     - docs
     committers:
     - gitcode_id: li_jing_hw
     - gitcode_id: liwei386
-    - gitcode_id: shaoyf
+    - gitcode_id: liangsongwei
     - gitcode_id: dilililiwhy
     - gitcode_id: zqwenn
     - gitcode_id: guoqi1024
@@ -420,6 +415,7 @@ repositories:
     - gitcode_id: adrian07110
     - gitcode_id: chuboning
     - gitcode_id: yang-binrong
+    - gitcode_id: chenrayray
     reviewers:
     - gitcode_id: lee_jihae
     - gitcode_id: LQ1206
@@ -427,12 +423,13 @@ repositories:
     - gitcode_id: lyx324521
     - gitcode_id: gitcode-chenjiao
     - gitcode_id: lyz0328
+    - gitcode_id: chenrayray
 - repo:
   - Ascend/Tensorpipe
   committers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liwei386
-  - gitcode_id: shaoyf
+  - gitcode_id: liangsongwei
   - gitcode_id: zqwenn
   - gitcode_id: dilililiwhy
   - gitcode_id: guoqi1024
@@ -441,7 +438,7 @@ repositories:
   reviewers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liwei386
-  - gitcode_id: shaoyf
+  - gitcode_id: liangsongwei
   - gitcode_id: zqwenn
   - gitcode_id: dilililiwhy
   - gitcode_id: guoqi1024
@@ -457,7 +454,7 @@ repositories:
   committers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liwei386
-  - gitcode_id: shaoyf
+  - gitcode_id: liangsongwei
   - gitcode_id: zqwenn
   - gitcode_id: dilililiwhy
   - gitcode_id: guoqi1024
@@ -466,7 +463,7 @@ repositories:
   reviewers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liwei386
-  - gitcode_id: shaoyf
+  - gitcode_id: liangsongwei
   - gitcode_id: zqwenn
   - gitcode_id: dilililiwhy
   - gitcode_id: guoqi1024
@@ -478,7 +475,7 @@ repositories:
     committers:
     - gitcode_id: li_jing_hw
     - gitcode_id: liwei386
-    - gitcode_id: shaoyf
+    - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy
     - gitcode_id: guoqi1024
