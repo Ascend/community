@@ -1,0 +1,6 @@
+name: MindStudio-ATK
+description: NA
+type: public
+branches:
+  - name: master
+    type: protected
