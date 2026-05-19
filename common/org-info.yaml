@@ -151,3 +151,11 @@ sigs:
       - gitcode_id: ZeYiLin
         name: 林泽毅
         email: zeyi.lin@swanhub.co
+  - sig_name: ecosystem
+    maintainers:
+      - gitcode_id: lu_lucas
+        name: 吕坤
+        email: lvkun@huawei.com
+      - gitcode_id: xutao-ascend
+        name: 许涛
+        email: xutao164@huawei.com
