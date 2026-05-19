@@ -46,7 +46,7 @@
   </tr>
   <tr>
     <td>
-      <span style="font-size:16px">MindSeriesSDK</span><br>
+      <span style="font-size:16px">MindSDK AI应用软件开发套件</span><br>
       <span style="font-size:16px">・<a href="https://gitcode.com/Ascend/RecSDK">Rec SDK</a> - 大规模推荐训推加速库，提供开箱即用的模型和昇腾亲和的加速模块</span><br>
       <span style="font-size:16px">・<a href="https://gitcode.com/Ascend/IndexSDK">Index SDK</a> - 基于Faiss开发的昇腾NPU异构检索加速框架，提供高性能的检索</span><br>
       <span style="font-size:16px">・<a href="https://gitcode.com/Ascend/DrivingSDK">Driving SDK</a> - 提供了适用于自动驾驶场景、VLA及世界模型的高性能的算子和模型加速接口</span><br>
