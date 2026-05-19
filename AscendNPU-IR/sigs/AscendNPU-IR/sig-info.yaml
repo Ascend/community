@@ -196,3 +196,14 @@ repositories:
   - gitcode_id: Zackc
   - gitcode_id: janssen-v
   entry_configs: []
+- repo:
+  - Ascend/libdevice
+  committers:
+  - gitcode_id: haizaibali
+  - gitcode_id: qq_43310834
+  - gitcode_id: tabrisling
+  reviewers:
+  - gitcode_id: haizaibali
+  - gitcode_id: qq_43310834
+  - gitcode_id: tabrisling
+  entry_configs: []
