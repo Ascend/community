@@ -1,0 +1,5 @@
+name: libdevice
+description: "libdevice"
+type: public
+branches:
+  - name: master
