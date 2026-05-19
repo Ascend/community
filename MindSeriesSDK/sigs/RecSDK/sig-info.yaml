@@ -81,6 +81,7 @@ repositories:
   - gitcode_id: YYTYY_
   - gitcode_id: huhaoliang26
   - gitcode_id: Zhz_Bey
+  - gitcode_id: QianZH97
   branch_configs:
   - branch:
     - branch_v6.0.0
