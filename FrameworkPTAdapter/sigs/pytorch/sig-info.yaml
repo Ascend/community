@@ -206,6 +206,8 @@ repositories:
     - gitcode_id: renyujin
   - path:
     - torch_npu/profiler
+    - torch_npu/csrc/profiler
+    - torch_npu/csrc/toolkit/profiler
     committers:
     - gitcode_id: chenhao_1209
     - gitcode_id: wangchao285
