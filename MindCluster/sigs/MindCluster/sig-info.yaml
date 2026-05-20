@@ -29,6 +29,7 @@ repositories:
   - gitcode_id: shepherd-cheung
   - gitcode_id: yangpeng197
   - gitcode_id: shanyuelanhua
+  - gitcode_id: yangjingyao
   reviewers:
   - gitcode_id: Datoo-J
   - gitcode_id: swagglian_gitcode
@@ -89,6 +90,7 @@ repositories:
   - gitcode_id: cqchou
   - gitcode_id: Wenlin7150
   - gitcode_id: tianaq
+  - gitcode_id: yangjingyao
   branch_configs:
   - branch:
     - branch_v5.0.0
