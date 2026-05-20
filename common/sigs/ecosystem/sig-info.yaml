@@ -10,3 +10,6 @@ committers:
   - gitcode_id: xutao-ascend
     name: 许涛
     email: xutao164@huawei.com
+repositories:
+  - repo:
+    - Ascend/activity-zone
