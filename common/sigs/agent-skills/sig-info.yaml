@@ -46,6 +46,21 @@ committers:
   - gitcode_id: tian-shengzhao
     name: 田晟兆
     email: tianshengzhao@huawei.com
+  - gitcode_id: qiuqianjin233
+    name: 邱前锦
+    email: qiuqianjin@huawei.com
+  - gitcode_id: yuantao_
+    name: 陶源
+    email: taoyuan18@huawei.com
+  - gitcode_id: yangyidiao
+    name: 杨益雕
+    email: yangyidiao@h-partners.com
+  - gitcode_id: rxtfeng
+    name: 冯彤
+    email: fengtong5@huawei.com
+  - gitcode_id: DaiHuina1
+    name: 戴慧娜
+    email: daihuina1@huawei.com
 repositories:
   - repo:
     - Ascend/agent-skills
