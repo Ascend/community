@@ -1,0 +1,6 @@
+name: MegatronAdaptor
+description: 提供Megatron-LM在昇腾上的基础适配
+type: public
+branches:
+  - name: main
+    type: protected

@@ -1,0 +1,6 @@
+name: TransformerEngineNPU
+description: 提供适配昇腾的TransformerEngine加速库
+type: public
+branches:
+  - name: main
+    type: protected

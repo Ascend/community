@@ -78,3 +78,23 @@ repositories:
   - gitcode_id: htchu
   - gitcode_id: wangmin0104
   - gitcode_id: adrian07110
+- repo:
+  - Ascend/MegatronAdaptor
+  committers:
+  - gitcode_id: JialiZheng1
+  - gitcode_id: gp513
+  reviewers:
+  - gitcode_id: JialiZheng1
+  - gitcode_id: gp513
+  - gitcode_id: wuweiqiang24
+  - gitcode_id: Jia_Austin
+- repo:
+  - Ascend/TransformerEngineNPU
+  committers:
+  - gitcode_id: JialiZheng1
+  - gitcode_id: gp513
+  reviewers:
+  - gitcode_id: JialiZheng1
+  - gitcode_id: gp513
+  - gitcode_id: wuweiqiang24
+  - gitcode_id: Jia_Austin
