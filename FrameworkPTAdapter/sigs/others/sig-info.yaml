@@ -90,6 +90,7 @@ repositories:
   - gitcode_id: addsubmuldiv
   - gitcode_id: cqq_wink
   - gitcode_id: zouyizhou
+  - gitcode_id: wangzihan-zzz
 - repo:
   - Ascend/ModelZoo-PyTorch
   committers:
@@ -126,3 +127,4 @@ repositories:
   - gitcode_id: addsubmuldiv
   - gitcode_id: cqq_wink
   - gitcode_id: zouyizhou
+  - gitcode_id: wangzihan-zzz
