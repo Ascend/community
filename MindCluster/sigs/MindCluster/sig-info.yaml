@@ -181,3 +181,31 @@ repositories:
     branch_keeper:                    #branch_keeper指仓库某个分支的版本经理角色，此角色有权限对PR评论/merge，打上keeper_approved标签
     - gitcode_id: chenyuanming008
     - gitcode_id: xiangjie10
+- repo:
+  - Ascend/MindCluster-AscendNPUBurn
+  committers:
+  - gitcode_id: tands7
+  - gitcode_id: yangpeng197
+  - gitcode_id: wang-ruiju
+  - gitcode_id: yuncliu
+  reviewers:
+  - gitcode_id: tands7
+  - gitcode_id: feng_zy
+  - gitcode_id: liujp20
+  - gitcode_id: cjzcjz
+  - gitcode_id: swagglian_gitcode
+  - gitcode_id: qq_36698204
+  - gitcode_id: buaacc
+  - gitcode_id: yangpeng197
+  - gitcode_id: coobeam
+  - gitcode_id: rdwithoutt
+  - gitcode_id: wzhgc
+  - gitcode_id: zhangyuqi28
+  - gitcode_id: varChencheng
+  - gitcode_id: wuqiangroy
+  branch_configs:
+  - branch:
+    - master
+    branch_keeper: #branch_keeper指仓库某个分支的版本经理角色，此角色有权限对PR评论/merge，打上keeper_approved标签
+    - gitcode_id: chenyuanming008
+    - gitcode_id: xiangjie10
