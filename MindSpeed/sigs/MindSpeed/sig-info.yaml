@@ -13,6 +13,7 @@ repositories:
   - gitcode_id: bingobb
   - gitcode_id: JialiZheng1
   - gitcode_id: gp513
+  - gitcode_id: RyanWang1022
   reviewers:
   - gitcode_id: qingfenxiaochong1
   - gitcode_id: JialiZheng1
@@ -32,6 +33,8 @@ repositories:
   - gitcode_id: EX_mitsuX
   - gitcode_id: Jia_Austin
   - gitcode_id: Liz_
+  - gitcode_id: mingzhenwang
+  - gitcode_id: Muuyo
   entry_configs:
   - path:
       - docs
@@ -93,8 +96,13 @@ repositories:
   committers:
   - gitcode_id: JialiZheng1
   - gitcode_id: gp513
+  - gitcode_id: RyanWang1022
+  - gitcode_id: mingzhenwang
   reviewers:
   - gitcode_id: JialiZheng1
   - gitcode_id: gp513
   - gitcode_id: wuweiqiang24
   - gitcode_id: Jia_Austin
+  - gitcode_id: RyanWang1022
+  - gitcode_id: mingzhenwang
+  - gitcode_id: Muuyo
