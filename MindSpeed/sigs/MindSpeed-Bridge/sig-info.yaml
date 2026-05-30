@@ -25,6 +25,8 @@ repositories:
   - gitcode_id: cjy840282
   - gitcode_id: tichang
   - gitcode_id: LinShua
+  - gitcode_id: mhh111
+  - gitcode_id: xuwenyue
   entry_configs:
   - path:
     - docs
