@@ -1,0 +1,6 @@
+name: MindStudio-Boost
+description: 针对AI推理训练场景构建极致性能加速工具。
+type: public
+branches:
+  - name: master
+    type: protected
