@@ -34,6 +34,9 @@ tc_members:
   - gitcode_id: MTQ999
     name: 马天琪
     email: matianqi2@huawei.com
+  - gitcode_id: ly-qianxiao0309
+    name: 廖宴
+    email: liaoyan7@huawei.com
 
 sigs:
   - sig_name: sig-msit
@@ -52,9 +55,21 @@ sigs:
       - gitcode_id: kun_8
         name: 贺坤坤
         email: hekunkun@huawei.com
-      - gitcode_id: TsaiSyannTyuu
-        name: 蔡尚求
-        email: caishangqiu@huawei.com
+      - gitcode_id: ly-qianxiao0309
+        name: 廖宴
+        email: liaoyan7@huawei.com
+      - gitcode_id: kali20gakki1
+        name: 张伟
+        email: zhangwei983@huawei.com
+      - gitcode_id: wangchao285
+        name: 王朝
+        email: wangchao285@huawei.com
+      - gitcode_id: chenhao_1209
+        name: 陈豪
+        email: chenhao61@huawei.com
+      - gitcode_id: leo920320
+        name: 刘鹏程
+        email: liupengcheng8@huawei.com
   - sig_name: sig-msot
     maintainers:
       - gitcode_id: went_code
