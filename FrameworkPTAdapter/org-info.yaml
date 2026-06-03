@@ -11,20 +11,36 @@ tc_members:
     email: why.wuhuanyu@huawei.com
 
 sigs:
-  - sig_name: pytorch
+  - sig_name: core
     maintainers: 
-      - gitcode_id: liwei386
-        email: liwei386@huawei.com
       - gitcode_id: htchu
         email: chuhaotian2@huawei.com
-      - gitcode_id: dilililiwhy
-        email: why.wuhuanyu@huawei.com
-      - gitcode_id: liangsongwei
-        email: liangsongwei@huawei.com
-      - gitcode_id: wangqiang160
-        email: wangqiang160@hisilicon.com
-      - gitcode_id: XDaoHong
-        email: xudaohong@huawei.com
+      - gitcode_id: liwei386
+        email: liwei386@huawei.com
+      - gitcode_id: chujinjin
+        email: chujinjin52@huawei.com
+  - sig_name: distributed
+    maintainers:
+      - gitcode_id: renyujin
+        email: renyujin1@huawei.com
+      - gitcode_id: wjlflyer
+        email: wangjialin21@huawei.com
+      - gitcode_id: kisnwang
+        email: wangkaisheng2@huawei.com
+      - gitcode_id: zhenyu10
+        email: shizhenyu5@huawei.com
+  - sig_name: graph-mode
+    maintainers:
+      - gitcode_id: adrian0711
+        email: lizhihao43@huawei.com
+      - gitcode_id: zichun_ye
+        email: zichun.ye@huawei.com
+  - sig_name: usability
+    maintainers:
+      - gitcode_id: sunyu-xuan
+        email: sunyuxuan4@huawei.com
+      - gitcode_id: huangjingwei
+        email: huangjingwei4@huawei.com
   - sig_name: others
     maintainers:
       - gitcode_id: Ginray1

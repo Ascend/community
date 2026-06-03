@@ -1,0 +1,60 @@
+name: distributed
+description: Torch-NPU分布式并行技术适配与优化
+mailing_list: NA
+meeting_url: NA
+mentors: []
+committers: []
+reviewers: []
+repositories:
+- repo:
+  - Ascend/pytorch
+  entry_configs:
+  - path:
+    - torch_npu/distributed
+    - torch_npu/csrc/distributed
+    committers:
+    - gitcode_id: renyujin
+    - gitcode_id: wjlflyer
+    - gitcode_id: li_jing_hw
+    - gitcode_id: liwei386
+    - gitcode_id: liangsongwei
+    - gitcode_id: zqwenn
+    - gitcode_id: dilililiwhy
+    - gitcode_id: guoqi1024
+    - gitcode_id: htchu
+    - gitcode_id: wangmin0104
+    - gitcode_id: wasd1111222
+    - gitcode_id: wangqiang160
+    - gitcode_id: medivh-x
+    - gitcode_id: chujinjin
+    - gitcode_id: liujunzhu
+    - gitcode_id: chuboning
+    - gitcode_id: adrian07110
+    reviewers:
+    - gitcode_id: kisnwang
+    - gitcode_id: zhenyu10
+    - gitcode_id: senzhen-town
+    - gitcode_id: pengjingyou
+    - gitcode_id: huangjingwei
+    - gitcode_id: li_jing_hw
+    - gitcode_id: liwei386
+    - gitcode_id: liangsongwei
+    - gitcode_id: zqwenn
+    - gitcode_id: dilililiwhy
+    - gitcode_id: guoqi1024
+    - gitcode_id: htchu
+    - gitcode_id: wangmin0104
+    - gitcode_id: wasd1111222
+    - gitcode_id: wangqiang160
+    - gitcode_id: medivh-x
+    - gitcode_id: chuboning
+    - gitcode_id: chujinjin
+    - gitcode_id: liujunzhu
+    - gitcode_id: hbhu_bin
+    - gitcode_id: luochao60
+    - gitcode_id: ffmh
+    - gitcode_id: huangyunlong2022
+    - gitcode_id: chengpeng25
+    - gitcode_id: daifu1234567
+    - gitcode_id: adrian07110
+    - gitcode_id: renyujin

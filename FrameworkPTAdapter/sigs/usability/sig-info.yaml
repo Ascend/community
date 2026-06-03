@@ -1,0 +1,187 @@
+name: usability
+description: Torch-NPU易用性提升，包含文档、教程、案例等
+mailing_list: NA
+meeting_url: NA
+mentors: []
+committers: []
+reviewers: []
+repositories:
+- repo:
+  - Ascend/pytorch
+  entry_configs:
+  - path:
+    - docs
+    committers:
+    - gitcode_id: li_jing_hw
+    - gitcode_id: liwei386
+    - gitcode_id: liangsongwei
+    - gitcode_id: zqwenn
+    - gitcode_id: dilililiwhy
+    - gitcode_id: guoqi1024
+    - gitcode_id: htchu
+    - gitcode_id: wangmin0104
+    - gitcode_id: wasd1111222
+    - gitcode_id: wangqiang160
+    - gitcode_id: medivh-x
+    - gitcode_id: anyrenwei
+    - gitcode_id: zichun_ye
+    - gitcode_id: suhaibo
+    - gitcode_id: adrian07110
+    - gitcode_id: renyujin
+    - gitcode_id: wjlflyer
+    - gitcode_id: chenhao_1209
+    - gitcode_id: wangchao285
+    - gitcode_id: wjlflyer
+    - gitcode_id: chujinjin
+    - gitcode_id: liujunzhu
+    - gitcode_id: chuboning
+    - gitcode_id: chenrayray
+    reviewers:
+    - gitcode_id: lee_jihae
+    - gitcode_id: LQ1206
+    - gitcode_id: molly123321
+    - gitcode_id: lyx324521
+    - gitcode_id: gitcode-chenjiao
+    - gitcode_id: chenrayray
+  - path:
+    - test
+    - test_upstream
+    committers:
+    - gitcode_id: li_jing_hw
+    - gitcode_id: liwei386
+    - gitcode_id: liangsongwei
+    - gitcode_id: zqwenn
+    - gitcode_id: dilililiwhy
+    - gitcode_id: guoqi1024
+    - gitcode_id: htchu
+    - gitcode_id: wangmin0104
+    - gitcode_id: wasd1111222
+    - gitcode_id: wangqiang160
+    - gitcode_id: medivh-x
+    - gitcode_id: anyrenwei
+    - gitcode_id: zichun_ye
+    - gitcode_id: suhaibo
+    - gitcode_id: adrian07110
+    - gitcode_id: renyujin
+    - gitcode_id: wjlflyer
+    - gitcode_id: chenhao_1209
+    - gitcode_id: wangchao285
+    - gitcode_id: wjlflyer
+    - gitcode_id: chujinjin
+    - gitcode_id: liujunzhu
+    - gitcode_id: crazyDannyBoy
+    - gitcode_id: chuboning
+    - gitcode_id: chenrayray
+    reviewers:
+    - gitcode_id: li_jing_hw
+    - gitcode_id: liwei386
+    - gitcode_id: liangsongwei
+    - gitcode_id: zqwenn
+    - gitcode_id: dilililiwhy
+    - gitcode_id: guoqi1024
+    - gitcode_id: htchu
+    - gitcode_id: wangmin0104
+    - gitcode_id: wasd1111222
+    - gitcode_id: wangqiang160
+    - gitcode_id: medivh-x
+    - gitcode_id: chuboning
+    - gitcode_id: yangkaixin
+    - gitcode_id: rain-666
+    - gitcode_id: weizhan4
+    - gitcode_id: kisnwang
+    - gitcode_id: zhenyu10
+    - gitcode_id: senzhen-town
+    - gitcode_id: pengjingyou
+    - gitcode_id: huangjingwei
+    - gitcode_id: daifu1234567
+    - gitcode_id: liangchenghui
+    - gitcode_id: probiotics_53
+    - gitcode_id: ffmh
+    - gitcode_id: wanglijun55
+    - gitcode_id: chenhao_1209
+    - gitcode_id: wangchao285
+    - gitcode_id: culechan
+    - gitcode_id: chujinjin
+    - gitcode_id: liujunzhu
+    - gitcode_id: hbhu_bin
+    - gitcode_id: luochao60
+    - gitcode_id: huangyunlong2022
+    - gitcode_id: crazyDannyBoy
+    - gitcode_id: chengpeng25
+    - gitcode_id: daifu1234567
+    - gitcode_id: adrian07110
+    - gitcode_id: renyujin
+    - gitcode_id: TonyYA
+    - gitcode_id: sunyu-xuan
+    - gitcode_id: chenrayray
+- repo:
+  - Ascend/op-plugin
+  entry_configs:
+  - path:
+    - docs
+    committers:
+    - gitcode_id: li_jing_hw
+    - gitcode_id: liwei386
+    - gitcode_id: liangsongwei
+    - gitcode_id: dilililiwhy
+    - gitcode_id: zqwenn
+    - gitcode_id: guoqi1024
+    - gitcode_id: htchu
+    - gitcode_id: wangmin0104
+    - gitcode_id: renyujin
+    - gitcode_id: zichun_ye
+    - gitcode_id: adrian07110
+    - gitcode_id: chuboning
+    - gitcode_id: yang-binrong
+    - gitcode_id: chenrayray
+    reviewers:
+    - gitcode_id: lee_jihae
+    - gitcode_id: LQ1206
+    - gitcode_id: molly123321
+    - gitcode_id: lyx324521
+    - gitcode_id: gitcode-chenjiao
+    - gitcode_id: lyz0328
+    - gitcode_id: chenrayray
+- repo:
+  - Ascend/vision
+  entry_configs:
+  - path:
+    - docs
+    committers:
+    - gitcode_id: li_jing_hw
+    - gitcode_id: liwei386
+    - gitcode_id: liangsongwei
+    - gitcode_id: zqwenn
+    - gitcode_id: dilililiwhy
+    - gitcode_id: guoqi1024
+    - gitcode_id: htchu
+    - gitcode_id: wangmin0104
+    reviewers:
+    - gitcode_id: lee_jihae
+    - gitcode_id: LQ1206
+    - gitcode_id: molly123321
+    - gitcode_id: lyx324521
+    - gitcode_id: gitcode-chenjiao
+- repo:
+  - Ascend/torchair
+  entry_configs:
+  - path:
+    - docs
+    committers:
+    - gitcode_id: wasd1111222
+    - gitcode_id: medivh-x
+    - gitcode_id: li_jing_hw
+    - gitcode_id: dingdairong
+    - gitcode_id: wangqiang160
+    - gitcode_id: yang-binrong
+    - gitcode_id: qinchuanyu
+    - gitcode_id: fu-hao-huawei
+    - gitcode_id: zhukkk
+    - gitcode_id: XDaoHong
+    reviewers:
+    - gitcode_id: lee_jihae
+    - gitcode_id: LQ1206
+    - gitcode_id: molly123321
+    - gitcode_id: lyx324521
+    - gitcode_id: gitcode-chenjiao
+    - gitcode_id: lyz0328

@@ -1,0 +1,150 @@
+name: pytorch
+description: Ascend Extension for PyTorch
+type: public
+branches:
+  - name: v2.8.0
+    type: protected
+  - name: v2.7.1
+    type: protected
+  - name: v2.6.0
+    type: protected
+  - name: v2.5.1
+    type: protected
+  - name: v2.1.0
+    type: protected
+  - name: master
+    type: protected
+  - name: v2.6.0-7.1.0
+    type: protected
+  - name: v2.5.1-7.1.0
+    type: protected
+  - name: v2.1.0-7.1.0
+    type: protected
+  - name: v2.5.1-7.0.0
+    type: protected
+  - name: v2.4.0-7.0.0
+    type: protected
+  - name: v2.4.0-6.0.rc3
+    type: protected
+  - name: v2.4.0-6.0.0
+    type: protected
+  - name: v2.4.0
+    type: protected
+  - name: v2.3.1-7.0.0
+    type: protected
+  - name: v2.3.1-6.0.rc3
+    type: protected
+  - name: v2.3.1-6.0.rc2
+    type: protected
+  - name: v2.3.1-6.0.0
+    type: protected
+  - name: v2.3.1
+    type: protected
+  - name: v2.2.0-6.0.rc2
+    type: protected
+  - name: v2.2.0-6.0.rc1
+    type: protected
+  - name: v2.2.0
+    type: protected
+  - name: v2.1.0-7.0.0
+    type: protected
+  - name: v2.1.0-6.0.rc3
+    type: protected
+  - name: v2.1.0-6.0.rc2
+    type: protected
+  - name: v2.1.0-6.0.rc1
+    type: protected
+  - name: v2.1.0-6.0.0
+    type: protected
+  - name: v2.1.0-5.0.rc3
+    type: protected
+  - name: v2.1.0-5.0.0
+    type: protected
+  - name: v2.0.1-5.0.rc3
+    type: protected
+  - name: v2.0.1-5.0.rc2
+    type: protected
+  - name: v2.0.1-5.0.0
+    type: protected
+  - name: v2.0.1
+    type: protected
+  - name: v2.0.0-5.0.rc2
+    type: protected
+  - name: v2.0-dev
+    type: protected
+  - name: v1.8.1-5.0.rc3
+    type: protected
+  - name: v1.8.1-5.0.rc2.t100
+    type: protected
+  - name: v1.8.1-5.0.rc2
+    type: protected
+  - name: v1.8.1-5.0.rc1
+    type: protected
+  - name: v1.8.1-3.0.rc3
+    type: protected
+  - name: v1.8.1-3.0.rc2
+    type: protected
+  - name: v1.8.1-3.0.rc1
+    type: protected
+  - name: v1.8.1-3.0.0-dev
+    type: protected
+  - name: v1.8.1-3.0.0
+    type: protected
+  - name: v1.8.1
+    type: protected
+  - name: v1.5.0-3.0.rc3
+    type: protected
+  - name: v1.5.0-3.0.rc2
+    type: protected
+  - name: v1.5.0-3.0.rc1
+    type: protected
+  - name: v1.5.0-3.0.0
+    type: protected
+  - name: v1.5.0
+    type: protected
+  - name: v1.11.0-zj
+    type: protected
+  - name: v1.11.0-yd
+    type: protected
+  - name: v1.11.0-xf
+    type: protected
+  - name: v1.11.0-x1
+    type: protected
+  - name: v1.11.0-infer
+    type: protected
+  - name: v1.11.0-host_api
+    type: protected
+  - name: v1.11.0-bigkernel
+    type: protected
+  - name: v1.11.0-6.0.rc2
+    type: protected
+  - name: v1.11.0-6.0.rc1
+    type: protected
+  - name: v1.11.0-5.0.rc3.3
+    type: protected
+  - name: v1.11.0-5.0.rc3
+    type: protected
+  - name: v1.11.0-5.0.rc2.t100
+    type: protected
+  - name: v1.11.0-5.0.rc2.2
+    type: protected
+  - name: v1.11.0-5.0.rc2.1
+    type: protected
+  - name: v1.11.0-5.0.rc2
+    type: protected
+  - name: v1.11.0-5.0.rc1
+    type: protected
+  - name: v1.11.0-5.0.0
+    type: protected
+  - name: v1.11.0-3.0.rc3
+    type: protected
+  - name: v1.11.0-3.0.0
+    type: protected
+  - name: v1.11.0
+    type: protected
+  - name: 2.0.4.tr5
+    type: protected
+  - name: 2.0.3.tr5
+    type: protected
+  - name: 2.0.2.tr5
+    type: protected
