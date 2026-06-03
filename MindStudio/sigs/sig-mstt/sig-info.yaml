@@ -140,3 +140,17 @@ repositories:
     - gitcode_id: qiangge123a
     - gitcode_id: qinyyy
     - gitcode_id: xiaoy2459
+- repo:
+  - Ascend/msboost
+  committers:
+  - gitcode_id: wowenjie
+  - gitcode_id: leo920320
+  - gitcode_id: chrisffjx
+  - gitcode_id: baij77
+  - gitcode_id: LiuYongQiang0816
+  reviewers:
+  - gitcode_id: wowenjie
+  - gitcode_id: leo920320
+  - gitcode_id: chrisffjx
+  - gitcode_id: baij77
+  - gitcode_id: LiuYongQiang0816
