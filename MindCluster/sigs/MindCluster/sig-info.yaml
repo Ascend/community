@@ -151,6 +151,8 @@ repositories:
   - gitcode_id: fufeng123_
   - gitcode_id: longlivethepeople_
   - gitcode_id: deepSeekya
+  - gitcode_id: liujp20
+  - gitcode_id: wuqiangroy
 - repo:
   - Ascend/perf-reference-ascend
   committers:
