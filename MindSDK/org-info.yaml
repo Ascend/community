@@ -13,15 +13,9 @@ tc_members:
   - gitcode_id: chenyuanming008
     name: 陈元明
     email: chenyuanming3@huawei.com
-  - gitcode_id: xinpeigeng
-    name: 耿鑫沛
-    email: gengxinpei@huawei.com
   - gitcode_id: tensorboy2025
     name: 高思敏
     email: gaosimin1@huawei.com
-  - gitcode_id: zhouyubuzhaozhong
-    name: 郝日佩
-    email: haoripei@huawei.com
   - gitcode_id: yanghw1111
     name: 杨宏伟
     email: yanghongwei27@huawei.com
@@ -43,6 +37,12 @@ tc_members:
   - gitcode_id: captain_jing
     name: 靖深进
     email: jingshenjin@huawei.com
+  - gitcode_id: tdqhqc
+    name: 黄全充
+    email: huangquncong@huawei.com
+  - gitcode_id: pluto1314
+    name: 张源川
+    email: zhangyuanchuan@huawei.com
 
 sigs:
   - sig_name: MindSeriesSDK
@@ -61,9 +61,9 @@ sigs:
       - gitcode_id: j0168
         name: 蒋皓洋
         email: jianghaoyang@huawei.com
-      - gitcode_id: zhouyubuzhaozhong
-        name: 郝日佩
-        email: haoripei@huawei.com
+      - gitcode_id: pluto1314
+        name: 张源川
+        email: zhangyuanchuan@huawei.com
   - sig_name: DrivingSDK
     maintainers: 
       - gitcode_id: jayhua
