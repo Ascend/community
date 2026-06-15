@@ -57,6 +57,9 @@ repositories:
   - gitcode_id: vasileone
   - gitcode_id: qq_31502577
   - gitcode_id: Miss_min
+  - gitcode_id: liuxi_
+  - gitcode_id: ye_qm
+  - gitcode_id: WendongPang
   entry_configs:
   - path:
     - docs
