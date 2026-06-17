@@ -19,8 +19,6 @@ repositories:
     name: 易浩
   - gitcode_id: wangyongjun
     name: 王永俊
-  - gitcode_id: dd5577854
-    name: 狄啸
   - gitcode_id: xiangjie10
     name: 向杰
   - gitcode_id: yujinzheng
@@ -46,6 +44,8 @@ repositories:
     name: 翁旭涛
   - gitcode_id: gcw_npKwvWT2
     name: 兰鑫
+  - gitcode_id: deepSeekya
+    name: 陈治涵
   branch_configs:
   - branch:
     - branch_v26.0.0
@@ -59,8 +59,6 @@ repositories:
     name: 易浩
   - gitcode_id: wangyongjun
     name: 王永俊
-  - gitcode_id: dd5577854
-    name: 狄啸
   - gitcode_id: xiangjie10
     name: 向杰
   - gitcode_id: yujinzheng
@@ -86,6 +84,8 @@ repositories:
     name: 翁旭涛
   - gitcode_id: gcw_npKwvWT2
     name: 兰鑫
+  - gitcode_id: deepSeekya
+    name: 陈治涵
   entry_configs:
   - path:
     - AgentSDK/data_generation_platform
