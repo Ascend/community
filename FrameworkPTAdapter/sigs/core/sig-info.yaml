@@ -104,6 +104,7 @@ repositories:
     - torch_npu/profiler
     - torch_npu/csrc/profiler
     - torch_npu/csrc/toolkit/profiler
+    - torch_npu/contrib/transfer_to_npu.py
     committers:
     - gitcode_id: chenhao_1209
     - gitcode_id: wangchao285
@@ -163,6 +164,7 @@ repositories:
   - gitcode_id: adrian07110
   - gitcode_id: chuboning
   - gitcode_id: yang-binrong
+  - gitcode_id: chujinjin
   reviewers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liwei386
