@@ -174,13 +174,11 @@ repositories:
   committers:
   - gitcode_id: zhouhao176
   - gitcode_id: kpxing
-  - gitcode-id: hunterjjj
+  - gitcode-id: lord_of_ironhill
   reviewers:
   - gitcode_id: kpxing
   - gitcode_id: fengrui886
   - gitcode_id: lord_of_ironhill
-  - gitcode_id: hunterjjj
-  - gitcode_id: junelotus
   entry_configs: []
 - repo:
   - Ascend/Triton-distributed-ascend
