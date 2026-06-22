@@ -38,6 +38,7 @@ repositories:
   - gitcode_id: wenjinhust
   - gitcode_id: xiao-qing123
   - gitcode_id: ella07
+  - gitcode_id: renxiaolong12
   branch_configs:
   - branch:
     - master
