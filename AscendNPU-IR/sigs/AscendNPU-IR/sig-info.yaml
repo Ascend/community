@@ -174,7 +174,7 @@ repositories:
   committers:
   - gitcode_id: zhouhao176
   - gitcode_id: kpxing
-  - gitcode-id: lord_of_ironhill
+  - gitcode_id: lord_of_ironhill
   reviewers:
   - gitcode_id: kpxing
   - gitcode_id: fengrui886
