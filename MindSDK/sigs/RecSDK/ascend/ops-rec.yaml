@@ -1,0 +1,6 @@
+ name: ops-rec
+ description: 基于昇腾平台，面向推荐系统的高性能融合算子仓库 
+ type: public 
+ branches: 
+   - name: master 
+     type: protected
