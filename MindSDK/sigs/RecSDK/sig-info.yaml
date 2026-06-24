@@ -21,7 +21,6 @@ repositories:
   - gitcode_id: pluto1314
   - gitcode_id: spangebobo
   - gitcode_id: wydewy
-  - gitcode_id: majunwang_huawei
   - gitcode_id: FngSeven
   - gitcode_id: hjj12345678_
   reviewers:  &recsdk_reviewers
@@ -65,7 +64,6 @@ repositories:
   - gitcode_id: zmingh
   - gitcode_id: Ronald_Z
   - gitcode_id: wydewy
-  - gitcode_id: majunwang_huawei
   - gitcode_id: hjj12345678_
   - gitcode_id: AICore
   - gitcode_id: whds5279
@@ -82,6 +80,7 @@ repositories:
   - gitcode_id: huhaoliang26
   - gitcode_id: Zhz_Bey
   - gitcode_id: QianZH97
+  - gitcode_id: dknightmare
   branch_configs:
   - branch:
     - branch_v6.0.0
