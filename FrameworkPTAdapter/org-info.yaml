@@ -35,6 +35,8 @@ sigs:
         email: lizhihao43@huawei.com
       - gitcode_id: zichun_ye
         email: zichun.ye@huawei.com
+        gitcode_id: XDaoHong
+        email: xudaohong@huawei.com
   - sig_name: usability
     maintainers:
       - gitcode_id: sunyu-xuan
