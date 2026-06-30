@@ -106,3 +106,13 @@ repositories:
   - gitcode_id: RyanWang1022
   - gitcode_id: mingzhenwang
   - gitcode_id: Muuyo
+- repo:
+  - Ascend/FSDPTurbo
+  committers:
+  - gitcode_id: JialiZheng1
+  - gitcode_id: gp513
+  reviewers:
+  - gitcode_id: JialiZheng1
+  - gitcode_id: gp513
+  - gitcode_id: wuweiqiang24
+  - gitcode_id: Jia_Austin

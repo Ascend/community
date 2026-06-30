@@ -1,0 +1,6 @@
+name: FSDPTurbo
+description: 提供NPU亲和的FSDP增强特性
+type: public
+branches:
+  - name: main
+    type: protected
