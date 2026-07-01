@@ -90,3 +90,11 @@ sigs:
   - gitcode_id: whuguozili
     name: 陈波
     email: chenbo113@huawei.com
+- sig_name: FlashGen
+  maintainers: 
+  - gitcode_id: lanwangli
+    name: 蓝王力
+    email: lanwangli@huawei.com
+  - gitcode_id: blian
+    name: 连斌
+    email: lianbin@huawei.com

@@ -1,0 +1,7 @@
+name: FlashGen
+rename_from: FlashGen
+description: FlashGen是昇腾推理的蒸馏加速库，提供基于昇腾硬件的各类蒸馏加速算法。
+type: public
+branches:
+  - name: master
+    type: protected
