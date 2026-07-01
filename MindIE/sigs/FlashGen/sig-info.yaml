@@ -5,7 +5,7 @@ meeting_url: NA
 mentors: []
 repositories:
 - repo:
-  - Ascend/MindIE-SD
+  - Ascend/FlashGen
   committers:
   - gitcode_id: guowenna1
   - gitcode_id: lanwangli
