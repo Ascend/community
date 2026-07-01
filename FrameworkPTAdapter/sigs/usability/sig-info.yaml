@@ -11,6 +11,10 @@ repositories:
   entry_configs:
   - path:
     - docs
+    - CONTRIBUTING.md
+    - README.md
+    - README.zh.md
+    - SECURITYNOTE.md
     committers:
     - gitcode_id: li_jing_hw
     - gitcode_id: liwei386
@@ -31,7 +35,6 @@ repositories:
     - gitcode_id: wjlflyer
     - gitcode_id: chenhao_1209
     - gitcode_id: wangchao285
-    - gitcode_id: wjlflyer
     - gitcode_id: chujinjin
     - gitcode_id: liujunzhu
     - gitcode_id: chuboning
@@ -66,7 +69,6 @@ repositories:
     - gitcode_id: wjlflyer
     - gitcode_id: chenhao_1209
     - gitcode_id: wangchao285
-    - gitcode_id: wjlflyer
     - gitcode_id: chujinjin
     - gitcode_id: liujunzhu
     - gitcode_id: crazyDannyBoy
@@ -119,6 +121,8 @@ repositories:
   entry_configs:
   - path:
     - docs
+    - README.md
+    - SECURITYNOTE.md
     committers:
     - gitcode_id: li_jing_hw
     - gitcode_id: liwei386
@@ -147,6 +151,7 @@ repositories:
   entry_configs:
   - path:
     - docs
+    - README.zh.md
     committers:
     - gitcode_id: li_jing_hw
     - gitcode_id: liwei386
@@ -156,6 +161,7 @@ repositories:
     - gitcode_id: guoqi1024
     - gitcode_id: htchu
     - gitcode_id: wangmin0104
+    - gitcode_id: chenrayray
     reviewers:
     - gitcode_id: lee_jihae
     - gitcode_id: LQ1206

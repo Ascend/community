@@ -35,10 +35,8 @@
 
 ### Maintainer
 
-- 孙宇轩([sunyu-xuan](https://gitcode.com/sunyu-xuan)) [sunyuxuan4@huawei.com](mailto:sunyuxuan4@huawei.com)
-
-- 黄靖伟([huangjingwei](https://gitcode.com/huangjingwei)) [huangjingwei4@huawei.com](mailto:huangjingwei4@huawei.com)
-
-### Committer
+- 张又文([zyw-hw](https://gitcode.com/zyw-hw)) [zhangyouwen7@huawei.com](mailto:zhangyouwen7@huawei.com)
 
 - 陈心锐([chenrayray](https://gitcode.com/chenrayray)) [chenxinrui11@huawei.com](mailto:chenxinrui11@huawei.com)
+
+- 黄靖伟([huangjingwei](https://gitcode.com/huangjingwei)) [huangjingwei4@huawei.com](mailto:huangjingwei4@huawei.com)
