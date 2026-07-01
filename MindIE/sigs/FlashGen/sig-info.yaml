@@ -3,3 +3,31 @@ description: FlashGen是昇腾推理的蒸馏加速库，提供基于昇腾硬�
 mailing_list: NA
 meeting_url: NA
 mentors: []
+repositories:
+- repo:
+  - Ascend/MindIE-SD
+  committers:
+  - gitcode_id: guowenna1
+  - gitcode_id: lanwangli
+  - gitcode_id: blian
+  - gitcode_id: mazhixin00_00
+  - gitcode_id: weixin_44144262
+  - gitcode_id: betta18
+  - gitcode_id: hyh_hh
+  reviewers:
+  - gitcode_id: changetheway
+  - gitcode_id: Semmer
+  - gitcode_id: LoganJane
+  - gitcode_id: yyansifu
+  - gitcode_id: wenjiali_sh
+  - gitcode_id: zhou-wenxue
+  - gitcode_id: shaopeng666
+  - gitcode_id: muziyuhui666
+  branch_configs:
+  - branch:
+    - master
+    branch_keeper:
+    - gitcode_id: pengxiao
+    - gitcode_id: limuyuan31
+    - gitcode_id: lanwangli
+    - gitcode_id: blian
