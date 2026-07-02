@@ -21,6 +21,7 @@ repositories:
   - gitcode_id: dingzicha1997
   - gitcode_id: guozhihua2
   - gitcode_id: lee_jihae
+  - gitcode_id: LinShua
   reviewers:
   - gitcode_id: fengliangjun
   - gitcode_id: leizhenzhen23
@@ -69,6 +70,7 @@ repositories:
     - gitcode_id: dingzicha1997
     - gitcode_id: guozhihua2
     - gitcode_id: lee_jihae
+    - gitcode_id: LinShua
     reviewers:
     - gitcode_id: lee_jihae
     - gitcode_id: kali00
