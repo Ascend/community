@@ -24,6 +24,15 @@ repositories:
   - gitcode_id: tarvlad
   - gitcode_id: dainbow
   - gitcode_id: Zackc
+  - gitcode_id: shijingchang
+  - gitcode_id: baberrehman
+  - gitcode_id: gaofangfrank
+  - gitcode_id: michael_hliao
+  - gitcode_id: solin205
+  - gitcode_id: liupengcheng2012
+  - gitcode_id: ardazishvili
+  - gitcode_id: amywang1212
+  - gitcode_id: YaoqingGao
   reviewers:
   - gitcode_id: ccdedreams
   - gitcode_id: HaiLijuan
@@ -41,6 +50,21 @@ repositories:
   - gitcode_id: dainbow
   - gitcode_id: blueyi
   - gitcode_id: Zackc
+  - gitcode_id: lbqg
+  - gitcode_id: NoBBAI
+  - gitcode_id: ardazishvili
+  - gitcode_id: baberrehman
+  - gitcode_id: gaofangfrank
+  - gitcode_id: bryanpkc
+  - gitcode_id: solin205
+  - gitcode_id: liupengcheng2012
+  - gitcode_id: chenyangwang2
+  - gitcode_id: hangdu
+  - gitcode_id: michael_hliao
+  - gitcode_id: Ritsuka314
+  - gitcode_id: yue-xy
+  - gitcode_id: amywang1212
+  - gitcode_id: YaoqingGao
   entry_configs:
   - path:  
     - docs
