@@ -17,6 +17,7 @@ repositories:
   - gitcode_id: gong-siwei
   - gitcode_id: MTQ999
   - gitcode_id: yan_yw
+  - gitcode_id: leo920320
   reviewers:
   - gitcode_id: aerfaliang
   - gitcode_id: chenhao_1209
@@ -31,3 +32,4 @@ repositories:
   - gitcode_id: gong-siwei
   - gitcode_id: MTQ999
   - gitcode_id: yan_yw
+  - gitcode_id: leo920320
