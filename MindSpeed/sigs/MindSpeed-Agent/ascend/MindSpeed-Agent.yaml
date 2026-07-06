@@ -1,0 +1,6 @@
+name: MindSpeed-Agent
+description: 提供MindSpeed系列套件开发agent
+type: public
+branches:
+- name: master
+  type: protected

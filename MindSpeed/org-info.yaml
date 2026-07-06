@@ -90,6 +90,17 @@ sigs:
       - gitcode_id: wangxiaoxin-sherie
         name: 王晓歆
         email: wangxiaoxin7@huawei.com
+  - sig_name: MindSpeed-Agent
+    maintainers:
+      - gitcode_id: liu_zhi_xu
+        name: 刘哲续
+        email: liuzhexu1@huawei.com
+      - gitcode_id: Ronald1995
+        name: 刘荣
+        email: liurong55@huawei.com
+      - gitcode_id: wangxiaoxin-sherie
+        name: 王晓歆
+        email: wangxiaoxin7@huawei.com
   - sig_name: TransferQueue
     maintainers: 
       - gitcode_id: hanzhenyu8
