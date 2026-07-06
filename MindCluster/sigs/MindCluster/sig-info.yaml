@@ -91,6 +91,9 @@ repositories:
   - gitcode_id: Wenlin7150
   - gitcode_id: tianaq
   - gitcode_id: yangjingyao
+  - gitcode_id: stonezy
+  - gitcode_id: liuyuqin
+  - gitcode_id: RobustJay
   branch_configs:
   - branch:
     - branch_v5.0.0
