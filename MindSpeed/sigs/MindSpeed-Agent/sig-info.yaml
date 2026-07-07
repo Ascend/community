@@ -5,3 +5,25 @@ meeting_url: NA
 mentors: []
 committers: []
 reviewers: []
+repositories:
+- repo:
+  - Ascend/MindSpeed-Agent
+  committers:
+  - gitcode_id: liu_zhi_xu
+  - gitcode_id: wangxiaoxin-sherie
+  - gitcode_id: Ronald1995
+  reviewers:
+  - gitcode_id: liu_zhi_xu
+  - gitcode_id: wangxiaoxin-sherie
+  - gitcode_id: Ronald1995
+  entry_configs:
+  - path:
+    - docs
+    committers:
+    - gitcode_id: liu_zhi_xu
+    - gitcode_id: wangxiaoxin-sherie
+    - gitcode_id: Ronald1995
+    reviewers:
+    - gitcode_id: liu_zhi_xu
+    - gitcode_id: wangxiaoxin-sherie
+    - gitcode_id: Ronald1995
