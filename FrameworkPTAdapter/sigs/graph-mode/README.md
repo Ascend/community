@@ -32,10 +32,12 @@
 
 ### Maintainer
 
-- 李志豪([adrian0711](https://gitcode.com/adrian0711)) [lizhihao43@huawei.com](mailto:lizhihao43@huawei.com)
+- 李晶([li_jing_hw](https://gitcode.com/li_jing_hw)) [lijing202@huawei.com](mailto:lijing202@huawei.com)
 
 - 叶子纯([zichun_ye](https://gitcode.com/zichun_ye)) [zichun.ye@huawei.com](mailto:zichun.ye@huawei.com)
 
 ### Committer
 
 - 苏海波([suhaibo](https://gitcode.com/suhaibo)) [suhaibo1@huawei.com](mailto:suhaibo1@huawei.com)
+
+- 陈睿敏([rmch](https://gitcode.com/rmch)) [chenruimin2@huawei.com](mailto:chenruimin2@huawei.com)

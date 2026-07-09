@@ -15,10 +15,10 @@ sigs:
     maintainers: 
       - gitcode_id: htchu
         email: chuhaotian2@huawei.com
-      - gitcode_id: liwei386
-        email: liwei386@huawei.com
       - gitcode_id: chujinjin
         email: chujinjin52@huawei.com
+      - gitcode_id: liangsongwei
+        email: liangsongwei@huawei.com
   - sig_name: distributed
     maintainers:
       - gitcode_id: renyujin
@@ -31,12 +31,10 @@ sigs:
         email: shizhenyu5@huawei.com
   - sig_name: graph-mode
     maintainers:
-      - gitcode_id: adrian0711
-        email: lizhihao43@huawei.com
+      - gitcode_id: li_jing_hw
+        email: lijing202@huawei.com
       - gitcode_id: zichun_ye
         email: zichun.ye@huawei.com
-        gitcode_id: XDaoHong
-        email: xudaohong@huawei.com
   - sig_name: usability
     maintainers:
       - gitcode_id: zyw-hw

@@ -93,14 +93,14 @@ Torch\-NPU Core SIG 聚焦于昇腾 NPU 平台上的 PyTorch 核心适配层开�
 
 - 楚浩田([htchu](https://gitcode.com/htchu)) [chuhaotian2@huawei.com](mailto:chuhaotian2@huawei.com)
 
-- 李伟([liwei386](https://gitcode.com/liwei386)) [liwei386@huawei.com](mailto:liwei386@huawei.com)
-
 - 褚金锦([chujinjin](https://gitcode.com/chujinjin)) [chujinjin52@huawei.com](mailto:chujinjin52@huawei.com)
+
+- 梁松伟([liangsongwei](https://gitcode.com/liangsongwei)) [liangsongwei@huawei.com](mailto:liangsongwei@huawei.com)
 
 ### Committer
 
 - 刘军主([liujunzhu](https://gitcode.com/liujunzhu)) [liujunzhu@huawei.com](mailto:liujunzhu@huawei.com)
 
-- 梁松伟([liangsongwei](https://gitcode.com/liangsongwei)) [liangsongwei@huawei.com](mailto:liangsongwei@huawei.com)
-
 - 程鹏([chengpeng25](https://gitcode.com/chengpeng25)) [chengpeng9@huawei.com](mailto:chengpeng9@huawei.com)
+
+- 徐昀([xuyun15](https://gitcode.com/xuyun15)) [xuyun15@huawei.com](mailto:xuyun15@huawei.com)
