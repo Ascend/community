@@ -1,4 +1,4 @@
-name: MindIE-Motor
+name: MindIE-Motor-CPP
 rename_from: MindIE-Motor
 description: 昇腾自研推理集群管理框架
 type: public
