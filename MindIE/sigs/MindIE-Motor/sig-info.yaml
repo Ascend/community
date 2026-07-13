@@ -5,7 +5,7 @@ meeting_url: NA
 mentors: []
 repositories:
 - repo:
-  - Ascend/MindIE-Motor
+  - Ascend/MindIE-Motor-CPP
   committers:
   - gitcode_id: towncharlie
   - gitcode_id: wumingjing
