@@ -1,5 +1,5 @@
 name: usability
-description: Torch-NPU易用性提升，包含文档、教程、案例等
+description: TorchNPU易用性提升，包含文档、教程、案例等
 mailing_list: NA
 meeting_url: NA
 mentors: []
@@ -15,9 +15,10 @@ repositories:
     - README.md
     - README.zh.md
     - SECURITYNOTE.md
+    - "*.md"
+    - "**/*.md"
     committers:
     - gitcode_id: li_jing_hw
-    - gitcode_id: liwei386
     - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy
@@ -30,7 +31,6 @@ repositories:
     - gitcode_id: anyrenwei
     - gitcode_id: zichun_ye
     - gitcode_id: suhaibo
-    - gitcode_id: adrian07110
     - gitcode_id: renyujin
     - gitcode_id: wjlflyer
     - gitcode_id: chenhao_1209
@@ -51,7 +51,6 @@ repositories:
     - test_upstream
     committers:
     - gitcode_id: li_jing_hw
-    - gitcode_id: liwei386
     - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy
@@ -64,7 +63,6 @@ repositories:
     - gitcode_id: anyrenwei
     - gitcode_id: zichun_ye
     - gitcode_id: suhaibo
-    - gitcode_id: adrian07110
     - gitcode_id: renyujin
     - gitcode_id: wjlflyer
     - gitcode_id: chenhao_1209
@@ -76,7 +74,6 @@ repositories:
     - gitcode_id: chenrayray
     reviewers:
     - gitcode_id: li_jing_hw
-    - gitcode_id: liwei386
     - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy
@@ -111,10 +108,8 @@ repositories:
     - gitcode_id: crazyDannyBoy
     - gitcode_id: chengpeng25
     - gitcode_id: daifu1234567
-    - gitcode_id: adrian07110
     - gitcode_id: renyujin
     - gitcode_id: TonyYA
-    - gitcode_id: sunyu-xuan
     - gitcode_id: chenrayray
 - repo:
   - Ascend/op-plugin
@@ -123,9 +118,11 @@ repositories:
     - docs
     - README.md
     - SECURITYNOTE.md
+    - codegen/templates/_op_plugin_docs.py
+    - "*.md"
+    - "**/*.md"
     committers:
     - gitcode_id: li_jing_hw
-    - gitcode_id: liwei386
     - gitcode_id: liangsongwei
     - gitcode_id: dilililiwhy
     - gitcode_id: zqwenn
@@ -134,7 +131,6 @@ repositories:
     - gitcode_id: wangmin0104
     - gitcode_id: renyujin
     - gitcode_id: zichun_ye
-    - gitcode_id: adrian07110
     - gitcode_id: chuboning
     - gitcode_id: yang-binrong
     - gitcode_id: chenrayray
@@ -152,9 +148,10 @@ repositories:
   - path:
     - docs
     - README.zh.md
+    - "*.md"
+    - "**/*.md"
     committers:
     - gitcode_id: li_jing_hw
-    - gitcode_id: liwei386
     - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy

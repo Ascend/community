@@ -1,5 +1,5 @@
 name: core
-description: Torch-NPU核心适配层开发，负责torch_npu扩展库及算子插件op-plugin的设计、实现与维护
+description: TorchNPU核心适配层开发，负责TorchNPU扩展库及算子插件OpPlugin的设计、实现与维护
 mailing_list: NA
 meeting_url: NA
 mentors: []
@@ -10,7 +10,6 @@ repositories:
   - Ascend/pytorch
   committers:
   - gitcode_id: li_jing_hw
-  - gitcode_id: liwei386
   - gitcode_id: liangsongwei
   - gitcode_id: zqwenn
   - gitcode_id: dilililiwhy
@@ -24,12 +23,10 @@ repositories:
   - gitcode_id: liujunzhu
   - gitcode_id: zichun_ye
   - gitcode_id: anyrenwei
-  - gitcode_id: adrian07110
   - gitcode_id: chuboning
   - gitcode_id: renyujin
   reviewers:
   - gitcode_id: li_jing_hw
-  - gitcode_id: liwei386
   - gitcode_id: liangsongwei
   - gitcode_id: zqwenn
   - gitcode_id: dilililiwhy
@@ -50,7 +47,6 @@ repositories:
   - gitcode_id: huangyunlong2022
   - gitcode_id: chengpeng25
   - gitcode_id: daifu1234567
-  - gitcode_id: adrian07110
   - gitcode_id: renyujin
   - gitcode_id: huangjingwei
   entry_configs:
@@ -58,7 +54,6 @@ repositories:
     - torch_npu/npu
     committers:
     - gitcode_id: li_jing_hw
-    - gitcode_id: liwei386
     - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy
@@ -71,7 +66,6 @@ repositories:
     - gitcode_id: chujinjin
     - gitcode_id: liujunzhu
     - gitcode_id: chuboning
-    - gitcode_id: adrian07110
     - gitcode_id: renyujin
     reviewers:
     - gitcode_id: daifu1234567
@@ -80,7 +74,6 @@ repositories:
     - gitcode_id: ffmh
     - gitcode_id: wanglijun55
     - gitcode_id: li_jing_hw
-    - gitcode_id: liwei386
     - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy
@@ -98,7 +91,6 @@ repositories:
     - gitcode_id: ffmh
     - gitcode_id: huangyunlong2022
     - gitcode_id: chengpeng25
-    - gitcode_id: adrian07110
     - gitcode_id: renyujin
   - path:
     - torch_npu/profiler
@@ -109,7 +101,6 @@ repositories:
     - gitcode_id: chenhao_1209
     - gitcode_id: wangchao285
     - gitcode_id: li_jing_hw
-    - gitcode_id: liwei386
     - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy
@@ -121,13 +112,11 @@ repositories:
     - gitcode_id: medivh-x
     - gitcode_id: chujinjin
     - gitcode_id: liujunzhu
-    - gitcode_id: adrian07110
     - gitcode_id: renyujin
     reviewers:
     - gitcode_id: chenhao_1209
     - gitcode_id: wangchao285
     - gitcode_id: li_jing_hw
-    - gitcode_id: liwei386
     - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy
@@ -146,13 +135,11 @@ repositories:
     - gitcode_id: huangyunlong2022
     - gitcode_id: chengpeng25
     - gitcode_id: daifu1234567
-    - gitcode_id: adrian07110
     - gitcode_id: renyujin
 - repo:
   - Ascend/op-plugin
   committers:
   - gitcode_id: li_jing_hw
-  - gitcode_id: liwei386
   - gitcode_id: liangsongwei
   - gitcode_id: dilililiwhy
   - gitcode_id: zqwenn
@@ -161,13 +148,11 @@ repositories:
   - gitcode_id: wangmin0104
   - gitcode_id: renyujin
   - gitcode_id: zichun_ye
-  - gitcode_id: adrian07110
   - gitcode_id: chuboning
   - gitcode_id: yang-binrong
   - gitcode_id: chujinjin
   reviewers:
   - gitcode_id: li_jing_hw
-  - gitcode_id: liwei386
   - gitcode_id: liangsongwei
   - gitcode_id: dilililiwhy
   - gitcode_id: zqwenn
@@ -187,7 +172,6 @@ repositories:
   - gitcode_id: wuyi_huawei
   - gitcode_id: songkai111
   - gitcode_id: zichun_ye
-  - gitcode_id: adrian07110
   - gitcode_id: TonyYA
   - gitcode_id: yang-binrong
   - gitcode_id: shen_weiling
@@ -197,7 +181,6 @@ repositories:
   - Ascend/Tensorpipe
   committers:
   - gitcode_id: li_jing_hw
-  - gitcode_id: liwei386
   - gitcode_id: liangsongwei
   - gitcode_id: zqwenn
   - gitcode_id: dilililiwhy
@@ -206,7 +189,6 @@ repositories:
   - gitcode_id: wangmin0104
   reviewers:
   - gitcode_id: li_jing_hw
-  - gitcode_id: liwei386
   - gitcode_id: liangsongwei
   - gitcode_id: zqwenn
   - gitcode_id: dilililiwhy
@@ -222,7 +204,6 @@ repositories:
   - Ascend/vision
   committers:
   - gitcode_id: li_jing_hw
-  - gitcode_id: liwei386
   - gitcode_id: liangsongwei
   - gitcode_id: zqwenn
   - gitcode_id: dilililiwhy
@@ -231,7 +212,6 @@ repositories:
   - gitcode_id: wangmin0104
   reviewers:
   - gitcode_id: li_jing_hw
-  - gitcode_id: liwei386
   - gitcode_id: liangsongwei
   - gitcode_id: zqwenn
   - gitcode_id: dilililiwhy

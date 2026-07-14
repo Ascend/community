@@ -3,12 +3,22 @@ description: 昇腾平台提供了PyTorch适配插件Ascend Extension for PyTorc
 tc_members:
   - gitcode_id: li_jing_hw
     email: lijing202@huawei.com
-  - gitcode_id: liwei386
-    email: liwei386@huawei.com
-  - gitcode_id: htchu
-    email: chuhaotian2@huawei.com
-  - gitcode_id: dilililiwhy
-    email: why.wuhuanyu@huawei.com
+  - gitcode_id: guoqi1024
+    email: guoqi5@huawei.com
+  - gitcode_id: ffrog
+    email: lijiawei19@huawei.com
+  - gitcode_id: wjlflyer
+    email: wangjialin21@huawei.com
+  - gitcode_id: chujinjin
+    email: chujinjin52@huawei.com
+  - gitcode_id: anyrenwei
+    email: zhangrenwei1@huawei.com
+  - gitcode_id: suhaibo
+    email: suhaibo1@huawei.com
+  - gitcode_id: qinchuanyu
+    email: qinchuanyu@huawei.com
+  - gitcode_id: medivh-x
+    email: xuepeng4@huawei.com
 
 sigs:
   - sig_name: core

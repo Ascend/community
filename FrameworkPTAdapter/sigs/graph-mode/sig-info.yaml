@@ -1,5 +1,5 @@
 name: graph-mode
-description: Torch-NPU图模式编译优化，聚焦Dynamo、Inductor、NPUGraph等核心技术
+description: TorchNPU图模式编译优化，聚焦Dynamo、Inductor、NPUGraph等核心技术
 mailing_list: NA
 meeting_url: NA
 mentors: []
@@ -19,9 +19,7 @@ repositories:
     - gitcode_id: anyrenwei
     - gitcode_id: zichun_ye
     - gitcode_id: suhaibo
-    - gitcode_id: adrian07110
     - gitcode_id: li_jing_hw
-    - gitcode_id: liwei386
     - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy
@@ -41,7 +39,6 @@ repositories:
     - gitcode_id: rain-666
     - gitcode_id: weizhan4
     - gitcode_id: li_jing_hw
-    - gitcode_id: liwei386
     - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
     - gitcode_id: dilililiwhy
@@ -61,7 +58,6 @@ repositories:
     - gitcode_id: crazyDannyBoy
     - gitcode_id: chengpeng25
     - gitcode_id: daifu1234567
-    - gitcode_id: adrian07110
     - gitcode_id: renyujin
     - gitcode_id: TonyYA
 - repo:
