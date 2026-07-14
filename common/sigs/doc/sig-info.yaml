@@ -22,6 +22,12 @@ committers:
 - gitcode_id: xyy_doc
   name: 姚歆毅
   email: yaoxinyi2@huawei.com
+- gitcode_id: Xin_811263
+  name: 贾丽欣
+  email: jialixin@huawei.com
+- gitcode_id: liqian79
+  name: 李倩
+  email: liqian79@huawei.com
 - gitcode_id: lee_jihae
   name: LEE JIHAE
   email: lee.jihae1@huawei.com
@@ -30,6 +36,8 @@ reviewers:
 - gitcode_id: evakkkkkkk
 - gitcode_id: xyy_doc
 - gitcode_id: lee_jihae
+- gitcode_id: Xin_811263
+- gitcode_id: liqian79
 - gitcode_id: xiejunqi
 - gitcode_id: Ww7012
 - gitcode_id: cherry_03
