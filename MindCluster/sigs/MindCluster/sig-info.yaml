@@ -113,6 +113,7 @@ repositories:
   - gitcode_id: tands7
   - gitcode_id: wang-ruiju
   - gitcode_id: yangpeng197
+  - gitcode_id: xiangpx
   reviewers:
   - gitcode_id: swagglian_gitcode
   - gitcode_id: wuqiangroy
@@ -127,6 +128,11 @@ repositories:
   - gitcode_id: stitch27
   - gitcode_id: u013217006
   - gitcode_id: chenzhongnan
+  - gitcode_id: xiangpx
+  - gitcode_id: zja4gitcode
+  - gitcode_id: wangtianyul
+  - gitcode_id: lijiang007
+  - gitcode_id: qq_31502577
   branch_configs:
   - branch:
     - 5.0.0
