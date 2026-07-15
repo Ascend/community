@@ -46,6 +46,8 @@ repositories:
     name: 兰鑫
   - gitcode_id: deepSeekya
     name: 陈治涵
+  - gitcode_id: lijiang007
+    name: 蒋立
   branch_configs:
   - branch:
     - branch_v26.0.0

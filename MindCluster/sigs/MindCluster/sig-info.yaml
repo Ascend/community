@@ -162,6 +162,7 @@ repositories:
   - gitcode_id: deepSeekya
   - gitcode_id: liujp20
   - gitcode_id: wuqiangroy
+  - gitcode_id: lijiang007
 - repo:
   - Ascend/perf-reference-ascend
   committers:
