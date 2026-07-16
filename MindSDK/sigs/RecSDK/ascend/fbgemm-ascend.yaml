@@ -4,3 +4,15 @@ type: public
 branches:
   - name: main
     type: protected
+  - name: v1.5.0
+    type: protected
+  - name: v1.5.0-26.1.0
+    type: protected
+  - name: v1.2.0
+    type: protected
+  - name: v1.2.0-26.1.0
+    type: protected
+  - name: v1.1.0
+    type: protected
+  - name: v1.1.0-26.1.0
+    type: protected

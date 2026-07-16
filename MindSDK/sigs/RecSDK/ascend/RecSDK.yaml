@@ -9,6 +9,10 @@ branches:
     type: protected
   - name: develop
     type: protected
+  - name: branch_v26.0.0
+    type: protected
+  - name: branch_v26.1.0
+    type: protected
   - name: branch_v7.1.0-RC1
     type: protected
   - name: branch_v7.0.0-RC1
