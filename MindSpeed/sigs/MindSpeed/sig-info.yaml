@@ -45,6 +45,7 @@ repositories:
     - gitcode_id: gp513
     reviewers:
     - gitcode_id: lee_jihae
+    - gitcode_id: Xin_811263
     - gitcode_id: kali00
     - gitcode_id: LQ1206
 - repo:
@@ -68,6 +69,7 @@ repositories:
     - gitcode_id: gp513
     reviewers:
     - gitcode_id: lee_jihae
+    - gitcode_id: Xin_811263
     - gitcode_id: LQ1206
 - repo:
   - Ascend/MindSpeed-Core-MS
