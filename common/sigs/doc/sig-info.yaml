@@ -31,6 +31,9 @@ committers:
 - gitcode_id: lee_jihae
   name: LEE JIHAE
   email: lee.jihae1@huawei.com
+- gitcode_id: liqian79
+  name: 李倩
+  email: liqian79@huawei.com
 reviewers:
 - gitcode_id: xzm123
 - gitcode_id: evakkkkkkk
@@ -41,6 +44,7 @@ reviewers:
 - gitcode_id: xiejunqi
 - gitcode_id: Ww7012
 - gitcode_id: cherry_03
+- gitcode_id: liqian79
 repositories:
 - repo:
   - Ascend/docs
