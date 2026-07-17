@@ -5,3 +5,10 @@ branches:
   - name: master
     type: protected
   - name: Agent_merge_branch
+    type: protected
+  - name: branch_v26.0.0
+    type: protected
+  - name: experimental
+    type: protected
+  - name: update-pr-template
+    type: protected

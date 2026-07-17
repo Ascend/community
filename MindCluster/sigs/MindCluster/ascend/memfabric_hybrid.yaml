@@ -6,3 +6,9 @@ branches:
     type: protected
   - name: develop
     type: protected
+  - name: release/1.1
+    type: protected
+  - name: v1.0.0
+    type: protected
+  - name: br_embricks_develop
+    type: protected

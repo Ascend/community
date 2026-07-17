@@ -26,3 +26,19 @@ branches:
     type: protected
   - name: 5.0.0
     type: protected
+  - name: 7.2.RC1
+    type: protected
+  - name: tech_v26.2.0_agentos
+    type: protected
+  - name: appliance_deployer
+    type: protected
+  - name: 26.0.0
+    type: protected
+  - name: branch_v26.1.0
+    type: protected
+  - name: br_open_claw
+    type: protected
+  - name: 7.3.0
+    type: protected
+  - name: alan-deployer
+    type: protected

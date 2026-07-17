@@ -29,3 +29,19 @@ branches:
     type: protected
   - name: branch_v6.0.0
     type: protected
+  - name: develop_examples_and_tools
+    type: protected
+  - name: develop_hbm_save
+    type: protected
+  - name: branch_v7.3.0-RC1
+    type: protected
+  - name: develop_embcache
+    type: protected
+  - name: branch_v7.2.0-RC1
+    type: protected
+  - name: experimental
+    type: protected
+  - name: develop_torchrec150_poc
+    type: protected
+  - name: feat_ngo
+    type: protected

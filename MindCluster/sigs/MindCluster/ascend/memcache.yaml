@@ -6,3 +6,11 @@ branches:
     type: protected
   - name: develop
     type: protected
+  - name: release/1.1
+    type: protected
+  - name: br_feature_ssd_pool
+    type: protected
+  - name: v1.0.0
+    type: protected
+  - name: br_embedding_develop
+    type: protected

@@ -29,3 +29,13 @@ branches:
     type: protected
   - name: 20210330-V2.0.1-bugfix
     type: protected
+  - name: branch_v26.0.0
+    type: protected
+  - name: branch_v7.3.0
+    type: protected
+  - name: branch_v7.2.RC1
+    type: protected
+  - name: branch_v26.1.0
+    type: protected
+  - name: experimental
+    type: protected

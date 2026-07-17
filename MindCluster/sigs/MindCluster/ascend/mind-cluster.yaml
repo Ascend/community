@@ -5,6 +5,7 @@ branches:
   - name: master
     type: protected
   - name: slownode
+    type: protected
   - name: fault-diag-online
     type: protected
   - name: branch_v7.1.RC1

@@ -4,3 +4,5 @@ type: public
 branches:
   - name: master
     type: protected
+  - name: out
+    type: protected

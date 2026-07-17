@@ -4,3 +4,7 @@ type: public
 branches:
   - name: master
     type: protected
+  - name: branch_v26.1.0
+    type: protected
+  - name: branch_v26.0.0
+    type: protected
