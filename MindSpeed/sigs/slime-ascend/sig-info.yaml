@@ -11,10 +11,12 @@ repositories:
   committers:
   - gitcode_id: zhoubeirong
   - gitcode_id: wucong25
+  - gitcode_id: McFlurry100
   reviewers:
   - gitcode_id: zhoubeirong
   - gitcode_id: wucong25
   - gitcode_id: may_feimei
+  - gitcode_id: McFlurry100
   - gitcode_id: yezhibei
   - gitcode_id: yaochao20
   - gitcode_id: xiazhahe
@@ -22,7 +24,6 @@ repositories:
   - gitcode_id: quancs001
   - gitcode_id: Hcm03
   - gitcode_id: zjchenn
-  - gitcode_id: yezhibei
   - gitcode_id: hanhan-networking
   entry_configs:
   - path:
@@ -30,6 +31,7 @@ repositories:
     committers:
     - gitcode_id: zhoubeirong
     - gitcode_id: wucong25
+    - gitcode_id: McFlurry100
     reviewers:
     - gitcode_id: lee_jihae
     - gitcode_id: Xin_811263

@@ -49,6 +49,9 @@ sigs:
       - gitcode_id: wucong25
         name: 吴聪
         email: wucong25@huawei.com
+      - gitcode_id: McFlurry100
+        name: 张健翔
+        email: zhangjianxiang3@huawei.com
   - sig_name: MindSpeed-LLM
     maintainers: 
       - gitcode_id: leizhenzhen23
@@ -134,6 +137,9 @@ sigs:
       - gitcode_id: wucong25
         name: 吴聪
         email: wucong25@huawei.com
+      - gitcode_id: McFlurry100
+        name: 张健翔
+        email: zhangjianxiang3@huawei.com
       - gitcode_id: may_feimei
         name: 梅菲
         email: meifei5@huawei.com
