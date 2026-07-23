@@ -61,6 +61,9 @@ committers:
   - gitcode_id: DaiHuina1
     name: 戴慧娜
     email: daihuina1@huawei.com
+  - gitcode_id: htchu
+    name: 楚浩田
+    email: chuhaotian2@huawei.com
 repositories:
   - repo:
     - Ascend/agent-skills
