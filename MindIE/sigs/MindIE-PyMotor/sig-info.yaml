@@ -5,50 +5,79 @@ meeting_url: NA
 mentors: []
 repositories:
 - repo:
-  - Ascend/MindIE-PyMotor
+  - Ascend/MindIE-Motor
   committers:
   - gitcode_id: towncharlie
-  - gitcode_id: wumingjing
+    name: 王洋
+    email: kevin.wangyang@huawei.com
   - gitcode_id: whuguozili
+    name: 陈波
+    email: chenbo113@huawei.com
   - gitcode_id: ganglv
+    name: 吕刚
+    email: lvgang1@huawei.com
   - gitcode_id: codeDogPro
-  - gitcode_id: yjy_ac
-  - gitcode_id: tobking
-  - gitcode_id: Katrina-CXY
-  - gitcode_id: masiming
-  - gitcode_id: taojiovvo
-  - gitcode_id: wu_yushan
-  - gitcode_id: guanxinghua
-  - gitcode_id: zk123
-  - gitcode_id: senxiangms
-  - gitcode_id: you-zhiyuan-0511
-  - gitcode_id: pengxiao
-  - gitcode_id: evakkkkkkk
-  - gitcode_id: liqian79
-  reviewers:
-  - gitcode_id: limuyuan31
-  - gitcode_id: coding-lz
-  - gitcode_id: zhang-chi-119
-  - gitcode_id: dljzx
-  - gitcode_id: heartStrive
-  - gitcode_id: y1lou
-  - gitcode_id: zhang980530
-  - gitcode_id: hu-xinyi_555
+    name: 吕有辉
+    email: lvyouhui@huawei.com
   - gitcode_id: zhoujing101
-  - gitcode_id: zhangdiago
+    name: 周晶
+    email: zhoujing101@huawei.com
+  - gitcode_id: tobking
+    name: 王君
+    email: wangjun292@huawei.com
+  - gitcode_id: pengxiao
+    name: 彭晓
+    email: vince.pengxiao@huawei.com
   - gitcode_id: wenjinhust
+    name: 温劲
+    email: wenjin.sh@huawei.com
+  - gitcode_id: liqian79
+    name: 李倩
+    email: liqian79@huawei.com
+  reviewers:
+  - gitcode_id: y1lou
+    name: 娄义
+    email: louyi6@huawei.com
+  - gitcode_id: hu-xinyi_555
+    name: 胡心仪
+    email: huxinyi9@huawei.com
   - gitcode_id: xiao-qing123
-  - gitcode_id: ella07
-  - gitcode_id: renxiaolong12
+    name: 肖庆
+    email: xiaoqing14@h-partners.com
+  - gitcode_id: qq_40172610
+    name: 陈超峰
+    email: chenchaofeng5@huawei.com
+  - gitcode_id: weixin_63825906
+    name: 高鹏
+    email: gaopeng140@huawei.com
+  - gitcode_id: LinWei100
+    name: 林炜
+    email: linwei100@huawei.com
+  - gitcode_id: lbr711
+    name: 刘泊儒
+    email: liuboru1@huawei.com
+  - gitcode_id: zhang980530
+    name: 张灏
+    email: zhanghao680@h-partners.com
+  - gitcode_id: mindie_yangan
+    name: 杨安
+    email: yangan7@h-partners.com
+  - gitcode_id: qq_46749096
+    name: 伍志能
+    email: wuzhineng@huawei.com
+
   branch_configs:
   - branch:
     - master
     - dev
     branch_keeper:
-    - gitcode_id: pengxiao
-    - gitcode_id: limuyuan31
-    - gitcode_id: wumingjing
+    - gitcode_id: tobking
+      name: 王君
+      email: wangjun292@huawei.com
     - gitcode_id: towncharlie
+      name: 王洋
+      email: kevin.wangyang@huawei.com
     - gitcode_id: whuguozili
-
+      name: 陈波
+      email: chenbo113@huawei.com
 
