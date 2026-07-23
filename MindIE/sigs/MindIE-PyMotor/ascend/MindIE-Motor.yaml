@@ -1,4 +1,5 @@
-name: MindIE-PyMotor
+name: MindIE-Motor
+rename_from: MindIE-PyMotor
 description: 昇腾自研推理集群管理框架
 type: public
 branches:
