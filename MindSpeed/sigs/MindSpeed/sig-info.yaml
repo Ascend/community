@@ -131,3 +131,13 @@ repositories:
   - gitcode_id: Liz_
   - gitcode_id: mingzhenwang
   - gitcode_id: Muuyo
+- repo:
+  - Ascend/TorchTitanTurbo
+  committers:
+  - gitcode_id: JialiZheng1
+  - gitcode_id: gp513
+  reviewers:
+  - gitcode_id: JialiZheng1
+  - gitcode_id: gp513
+  - gitcode_id: wuweiqiang24
+  - gitcode_id: Jia_Austin

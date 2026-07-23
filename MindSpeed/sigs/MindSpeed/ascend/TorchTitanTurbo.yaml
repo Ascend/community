@@ -1,0 +1,6 @@
+name: TorchTitanTurbo
+description: 提供亲和昇腾NPU的Torch实验性加速特性
+type: public
+branches:
+  - name: main
+    type: protected
