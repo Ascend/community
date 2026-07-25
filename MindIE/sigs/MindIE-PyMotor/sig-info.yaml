@@ -34,6 +34,10 @@ repositories:
   - gitcode_id: liqian79
     name: 李倩
     email: liqian79@huawei.com
+  - gitcode_id: m635761952
+    name: 莫宇
+    email: 635761952@qq.com
+
   reviewers:
   - gitcode_id: y1lou
     name: 娄义
@@ -65,6 +69,12 @@ repositories:
   - gitcode_id: qq_46749096
     name: 伍志能
     email: wuzhineng@huawei.com
+  - gitcode_id: renxiaolong12
+    name: 任晓龙
+    email: renxiaolong8@h-partners.com
+  - gitcode_id: ella07
+    name: 谢昌秀
+    email: xiechangxiu3@h-partners.com
 
   branch_configs:
   - branch:
