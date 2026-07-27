@@ -94,9 +94,6 @@ sigs:
       - gitcode_id: ly-qianxiao0309
         name: 廖宴
         email: liaoyan7@huawei.com
-      - gitcode_id: leo920320
-        name: 刘鹏程
-        email: liupengcheng8@huawei.com
       - gitcode_id: tangke28
         name: 唐珂
         email: tangke28@huawei.com
@@ -131,6 +128,9 @@ sigs:
       - gitcode_id: chenhao_1209
         name: 陈豪
         email: chenhao61@huawei.com
+      - gitcode_id: leo920320
+        name: 刘鹏程
+        email: liupengcheng8@huawei.com        
   - sig_name: sig-mspti
     maintainers:
       - gitcode_id: kali20gakki1
@@ -151,6 +151,9 @@ sigs:
       - gitcode_id: chenhao_1209
         name: 陈豪
         email: chenhao61@huawei.com
+      - gitcode_id: leo920320
+        name: 刘鹏程
+        email: liupengcheng8@huawei.com         
   - sig_name: sig-msmemscope
     maintainers:
       - gitcode_id: Martin_M
@@ -184,12 +187,18 @@ sigs:
       - gitcode_id: jhon-117
         name: 方锴
         email: fangkai15@huawei.com
-      - gitcode_id: mjsz11
-        name: 刘成举
-        email: liuchengju5@huawei.com
+      - gitcode_id: leo920320
+        name: 刘鹏程
+        email: liupengcheng8@huawei.com
+      - gitcode_id: chenhao_1209
+        name: 陈豪
+        email: chenhao61@huawei.com        
       - gitcode_id: yaohan404
         name: 姚晗
         email: yaohan8@huawei.com
+      - gitcode_id: kali20gakki1
+        name: 张伟
+        email: zhangwei983@huawei.com        
   - sig_name: sig-msmodeling
     maintainers:
       - gitcode_id: panyj1993
@@ -218,6 +227,9 @@ sigs:
       - gitcode_id: chenhao_1209
         name: 陈豪
         email: chenhao61@huawei.com
+      - gitcode_id: leo920320
+        name: 刘鹏程
+        email: liupengcheng8@huawei.com         
   - sig_name: sig-msmonitor
     maintainers:
       - gitcode_id: kali20gakki1
