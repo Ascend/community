@@ -70,24 +70,3 @@ repositories:
     name: 高航
   - gitcode_id: damttty
     name: 叶羽铭
-- repo:
-  - Ascend/ascendc-kernelgen-data
-  committers:
-  - gitcode_id: rxtfeng
-    name: 冯彤
-  - gitcode_id: DaiHuina1
-    name: 戴慧娜
-  - gitcode_id: zhaolinlin
-    name: 赵林林
-  reviewers:
-  - gitcode_id: rxtfeng
-    name: 冯彤
-  - gitcode_id: DaiHuina1
-    name: 戴慧娜
-  - gitcode_id: zhaolinlin
-    name: 赵林林
-  - gitcode_id: liuyy611
-    name: 刘莹莹
-  - gitcode_id: gcw_SUaZx3UQ
-    name: 张琪家
-  

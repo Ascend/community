@@ -3,7 +3,10 @@ description: NA
 mailing_list: NA
 meeting_url: NA
 mentors: []
-committers:
+repositories:
+- repo:
+  - Ascend/agent-skills
+  committers:
   - gitcode_id: lu_lucas
     name: 吕坤
     email: lvkun@huawei.com
@@ -64,6 +67,23 @@ committers:
   - gitcode_id: htchu
     name: 楚浩田
     email: chuhaotian2@huawei.com
-repositories:
-  - repo:
-    - Ascend/agent-skills
+- repo:
+  - Ascend/ascendc-kernelgen-data
+  committers:
+  - gitcode_id: rxtfeng
+    name: 冯彤
+  - gitcode_id: DaiHuina1
+    name: 戴慧娜
+  - gitcode_id: zhaolinlin
+    name: 赵林林
+  reviewers:
+  - gitcode_id: rxtfeng
+    name: 冯彤
+  - gitcode_id: DaiHuina1
+    name: 戴慧娜
+  - gitcode_id: zhaolinlin
+    name: 赵林林
+  - gitcode_id: liuyy611
+    name: 刘莹莹
+  - gitcode_id: gcw_SUaZx3UQ
+    name: 张琪家
