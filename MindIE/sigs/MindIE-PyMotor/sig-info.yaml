@@ -39,6 +39,12 @@ repositories:
     email: 635761952@qq.com
 
   reviewers:
+  - gitcode_id: Jechin
+    name: 於泽辰
+    email: yuzechen1@huawei.com
+  - gitcode_id: yilunh
+    name: 韩依伦
+    email: hanyilun1@huawei.com
   - gitcode_id: y1lou
     name: 娄义
     email: louyi6@huawei.com
@@ -80,6 +86,7 @@ repositories:
   - branch:
     - master
     - dev
+    - v3.1.0
     branch_keeper:
     - gitcode_id: tobking
       name: 王君
