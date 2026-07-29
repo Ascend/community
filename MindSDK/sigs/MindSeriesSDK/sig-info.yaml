@@ -9,11 +9,8 @@ repositories:
 - repo:
   - Ascend/IndexSDK
   - Ascend/MultimodalSDK
-  - Ascend/VisionSDK
-  - Ascend/RAGSDK
-  - Ascend/MindInferenceService
   - Ascend/faiss
-  - Ascend/text-embeddings-inference
+  - Ascend/MindInferenceService
   committers:
   - gitcode_id: yihao1234
     name: 易浩
@@ -26,8 +23,6 @@ repositories:
   reviewers:
   - gitcode_id: janusdu
     name: 杜利强
-  - gitcode_id: printSSS
-    name: 王婷
   - gitcode_id: qanly97
     name: 马千里
   - gitcode_id: chasefhb
@@ -46,14 +41,51 @@ repositories:
     name: 兰鑫
   - gitcode_id: deepSeekya
     name: 陈治涵
-  - gitcode_id: lijiang007
-    name: 蒋立
   branch_configs:
   - branch:
     - branch_v26.0.0
     branch_keeper:                    #branch_keeper指仓库某个分支的版本经理角色，此角色有权限对PR评论/merge，打上keeper_approved标签
     - gitcode_id: chenyuanming008
     - gitcode_id: xiangjie10
+- repo:
+  - Ascend/VisionSDK
+  - Ascend/RAGSDK
+  - Ascend/text-embeddings-inference
+  committers:
+  - gitcode_id: xiangjie10
+    name: 向杰
+  - gitcode_id: lijiang007
+    name: 蒋立
+  - gitcode_id: xavier_zw
+    name: 曾伟
+  - gitcode_id: xiangpx
+    name: 项攀霄
+  reviewers:
+  - gitcode_id: janusdu
+    name: 杜利强
+  - gitcode_id: printSSS
+    name: 王婷
+  - gitcode_id: qanly97
+    name: 马千里
+  - gitcode_id: damttty
+    name: 叶羽铭
+  - gitcode_id: wangyongjun
+    name: 王永俊
+  - gitcode_id: Datoo-J
+    name: 周靖
+  - gitcode_id: xxzzqqvvqq
+    name: 杨小伟
+  - gitcode_id: wangtianyul
+    name: 王天宇
+  - gitcode_id: zja4gitcode
+    name: 周健安
+  branch_configs:
+  - branch:
+    - branch_v26.0.0
+    branch_keeper:                    #branch_keeper指仓库某个分支的版本经理角色，此角色有权限对PR评论/merge，打上keeper_approved标签
+    - gitcode_id: chenyuanming008
+    - gitcode_id: xiangjie10
+    - gitcode_id: qq_31502577
 - repo:
   - Ascend/mindsdk-referenceapps
   committers:
@@ -65,6 +97,8 @@ repositories:
     name: 向杰
   - gitcode_id: yujinzheng
     name: 于金正
+  - gitcode_id: lijiang007
+    name: 蒋立
   reviewers:
   - gitcode_id: janusdu
     name: 杜利强
@@ -88,6 +122,18 @@ repositories:
     name: 兰鑫
   - gitcode_id: deepSeekya
     name: 陈治涵
+  - gitcode_id: Datoo-J
+    name: 周靖
+  - gitcode_id: xxzzqqvvqq
+    name: 杨小伟
+  - gitcode_id: wangtianyul
+    name: 王天宇
+  - gitcode_id: zja4gitcode
+    name: 周健安
+  - gitcode_id: xavier_zw
+    name: 曾伟
+  - gitcode_id: xiangpx
+    name: 项攀霄
   entry_configs:
   - path:
     - AgentSDK/data_generation_platform

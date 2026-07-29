@@ -53,6 +53,9 @@ sigs:
       - gitcode_id: yihao1234
         name: 易浩
         email: yihao6@huawei.com
+      - gitcode_id: lijiang007
+        name: 蒋立
+        email: jiangli67@huawei.com
   - sig_name: RecSDK
     maintainers: 
       - gitcode_id: u011801161
