@@ -1,5 +1,5 @@
-name: FrameworkPTAdapter
-description: 昇腾平台提供了PyTorch适配插件Ascend Extension for PyTorch，使得原生PyTorch模型可以方便的在昇腾平台上执行。
+name: AscendForPyTorch
+description: 昇腾平台提供了PyTorch适配插件TorchNPU，使得原生PyTorch模型可以方便的在昇腾平台上执行。
 tc_members:
   - gitcode_id: li_jing_hw
     email: lijing202@huawei.com
@@ -53,13 +53,3 @@ sigs:
         email: chenxinrui11@huawei.com
       - gitcode_id: huangjingwei
         email: huangjingwei4@huawei.com
-  - sig_name: others
-    maintainers:
-      - gitcode_id: Ginray1
-        email: 18667882700@163.com
-      - gitcode_id: fightingzhen
-        email: congzhen@huawei.com
-      - gitcode_id: jihuazhong
-        email: jihuazhong1@huawei.com
-      - gitcode_id: dilililiwhy
-        email: why.wuhuanyu@huawei.com

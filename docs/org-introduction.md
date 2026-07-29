@@ -15,14 +15,10 @@
   </tr>
   <tr>
     <td>
-      <span style="font-size:16px"><a href="https://gitcode.com/Ascend/pytorch">torch_npu</a> - Ascend Extension for PyTorch，适配PyTorch框架</span>
-      <br>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <span style="font-size:16px"><a href="https://gitcode.com/Ascend/torchair">TorchAir</a> - torch_npu 的图模式能力扩展库</span>
-      <br>
+      <span style="font-size:16px">Ascend for PyTorch</span><br>
+      <span style="font-size:16px">・<a href="https://gitcode.com/Ascend/pytorch">TorchNPU</a> - 基于昇腾NPU的PyTorch适配插件</span><br>
+      <span style="font-size:16px">・<a href="https://gitcode.com/Ascend/op-plugin">OpPlugin</a> - TorchNPU的算子适配插件</span><br>
+      <span style="font-size:16px">・<a href="https://gitcode.com/Ascend/torchair">TorchAir</a> - TorchNPU的图模式能力扩展库</span><br>
     </td>
   </tr>
   <tr>

@@ -39,6 +39,7 @@ repositories:
     - gitcode_id: liujunzhu
     - gitcode_id: chuboning
     - gitcode_id: chenrayray
+    - gitcode_id: zyw-hw
     reviewers:
     - gitcode_id: lee_jihae
     - gitcode_id: LQ1206
@@ -72,6 +73,7 @@ repositories:
     - gitcode_id: crazyDannyBoy
     - gitcode_id: chuboning
     - gitcode_id: chenrayray
+    - gitcode_id: zyw-hw
     reviewers:
     - gitcode_id: li_jing_hw
     - gitcode_id: liangsongwei
@@ -134,6 +136,7 @@ repositories:
     - gitcode_id: chuboning
     - gitcode_id: yang-binrong
     - gitcode_id: chenrayray
+    - gitcode_id: zyw-hw
     reviewers:
     - gitcode_id: lee_jihae
     - gitcode_id: LQ1206
@@ -159,6 +162,7 @@ repositories:
     - gitcode_id: htchu
     - gitcode_id: wangmin0104
     - gitcode_id: chenrayray
+    - gitcode_id: zyw-hw
     reviewers:
     - gitcode_id: lee_jihae
     - gitcode_id: LQ1206
@@ -188,3 +192,89 @@ repositories:
     - gitcode_id: lyx324521
     - gitcode_id: gitcode-chenjiao
     - gitcode_id: lyz0328
+- repo:
+  - Ascend/modelzoo
+  committers:
+  - gitcode_id: Ginray1
+  - gitcode_id: fightingzhen
+  reviewers:
+  - gitcode_id: Ginray1
+  - gitcode_id: fightingzhen
+  - gitcode_id: mamba-chen
+  - gitcode_id: fightingzhen
+  - gitcode_id: calvinhuang
+  - gitcode_id: cheetah-sun
+  - gitcode_id: humphrey0007
+  - gitcode_id: xiaolan_1
+  - gitcode_id: jayhua
+  - gitcode_id: A1wayzBeenHere
+  - gitcode_id: jin-yongxu
+  - gitcode_id: addsubmuldiv
+  - gitcode_id: cqq_wink
+
+- repo:
+  - Ascend/modelzoo-GPL
+  committers:
+  - gitcode_id: Ginray1
+  - gitcode_id: fightingzhen
+  - gitcode_id: gp513
+  - gitcode_id: dilililiwhy
+  - gitcode_id: niushiya
+  reviewers:
+  - gitcode_id: Ginray1
+  - gitcode_id: fightingzhen
+  - gitcode_id: gp513
+  - gitcode_id: dilililiwhy
+  - gitcode_id: niushiya
+  - gitcode_id: pu-zhe
+  - gitcode_id: LJ_1998
+  - gitcode_id: mamba-chen
+  - gitcode_id: fightingzhen
+  - gitcode_id: calvinhuang
+  - gitcode_id: cheetah-sun
+  - gitcode_id: humphrey0007
+  - gitcode_id: xiaolan_1
+  - gitcode_id: jayhua
+  - gitcode_id: A1wayzBeenHere
+  - gitcode_id: jin-yongxu
+  - gitcode_id: addsubmuldiv
+  - gitcode_id: cqq_wink
+  - gitcode_id: zouyizhou
+  - gitcode_id: wangzihan-zzz
+- repo:
+  - Ascend/ModelZoo-PyTorch
+  committers:
+  - gitcode_id: Ginray1
+  - gitcode_id: fightingzhen
+  - gitcode_id: gp513
+  - gitcode_id: dilililiwhy
+  - gitcode_id: hhhzhuyizhi
+  - gitcode_id: htwang
+  - gitcode_id: fengliangjun
+  - gitcode_id: guowenna1
+  - gitcode_id: niushiya
+  reviewers:
+  - gitcode_id: Ginray1
+  - gitcode_id: fightingzhen
+  - gitcode_id: gp513
+  - gitcode_id: dilililiwhy
+  - gitcode_id: hhhzhuyizhi
+  - gitcode_id: htwang
+  - gitcode_id: fengliangjun
+  - gitcode_id: guowenna1
+  - gitcode_id: niushiya
+  - gitcode_id: pu-zhe
+  - gitcode_id: LJ_1998
+  - gitcode_id: mamba-chen
+  - gitcode_id: fightingzhen
+  - gitcode_id: calvinhuang
+  - gitcode_id: cheetah-sun
+  - gitcode_id: humphrey0007
+  - gitcode_id: xiaolan_1
+  - gitcode_id: jayhua
+  - gitcode_id: A1wayzBeenHere
+  - gitcode_id: jin-yongxu
+  - gitcode_id: addsubmuldiv
+  - gitcode_id: cqq_wink
+  - gitcode_id: zouyizhou
+  - gitcode_id: wangzihan-zzz
