@@ -43,6 +43,9 @@ tc_members:
   - gitcode_id: pluto1314
     name: 张源川
     email: zhangyuanchuan@huawei.com
+  - gitcode_id: yujinzheng
+    name: 于金正
+    email: yujinzheng@huawei.com
 
 sigs:
   - sig_name: MindSeriesSDK
