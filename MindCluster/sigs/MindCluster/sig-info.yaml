@@ -219,7 +219,6 @@ repositories:
   - gitcode_id: wuqiangroy
   branch_configs:
   - branch:
-    - master
     - branch_v26.1.0
     branch_keeper: #branch_keeper指仓库某个分支的版本经理角色，此角色有权限对PR评论/merge，打上keeper_approved标签
     - gitcode_id: chenyuanming008
