@@ -1,0 +1,5 @@
+name: pytorch-ecosystem
+description: The official repository of Ascend for PyTorch ecological activities.
+type: public
+branches:
+  - name: master
