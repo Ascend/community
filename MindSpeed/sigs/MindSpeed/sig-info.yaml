@@ -35,6 +35,7 @@ repositories:
   - gitcode_id: Liz_
   - gitcode_id: mingzhenwang
   - gitcode_id: Muuyo
+  - gitcode_id: dao_qian
   entry_configs:
   - path:
       - docs
@@ -108,6 +109,7 @@ repositories:
   - gitcode_id: RyanWang1022
   - gitcode_id: mingzhenwang
   - gitcode_id: Muuyo
+  - gitcode_id: dao_qian
 - repo:
   - Ascend/FSDPTurbo
   committers:
@@ -131,6 +133,7 @@ repositories:
   - gitcode_id: Liz_
   - gitcode_id: mingzhenwang
   - gitcode_id: Muuyo
+  - gitcode_id: dao_qian
 - repo:
   - Ascend/TorchTitanTurbo
   committers:
