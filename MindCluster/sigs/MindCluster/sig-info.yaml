@@ -134,6 +134,13 @@ repositories:
   - gitcode_id: wangtianyul
   - gitcode_id: lijiang007
   - gitcode_id: qq_31502577
+  - gitcode_id: cmdpkqqq
+  - gitcode_id: longlivethepeople_
+  - gitcode_id: qq_36698204
+  - gitcode_id: qq_54233815
+  - gitcode_id: luoxuan2607
+  - gitcode_id: varChencheng
+  - gitcode_id: zzw_berry
   branch_configs:
   - branch:
     - 5.0.0
@@ -217,6 +224,14 @@ repositories:
   - gitcode_id: zhangyuqi28
   - gitcode_id: varChencheng
   - gitcode_id: wuqiangroy
+  - gitcode_id: cmdpkqqq
+  - gitcode_id: Deng-Han
+  - gitcode_id: longlivethepeople_
+  - gitcode_id: qq_54233815
+  - gitcode_id: luoxuan2607
+  - gitcode_id: wang-ruiju
+  - gitcode_id: wangfei-w
+  - gitcode_id: zzw_berry
   branch_configs:
   - branch:
     - branch_v26.1.0
