@@ -34,15 +34,21 @@ committers:
   - gitcode_id: xzm123
     name: 谢作孟
     email: xiezuomeng@huawei.com
-  - gitcode_id: evakkkkkkk
-    name: 康宇昕
-    email: kangyuxin@huawei.com
   - gitcode_id: xyy_doc
     name: 姚歆毅
     email: yaoxinyi2@huawei.com
   - gitcode_id: lee_jihae
     name: LEE JIHAE
     email: lee.jihae1@huawei.com
+  - gitcode_id: Xin_811263
+    name: 贾丽欣
+    email: jialixin@huawei.com
+  - gitcode_id: liqian79
+    name: 李倩
+    email: liqian79@huawei.com
+  - gitcode_id: ZhuXueDoc
+    name: 朱雪
+    email: zhuxue@huawei.com
 repositories:
   - repo:
       - Ascend/release-management
