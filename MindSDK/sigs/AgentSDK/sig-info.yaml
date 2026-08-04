@@ -70,6 +70,16 @@ repositories:
     name: 高航
   - gitcode_id: damttty
     name: 叶羽铭
+  - gitcode_id: freakycharlotte
+    name: 孙婷
+  - gitcode_id: evanTang
+    name: 唐灿辉
+  - gitcode_id: hidden178
+    name: 陈聪
+  - gitcode_id: tree-zby
+    name: 朱伯扬
+  - gitcode_id: qq_49552963
+    name: 叶蕴瑶
   branch_configs:
   - branch:
     - branch_v26.1.0
