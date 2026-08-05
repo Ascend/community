@@ -278,3 +278,17 @@ repositories:
   - gitcode_id: cqq_wink
   - gitcode_id: zouyizhou
   - gitcode_id: wangzihan-zzz
+- repo:
+  - Ascend/pytorch-ecosystem
+  committers:
+  - gitcode_id: linhan37
+  - gitcode_id: xushuaiyxf
+  - gitcode_id: helixing
+  - gitcode_id: qianxiyue
+  - gitcode_id: ltllt1
+  reviewers:
+  - gitcode_id: linhan37
+  - gitcode_id: xushuaiyxf
+  - gitcode_id: helixing
+  - gitcode_id: qianxiyue
+  - gitcode_id: ltllt1
