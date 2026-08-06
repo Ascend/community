@@ -50,6 +50,9 @@ sigs:
       - gitcode_id: keith_wa
         name: 王建新
         email: wangjianxin11@huawei.com
+      - gitcode_id: xzm123
+        name: 谢作孟
+        email: xiezuomeng@huawei.com
   - sig_name: sig-mstt
     maintainers: 
       - gitcode_id: kun_8
@@ -70,6 +73,9 @@ sigs:
       - gitcode_id: leo920320
         name: 刘鹏程
         email: liupengcheng8@huawei.com
+      - gitcode_id: xzm123
+        name: 谢作孟
+        email: xiezuomeng@huawei.com
   - sig_name: sig-msot
     maintainers:
       - gitcode_id: went_code
@@ -81,6 +87,9 @@ sigs:
       - gitcode_id: MTQ999
         name: 马天琪
         email: matianqi2@huawei.com
+      - gitcode_id: xzm123
+        name: 谢作孟
+        email: xiezuomeng@huawei.com
   - sig_name: sig-msinsight
     maintainers:
       - gitcode_id: ly-qianxiao0309
@@ -89,6 +98,9 @@ sigs:
       - gitcode_id: leo920320
         name: 刘鹏程
         email: liupengcheng8@huawei.com
+      - gitcode_id: xzm123
+        name: 谢作孟
+        email: xiezuomeng@huawei.com
   - sig_name: sig-mscommreport
     maintainers:
       - gitcode_id: ly-qianxiao0309
@@ -100,6 +112,9 @@ sigs:
       - gitcode_id: wuyulong17
         name: 吴毓龙
         email: wuyulong17@huawei.com
+      - gitcode_id: xzm123
+        name: 谢作孟
+        email: xiezuomeng@huawei.com
   - sig_name: sig-msprobe
     maintainers:
       - gitcode_id: kun_8
@@ -117,6 +132,9 @@ sigs:
       - gitcode_id: leo920320
         name: 刘鹏程
         email: liupengcheng8@huawei.com
+      - gitcode_id: xzm123
+        name: 谢作孟
+        email: xiezuomeng@huawei.com
   - sig_name: sig-msprof
     maintainers:
       - gitcode_id: kali20gakki1
@@ -130,7 +148,10 @@ sigs:
         email: chenhao61@huawei.com
       - gitcode_id: leo920320
         name: 刘鹏程
-        email: liupengcheng8@huawei.com        
+        email: liupengcheng8@huawei.com  
+      - gitcode_id: xzm123
+        name: 谢作孟
+        email: xiezuomeng@huawei.com      
   - sig_name: sig-mspti
     maintainers:
       - gitcode_id: kali20gakki1
@@ -153,7 +174,10 @@ sigs:
         email: chenhao61@huawei.com
       - gitcode_id: leo920320
         name: 刘鹏程
-        email: liupengcheng8@huawei.com         
+        email: liupengcheng8@huawei.com       
+      - gitcode_id: xzm123
+        name: 谢作孟
+        email: xiezuomeng@huawei.com  
   - sig_name: sig-msmemscope
     maintainers:
       - gitcode_id: Martin_M
@@ -165,6 +189,9 @@ sigs:
       - gitcode_id: wangchao285
         name: 王朝
         email: wangchao285@huawei.com
+      - gitcode_id: xzm123
+        name: 谢作孟
+        email: xiezuomeng@huawei.com
   - sig_name: sig-msmodelslim
     maintainers:
       - gitcode_id: panyj1993
@@ -179,6 +206,9 @@ sigs:
       - gitcode_id: keith_wa
         name: 王建新
         email: wangjianxin11@huawei.com
+      - gitcode_id: xzm123
+        name: 谢作孟
+        email: xiezuomeng@huawei.com
   - sig_name: sig-msserviceprofiler
     maintainers:
       - gitcode_id: panyj1993
@@ -198,7 +228,10 @@ sigs:
         email: yaohan8@huawei.com
       - gitcode_id: kali20gakki1
         name: 张伟
-        email: zhangwei983@huawei.com        
+        email: zhangwei983@huawei.com    
+      - gitcode_id: xzm123
+        name: 谢作孟
+        email: xiezuomeng@huawei.com    
   - sig_name: sig-msmodeling
     maintainers:
       - gitcode_id: panyj1993
@@ -213,6 +246,9 @@ sigs:
       - gitcode_id: yaohan404
         name: 姚晗
         email: yaohan8@huawei.com
+      - gitcode_id: xzm123
+        name: 谢作孟
+        email: xiezuomeng@huawei.com
   - sig_name: sig-mstx
     maintainers:
       - gitcode_id: went_code
@@ -229,7 +265,10 @@ sigs:
         email: chenhao61@huawei.com
       - gitcode_id: leo920320
         name: 刘鹏程
-        email: liupengcheng8@huawei.com         
+        email: liupengcheng8@huawei.com     
+      - gitcode_id: xzm123
+        name: 谢作孟
+        email: xiezuomeng@huawei.com    
   - sig_name: sig-msmonitor
     maintainers:
       - gitcode_id: kali20gakki1
@@ -241,6 +280,9 @@ sigs:
       - gitcode_id: chenhao_1209
         name: 陈豪
         email: chenhao61@huawei.com
+      - gitcode_id: xzm123
+        name: 谢作孟
+        email: xiezuomeng@huawei.com
   - sig_name: sig-msagent
     maintainers:
       - gitcode_id: wowenjie
@@ -258,3 +300,6 @@ sigs:
       - gitcode_id: wangchao285
         name: 王朝
         email: wangchao285@huawei.com
+      - gitcode_id: xzm123
+        name: 谢作孟
+        email: xiezuomeng@huawei.com
