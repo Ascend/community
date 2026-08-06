@@ -1,8 +1,8 @@
-# Torch\-NPU Core SIG
+# Ascend for PyTorch Core SIG
 
 ## 简介
 
-Torch\-NPU Core SIG 聚焦于昇腾 NPU 平台上的 PyTorch 核心适配层开发，负责 `TorchNPU` 扩展库及其算子插件 `OpPlugin` 的设计、实现与维护。SIG 的核心职责包括：
+Ascend for PyTorch Core SIG 聚焦于昇腾 NPU 平台上的 PyTorch 核心适配层开发，负责 `Ascend for PyTorch Core` 扩展库及其算子插件 `OpPlugin` 的设计、实现与维护。SIG 的核心职责包括：
 
 * **PyTorch 原生适配：** 在 NPU 设备上提供与 PyTorch 一致的张量操作、自动微分、分布式通信等核心 API，确保用户代码无需修改即可运行。
 
@@ -27,7 +27,7 @@ Torch\-NPU Core SIG 聚焦于昇腾 NPU 平台上的 PyTorch 核心适配层开�
 
 ### 1. 核心 API 兼容性
 
-确保 TorchNPU 在 NPU 设备上完整覆盖 PyTorch 核心模块的 API 语义：
+确保 Ascend for PyTorch在 NPU 设备上完整覆盖 PyTorch 核心模块的 API 语义：
 
 * **张量操作（torch.Tensor / torch.\*）：** 创建、索引、变换、数学运算、归约等，对齐 PyTorch 最新 stable 版本的 API 签名和行为。
 

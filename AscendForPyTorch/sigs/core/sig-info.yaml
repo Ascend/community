@@ -12,10 +12,8 @@ repositories:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
   - gitcode_id: zqwenn
-  - gitcode_id: dilililiwhy
   - gitcode_id: guoqi1024
   - gitcode_id: htchu
-  - gitcode_id: wangmin0104
   - gitcode_id: wasd1111222
   - gitcode_id: wangqiang160
   - gitcode_id: medivh-x
@@ -29,10 +27,8 @@ repositories:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
   - gitcode_id: zqwenn
-  - gitcode_id: dilililiwhy
   - gitcode_id: guoqi1024
   - gitcode_id: htchu
-  - gitcode_id: wangmin0104
   - gitcode_id: wasd1111222
   - gitcode_id: wangqiang160
   - gitcode_id: medivh-x
@@ -49,6 +45,9 @@ repositories:
   - gitcode_id: daifu1234567
   - gitcode_id: renyujin
   - gitcode_id: huangjingwei
+  - gitcode_id: xuyun15
+  - gitcode_id: wanglijun55
+  - gitcode_id: xiu_21
   entry_configs:
   - path:
     - torch_npu/npu
@@ -56,10 +55,8 @@ repositories:
     - gitcode_id: li_jing_hw
     - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
-    - gitcode_id: dilililiwhy
     - gitcode_id: guoqi1024
     - gitcode_id: htchu
-    - gitcode_id: wangmin0104
     - gitcode_id: wasd1111222
     - gitcode_id: wangqiang160
     - gitcode_id: medivh-x
@@ -69,17 +66,14 @@ repositories:
     - gitcode_id: renyujin
     reviewers:
     - gitcode_id: daifu1234567
-    - gitcode_id: liangchenghui
     - gitcode_id: probiotics_53
     - gitcode_id: ffmh
     - gitcode_id: wanglijun55
     - gitcode_id: li_jing_hw
     - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
-    - gitcode_id: dilililiwhy
     - gitcode_id: guoqi1024
     - gitcode_id: htchu
-    - gitcode_id: wangmin0104
     - gitcode_id: wasd1111222
     - gitcode_id: wangqiang160
     - gitcode_id: medivh-x
@@ -88,10 +82,12 @@ repositories:
     - gitcode_id: liujunzhu
     - gitcode_id: hbhu_bin
     - gitcode_id: luochao60
-    - gitcode_id: ffmh
     - gitcode_id: huangyunlong2022
     - gitcode_id: chengpeng25
     - gitcode_id: renyujin
+    - gitcode_id: xuyun15
+    - gitcode_id: wanglijun55
+    - gitcode_id: xiu_21
   - path:
     - torch_npu/profiler
     - torch_npu/csrc/profiler
@@ -103,10 +99,8 @@ repositories:
     - gitcode_id: li_jing_hw
     - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
-    - gitcode_id: dilililiwhy
     - gitcode_id: guoqi1024
     - gitcode_id: htchu
-    - gitcode_id: wangmin0104
     - gitcode_id: wasd1111222
     - gitcode_id: wangqiang160
     - gitcode_id: medivh-x
@@ -119,10 +113,8 @@ repositories:
     - gitcode_id: li_jing_hw
     - gitcode_id: liangsongwei
     - gitcode_id: zqwenn
-    - gitcode_id: dilililiwhy
     - gitcode_id: guoqi1024
     - gitcode_id: htchu
-    - gitcode_id: wangmin0104
     - gitcode_id: wasd1111222
     - gitcode_id: wangqiang160
     - gitcode_id: medivh-x
@@ -136,16 +128,17 @@ repositories:
     - gitcode_id: chengpeng25
     - gitcode_id: daifu1234567
     - gitcode_id: renyujin
+    - gitcode_id: xuyun15
+    - gitcode_id: wanglijun55
+    - gitcode_id: xiu_21
 - repo:
   - Ascend/op-plugin
   committers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
-  - gitcode_id: dilililiwhy
   - gitcode_id: zqwenn
   - gitcode_id: guoqi1024
   - gitcode_id: htchu
-  - gitcode_id: wangmin0104
   - gitcode_id: renyujin
   - gitcode_id: zichun_ye
   - gitcode_id: chuboning
@@ -154,19 +147,15 @@ repositories:
   reviewers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
-  - gitcode_id: dilililiwhy
   - gitcode_id: zqwenn
   - gitcode_id: guoqi1024
   - gitcode_id: htchu
-  - gitcode_id: wangmin0104
   - gitcode_id: renyujin
   - gitcode_id: rain-666
   - gitcode_id: yangkaixin
   - gitcode_id: daifu1234567
   - gitcode_id: culechan
-  - gitcode_id: liangchenghui
   - gitcode_id: ffmh
-  - gitcode_id: wanglijun55
   - gitcode_id: chuboning
   - gitcode_id: chengpeng25
   - gitcode_id: wuyi_huawei
@@ -175,26 +164,24 @@ repositories:
   - gitcode_id: TonyYA
   - gitcode_id: yang-binrong
   - gitcode_id: shen_weiling
-  - gitcode_id: sunyu-xuan
   - gitcode_id: chenrayray
+  - gitcode_id: xuyun15
+  - gitcode_id: wanglijun55
+  - gitcode_id: xiu_21
 - repo:
   - Ascend/Tensorpipe
   committers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
   - gitcode_id: zqwenn
-  - gitcode_id: dilililiwhy
   - gitcode_id: guoqi1024
   - gitcode_id: htchu
-  - gitcode_id: wangmin0104
   reviewers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
   - gitcode_id: zqwenn
-  - gitcode_id: dilililiwhy
   - gitcode_id: guoqi1024
   - gitcode_id: htchu
-  - gitcode_id: wangmin0104
   - gitcode_id: lee_jihae
   - gitcode_id: LQ1206
   - gitcode_id: molly123321
@@ -206,18 +193,14 @@ repositories:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
   - gitcode_id: zqwenn
-  - gitcode_id: dilililiwhy
   - gitcode_id: guoqi1024
   - gitcode_id: htchu
-  - gitcode_id: wangmin0104
   reviewers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
   - gitcode_id: zqwenn
-  - gitcode_id: dilililiwhy
   - gitcode_id: guoqi1024
   - gitcode_id: htchu
-  - gitcode_id: wangmin0104
 - repo:
   - Ascend/torchair
   committers:
