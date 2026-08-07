@@ -35,6 +35,7 @@ repositories:
   - gitcode_id: YaoqingGao
   - gitcode_id: Maykin-PM
   - gitcode_id: lbqg
+  - gitcode_id: Hu_JJN
 
   reviewers:
   - gitcode_id: ccdedreams
@@ -69,6 +70,7 @@ repositories:
   - gitcode_id: amywang1212
   - gitcode_id: YaoqingGao
   - gitcode_id: BaiSifan
+  - gitcode_id: Hu_JJN
   entry_configs:
   - path:  
     - docs
