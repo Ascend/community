@@ -60,6 +60,8 @@ repositories:
     - gitcode_id: daifu1234567
     - gitcode_id: renyujin
     - gitcode_id: TonyYA
+    - gitcode_id: xuyun15
+    - gitcode_id: wanglijun55
 - repo:
   - Ascend/torchair
   committers:
