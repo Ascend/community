@@ -16,18 +16,18 @@ repositories:
   - gitcode_id: captain_jing
   - gitcode_id: wangxiaoxin-sherie
   - gitcode_id: zhang_qianqian46
-  - gitcode_id: yuansunshun
-  - gitcode_id: li-tiantian222
   - gitcode_id: xiao-shaoning
   - gitcode_id: qiuqiu
   - gitcode_id: gsx1998
-  - gitcode_id: HHHyyyjjjjj
   - gitcode_id: huangyuan64
   - gitcode_id: xiaohuizhu1037
   - gitcode_id: zjuxym
   - gitcode_id: gitdzy
   - gitcode_id: bleed725
   - gitcode_id: mrlw2026
+  - gitcode_id: bb245876
+  - gitcode_id: tutu_dev
+  - gitcode_id: wangyongchao39
   entry_configs:
   - path:
     - kernels
@@ -39,9 +39,9 @@ repositories:
     - gitcode_id: zhang_qianqian46
     - gitcode_id: wangxiaoxin-sherie
     - gitcode_id: jayhua
-    - gitcode_id: HHHyyyjjjjj
+    - gitcode_id: qiuqiu
     - gitcode_id: huangyuan64
-    - gitcode_id: yuansunshun
+    - gitcode_id: gitdzy
   - path:
     - mx_driving/csrc
     committers:
@@ -52,9 +52,24 @@ repositories:
     - gitcode_id: zhang_qianqian46
     - gitcode_id: wangxiaoxin-sherie
     - gitcode_id: jayhua
-    - gitcode_id: HHHyyyjjjjj
+    - gitcode_id: qiuqiu
     - gitcode_id: huangyuan64
-    - gitcode_id: yuansunshun
+    - gitcode_id: gitdzy
+    - gitcode_id: bleed725
+  - path:
+    - mx_driving/ops
+    committers:
+    - gitcode_id: jayhua
+    - gitcode_id: wangxiaoxin-sherie
+    reviewers:
+    - gitcode_id: captain_jing
+    - gitcode_id: zhang_qianqian46
+    - gitcode_id: wangxiaoxin-sherie
+    - gitcode_id: jayhua
+    - gitcode_id: qiuqiu
+    - gitcode_id: huangyuan64
+    - gitcode_id: gitdzy
+    - gitcode_id: bleed725
   - path:
     - docs
     committers:
@@ -62,6 +77,7 @@ repositories:
     - gitcode_id: wangxiaoxin-sherie
     reviewers:
     - gitcode_id: zhang_qianqian46
+    - gitcode_id: qiuqiu
     - gitcode_id: lee_jihae
     - gitcode_id: Xin_811263
     - gitcode_id: lyx324521
