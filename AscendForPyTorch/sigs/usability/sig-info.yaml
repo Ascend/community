@@ -113,6 +113,7 @@ repositories:
     - gitcode_id: renyujin
     - gitcode_id: TonyYA
     - gitcode_id: chenrayray
+    - gitcode_id: xuyun15
 - repo:
   - Ascend/op-plugin
   entry_configs:
