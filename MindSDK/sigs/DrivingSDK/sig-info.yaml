@@ -17,7 +17,7 @@ repositories:
   - gitcode_id: wangxiaoxin-sherie
   - gitcode_id: zhang_qianqian46
   - gitcode_id: xiao-shaoning
-  - gitcode_id: qiuqiu
+  - gitcode_id: qiucan4
   - gitcode_id: gsx1998
   - gitcode_id: huangyuan64
   - gitcode_id: xiaohuizhu1037
@@ -39,7 +39,7 @@ repositories:
     - gitcode_id: zhang_qianqian46
     - gitcode_id: wangxiaoxin-sherie
     - gitcode_id: jayhua
-    - gitcode_id: qiuqiu
+    - gitcode_id: qiucan4
     - gitcode_id: huangyuan64
     - gitcode_id: gitdzy
   - path:
@@ -52,7 +52,7 @@ repositories:
     - gitcode_id: zhang_qianqian46
     - gitcode_id: wangxiaoxin-sherie
     - gitcode_id: jayhua
-    - gitcode_id: qiuqiu
+    - gitcode_id: qiucan4
     - gitcode_id: huangyuan64
     - gitcode_id: gitdzy
     - gitcode_id: bleed725
@@ -66,7 +66,7 @@ repositories:
     - gitcode_id: zhang_qianqian46
     - gitcode_id: wangxiaoxin-sherie
     - gitcode_id: jayhua
-    - gitcode_id: qiuqiu
+    - gitcode_id: qiucan4
     - gitcode_id: huangyuan64
     - gitcode_id: gitdzy
     - gitcode_id: bleed725
@@ -77,7 +77,7 @@ repositories:
     - gitcode_id: wangxiaoxin-sherie
     reviewers:
     - gitcode_id: zhang_qianqian46
-    - gitcode_id: qiuqiu
+    - gitcode_id: qiucan4
     - gitcode_id: lee_jihae
     - gitcode_id: Xin_811263
     - gitcode_id: lyx324521
