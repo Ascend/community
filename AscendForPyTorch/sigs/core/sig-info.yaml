@@ -48,6 +48,7 @@ repositories:
   - gitcode_id: xuyun15
   - gitcode_id: wanglijun55
   - gitcode_id: xiu_21
+  - gitcode_id: rmch
   entry_configs:
   - path:
     - torch_npu/npu
@@ -88,6 +89,7 @@ repositories:
     - gitcode_id: xuyun15
     - gitcode_id: wanglijun55
     - gitcode_id: xiu_21
+    - gitcode_id: rmch
   - path:
     - torch_npu/profiler
     - torch_npu/csrc/profiler
@@ -131,6 +133,7 @@ repositories:
     - gitcode_id: xuyun15
     - gitcode_id: wanglijun55
     - gitcode_id: xiu_21
+    - gitcode_id: rmch
 - repo:
   - Ascend/op-plugin
   committers:

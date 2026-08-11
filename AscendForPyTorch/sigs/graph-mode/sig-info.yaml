@@ -62,6 +62,7 @@ repositories:
     - gitcode_id: TonyYA
     - gitcode_id: xuyun15
     - gitcode_id: wanglijun55
+    - gitcode_id: rmch
 - repo:
   - Ascend/torchair
   committers:
