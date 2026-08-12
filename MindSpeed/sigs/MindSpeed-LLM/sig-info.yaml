@@ -55,6 +55,8 @@ repositories:
   - gitcode_id: JZY_SC30
   - gitcode_id: wxy1105
   - gitcode_id: xuwenyue
+  - gitcode_id: daixzh
+  - gitcode_id: Rostellaria
   entry_configs:
   - path:
     - docs
