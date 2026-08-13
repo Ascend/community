@@ -23,6 +23,8 @@ repositories:
   - gitcode_id: lee_jihae
   - gitcode_id: Xin_811263
   - gitcode_id: LinShua
+  - gitcode_id: cjy840282
+  - gitcode_id: sunjunjie1587
   reviewers:
   - gitcode_id: fengliangjun
   - gitcode_id: leizhenzhen23
@@ -75,6 +77,8 @@ repositories:
     - gitcode_id: lee_jihae
     - gitcode_id: Xin_811263
     - gitcode_id: LinShua
+    - gitcode_id: cjy840282
+    - gitcode_id: sunjunjie1587
     reviewers:
     - gitcode_id: lee_jihae
     - gitcode_id: Xin_811263
