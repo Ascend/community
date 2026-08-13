@@ -1,0 +1,6 @@
+name: taco
+description: "Torch Ascend Custom Operators"
+type: public
+branches:
+  - name: master
+    type: protected
