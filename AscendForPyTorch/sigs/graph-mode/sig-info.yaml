@@ -66,20 +66,17 @@ repositories:
 - repo:
   - Ascend/torchair
   committers:
-  - gitcode_id: wasd1111222
   - gitcode_id: medivh-x
   - gitcode_id: li_jing_hw
   - gitcode_id: dingdairong
-  - gitcode_id: wangqiang160
   - gitcode_id: yang-binrong
   - gitcode_id: qinchuanyu
   - gitcode_id: fu-hao-huawei
   - gitcode_id: zhukkk
   - gitcode_id: XDaoHong
+  - gitcode_id: yurongkun
   reviewers:
-  - gitcode_id: wasd1111222
   - gitcode_id: medivh-x
-  - gitcode_id: wangqiang160
   - gitcode_id: li_jing_hw
   - gitcode_id: zhanj
   - gitcode_id: dingdairong
@@ -93,3 +90,4 @@ repositories:
   - gitcode_id: yang-binrong
   - gitcode_id: qinchuanyu
   - gitcode_id: zhukkk
+  - gitcode_id: yurongkun
