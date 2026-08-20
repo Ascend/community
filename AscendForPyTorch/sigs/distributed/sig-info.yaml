@@ -28,6 +28,7 @@ repositories:
     - gitcode_id: chujinjin
     - gitcode_id: liujunzhu
     - gitcode_id: chuboning
+    - gitcode_id: chengpeng25
     reviewers:
     - gitcode_id: kisnwang
     - gitcode_id: zhenyu10

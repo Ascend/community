@@ -23,6 +23,7 @@ repositories:
   - gitcode_id: anyrenwei
   - gitcode_id: chuboning
   - gitcode_id: renyujin
+  - gitcode_id: chengpeng25
   reviewers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
@@ -65,6 +66,7 @@ repositories:
     - gitcode_id: liujunzhu
     - gitcode_id: chuboning
     - gitcode_id: renyujin
+    - gitcode_id: chengpeng25
     reviewers:
     - gitcode_id: daifu1234567
     - gitcode_id: probiotics_53
@@ -109,6 +111,7 @@ repositories:
     - gitcode_id: chujinjin
     - gitcode_id: liujunzhu
     - gitcode_id: renyujin
+    - gitcode_id: chengpeng25
     reviewers:
     - gitcode_id: chenhao_1209
     - gitcode_id: wangchao285
@@ -147,6 +150,7 @@ repositories:
   - gitcode_id: chuboning
   - gitcode_id: yang-binrong
   - gitcode_id: chujinjin
+  - gitcode_id: chengpeng25
   reviewers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
@@ -179,6 +183,7 @@ repositories:
   - gitcode_id: zqwenn
   - gitcode_id: guoqi1024
   - gitcode_id: htchu
+  - gitcode_id: chengpeng25
   reviewers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
@@ -190,6 +195,7 @@ repositories:
   - gitcode_id: molly123321
   - gitcode_id: lyx324521
   - gitcode_id: gitcode-chenjiao
+  - gitcode_id: chengpeng25
 - repo:
   - Ascend/vision
   committers:
@@ -198,12 +204,14 @@ repositories:
   - gitcode_id: zqwenn
   - gitcode_id: guoqi1024
   - gitcode_id: htchu
+  - gitcode_id: chengpeng25
   reviewers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
   - gitcode_id: zqwenn
   - gitcode_id: guoqi1024
   - gitcode_id: htchu
+  - gitcode_id: chengpeng25
 - repo:
   - Ascend/torchair
   committers:

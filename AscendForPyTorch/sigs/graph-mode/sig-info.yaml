@@ -13,7 +13,6 @@ repositories:
     - torch_npu/_inductor
     - torch_npu/dynamo
     - third_party/torch-mlir
-    - torch_npu/utils
     - torch_npu/csrc/inductor
     committers:
     - gitcode_id: anyrenwei
@@ -34,6 +33,7 @@ repositories:
     - gitcode_id: crazyDannyBoy
     - gitcode_id: weizhan4
     - gitcode_id: renyujin
+    - gitcode_id: chengpeng25
     reviewers:
     - gitcode_id: yangkaixin
     - gitcode_id: rain-666

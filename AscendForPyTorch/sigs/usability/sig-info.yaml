@@ -51,6 +51,7 @@ repositories:
     - gitcode_id: liujunzhu
     - gitcode_id: crazyDannyBoy
     - gitcode_id: chuboning
+    - gitcode_id: chengpeng25
     reviewers:
     - gitcode_id: huangjingwei
     - gitcode_id: xuyun15
@@ -67,6 +68,7 @@ repositories:
     - gitcode_id: culechan
     - gitcode_id: crazyDannyBoy
     - gitcode_id: TonyYA
+    - gitcode_id: chengpeng25
   - path:
     - ".ci"
     - ".devcontainer"
