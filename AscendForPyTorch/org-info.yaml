@@ -19,7 +19,12 @@ tc_members:
     email: qinchuanyu@huawei.com
   - gitcode_id: medivh-x
     email: xuepeng4@huawei.com
-
+  - gitcode_id: jimmycao9929
+    email: caohaijun3@huawei.com
+  - gitcode_id: gcw_oroHQZs3
+    email: robell.liu@huawei.com
+  - gitcode_id: yangkaixin
+    email: yangkaixin1@huawei.com
 sigs:
   - sig_name: core
     maintainers: 
