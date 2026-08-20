@@ -87,6 +87,16 @@ Ascend for PyTorch Core SIG 聚焦于昇腾 NPU 平台上的 PyTorch 核心适�
 
 ***
 
+## 联系方式
+
+### 工作例会
+
+- 会议时间：一周一次例会，每周三下午16:30\-17:30。
+- 会议链接：请查看[会议日历](https://meeting.ascend.osinfra.cn/?sig=sig-core)
+- 会议纪要：[Etherpad](https://etherpad.ascend.osinfra.cn/p/sig-core)
+
+***
+
 ## SIG 成员
 
 ### Maintainer

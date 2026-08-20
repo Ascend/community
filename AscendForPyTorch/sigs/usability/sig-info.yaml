@@ -69,6 +69,10 @@ repositories:
     - gitcode_id: crazyDannyBoy
     - gitcode_id: TonyYA
     - gitcode_id: chengpeng25
+    - gitcode_id: wanglijun55
+    - gitcode_id: xiu_21
+    - gitcode_id: rmch
+    - gitcode_id: ffmh
   - path:
     - ".ci"
     - ".devcontainer"
