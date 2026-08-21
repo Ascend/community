@@ -242,3 +242,19 @@ repositories:
   - gitcode_id: yang-binrong
   - gitcode_id: qinchuanyu
   - gitcode_id: zhukkk
+- repo:
+  - Ascend/torchao_npu
+  committers:
+  - gitcode_id: li_jing_hw
+  - gitcode_id: liangsongwei
+  - gitcode_id: chuboning
+  - gitcode_id: htchu
+  - gitcode_id: chengpeng25
+  reviewers:
+  - gitcode_id: li_jing_hw
+  - gitcode_id: liangsongwei
+  - gitcode_id: htchu
+  - gitcode_id: chengpeng25
+  - gitcode_id: wanglijun55
+  - gitcode_id: chuboning
+  - gitcode_id: wangzhenwu
