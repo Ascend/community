@@ -34,6 +34,7 @@ repositories:
     - gitcode_id: weizhan4
     - gitcode_id: renyujin
     - gitcode_id: chengpeng25
+    - gitcode_id: HinPeng
     reviewers:
     - gitcode_id: yangkaixin
     - gitcode_id: rain-666
@@ -63,6 +64,7 @@ repositories:
     - gitcode_id: xuyun15
     - gitcode_id: wanglijun55
     - gitcode_id: rmch
+    - gitcode_id: HinPeng
 - repo:
   - Ascend/torchair
   committers:

@@ -52,6 +52,7 @@ repositories:
     - gitcode_id: crazyDannyBoy
     - gitcode_id: chuboning
     - gitcode_id: chengpeng25
+    - gitcode_id: HinPeng
     reviewers:
     - gitcode_id: huangjingwei
     - gitcode_id: xuyun15
@@ -73,6 +74,8 @@ repositories:
     - gitcode_id: xiu_21
     - gitcode_id: rmch
     - gitcode_id: ffmh
+    - gitcode_id: daifu1234567
+    - gitcode_id: HinPeng
   - path:
     - ".ci"
     - ".devcontainer"

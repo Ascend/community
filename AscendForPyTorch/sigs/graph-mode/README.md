@@ -24,7 +24,11 @@
 
 ## 联系方式
 
-每月一次例会，每单周周一下午16:00\-18:00
+### 工作例会
+
+- 会议时间：一周一次例会，每周二下午15:00\-16:00。
+- 会议链接：请查看[会议日历](https://meeting.ascend.osinfra.cn/?sig=sig-graph-mode)
+- 会议纪要：[Etherpad](https://etherpad.ascend.osinfra.cn/p/sig-graph-mode)
 
 ***
 
