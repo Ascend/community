@@ -48,8 +48,8 @@ sigs:
     maintainers:
       - gitcode_id: li_jing_hw
         email: lijing202@huawei.com
-      - gitcode_id: zichun_ye
-        email: zichun.ye@huawei.com
+      - gitcode_id: htchu
+        email: chuhaotian2@huawei.com
   - sig_name: usability
     maintainers:
       - gitcode_id: zyw-hw
