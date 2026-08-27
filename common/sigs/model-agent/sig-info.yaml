@@ -13,6 +13,14 @@ committers:
   - gitcode_id: wy746801669wy
     name: 王岩
     email: 13141201042@163.com
+  - gitcode_id: gcw_OUO1rEGd
+    name: 刘磊
+    email: 1811866786@qq.com
+  - gitcode_id: huaxinyu001
+    name: 花新宇
+reviewers:
+  - gitcode_id: guohui8023
+  - gitcode_id: shaos-governance
 repositories:
   - repo:
     - Ascend/model-agent
