@@ -21,6 +21,8 @@ committers:
 reviewers:
   - gitcode_id: guohui8023
   - gitcode_id: shaos-governance
+  - gitcode_id: cookieyyds
+  - gitcode_id: starmountain
 repositories:
   - repo:
     - Ascend/model-agent
