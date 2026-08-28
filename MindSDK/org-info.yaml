@@ -13,12 +13,6 @@ tc_members:
   - gitcode_id: chenyuanming008
     name: 陈元明
     email: chenyuanming3@huawei.com
-  - gitcode_id: tensorboy2025
-    name: 高思敏
-    email: gaosimin1@huawei.com
-  - gitcode_id: yanghw1111
-    name: 杨宏伟
-    email: yanghongwei27@huawei.com
   - gitcode_id: yihao1234
     name: 易浩
     email: yihao6@huawei.com
@@ -46,6 +40,15 @@ tc_members:
   - gitcode_id: yujinzheng
     name: 于金正
     email: yujinzheng@huawei.com
+  - gitcode_id: edmund_hu
+    name: 胡德鹏
+    email: hudepeng2@huawei.com
+  - gitcode_id: rssq_2026
+    name: 鲍佳宇
+    email: baojiayu2@huawei.com
+  - gitcode_id: liyifan610
+    name: 李一凡
+    email: liyifan120@huawei.com
 
 sigs:
   - sig_name: MindSeriesSDK

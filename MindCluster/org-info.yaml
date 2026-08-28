@@ -42,6 +42,9 @@ tc_members:
   - gitcode_id: spangebobo
     name: 龙万彬
     email: longwanbin@huawei.com
+  - gitcode_id: edmund_hu
+    name: 胡德鹏
+    email: hudepeng2@huawei.com
 
 sigs:
   - sig_name: MindCluster
