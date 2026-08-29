@@ -165,6 +165,9 @@ repositories:
   - gitcode_id: yangjingyao
   - gitcode_id: xiangjie10
   - gitcode_id: chenyuanming008
+  - gitcode_id: xiangpx
+  - gitcode_id: xavier_zw
+  - gitcode_id: lijiang007
   reviewers:
   - gitcode_id: xxzzqqvvqq
   - gitcode_id: fufeng123_
@@ -173,6 +176,12 @@ repositories:
   - gitcode_id: liujp20
   - gitcode_id: wuqiangroy
   - gitcode_id: lijiang007
+  - gitcode_id: printSSS
+  - gitcode_id: damttty
+  - gitcode_id: wangyongjun
+  - gitcode_id: Datoo-J
+  - gitcode_id: wangtianyul
+  - gitcode_id: zja4gitcode
 - repo:
   - Ascend/perf-reference-ascend
   committers:
