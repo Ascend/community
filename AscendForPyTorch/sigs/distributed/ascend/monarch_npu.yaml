@@ -1,0 +1,6 @@
+name: monarch_npu
+description: The official repository of Ascend for PyTorch ecological activities.
+type: public
+branches:
+  - name: master
+    type: protected
