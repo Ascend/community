@@ -1,6 +1,0 @@
-name: activity-zone
-description: "activity-zone 仓库是昇腾（Ascend）社区用于支持生态活动的仓库，通过这个仓库统一回收生态活动的外部案例、归档竞赛成果等。"
-type: public
-branches:
-  - name: master
-    type: protected
