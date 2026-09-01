@@ -1,0 +1,6 @@
+name: solution-agent
+description: "solution-agent 仓库是昇腾（Ascend）社区用于辅助开发者快速开发和部署行业场景解决方案的平台，提供方案参考设计、环境快速部署、性能优化等能力，助力各行业快速构建行业AI应用。"
+type: public
+branches:
+  - name: master
+    type: protected
