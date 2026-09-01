@@ -14,22 +14,29 @@ repositories:
   - gitcode_id: weixin_44144262
   - gitcode_id: betta18
   - gitcode_id: hyh_hh
+  - gitcode_id: fan2956
   reviewers:
   - gitcode_id: changetheway
   - gitcode_id: Semmer
-  - gitcode_id: LoganJane
   - gitcode_id: yyansifu
   - gitcode_id: wenjiali_sh
-  - gitcode_id: zhou-wenxue
-  - gitcode_id: shaopeng666
-  - gitcode_id: muziyuhui666
+  - gitcode_id: OliverFang
+  - gitcode_id: Huangzjun
+  - gitcode_id: sirius2alpha
+  - gitcode_id: yjy_ac
+  - gitcode_id: HAAZZZEEEE
+  - gitcode_id: mimoho
+  - gitcode_id: zqxu
+  - gitcode_id: KexiongYu
+  - gitcode_id: hid93517861
+
   branch_configs:
   - branch:
     - master
     - dev
     - v2.3.0
+    - v3.0.0
+    - v3.1.0
     branch_keeper:
-    - gitcode_id: pengxiao
-    - gitcode_id: limuyuan31
     - gitcode_id: lanwangli
     - gitcode_id: blian
