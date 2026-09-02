@@ -3,13 +3,44 @@ description: NA
 mailing_list: NA
 meeting_url: NA
 mentors: []
-committers:
-  - gitcode_id: lu_lucas
-    name: 吕坤
-    email: lvkun@huawei.com
-  - gitcode_id: xutao-ascend
-    name: 许涛
-    email: xutao164@huawei.com
 repositories:
   - repo:
-    - Ascend/activity-zone
+    - Ascend/EcoDevHub
+    committers:
+    - gitcode_id: lu_lucas
+      name: 吕坤
+      email: lvkun@huawei.com
+    - gitcode_id: xutao-ascend
+      name: 许涛
+      email: xutao164@huawei.com
+    - gitcode_id: AscendAISystem
+      name: 李雷
+      email: lilei435@huawei.com
+    - gitcode_id: guoyipeng123
+      name: 郭依蓬
+      email: guoyipeng1@huawei.com
+  - repo:
+    - Ascend/solution-agent
+    committers:
+    - gitcode_id: huatee
+      name: 程黎明
+      email: chengliming@huawei.com
+    - gitcode_id: dodo10
+      name: 袁都佳
+      email: yuandujia@huawei.com
+    - gitcode_id: yk77
+      name: 殷可晴
+      email: yinkeqing2@h-partners.com
+    - gitcode_id: pengsc
+      name: 彭思诚
+      email: pengsicheng@h-partners.com
+    reviewers:
+    - gitcode_id: dodo10
+      name: 袁都佳
+      email: yuandujia@huawei.com
+    - gitcode_id: yk77
+      name: 殷可晴
+      email: yinkeqing2@h-partners.com
+    - gitcode_id: pengsc
+      name: 彭思诚
+      email: pengsicheng@h-partners.com
