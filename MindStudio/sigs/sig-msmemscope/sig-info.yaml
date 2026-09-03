@@ -14,6 +14,7 @@ repositories:
   - gitcode_id: zderry
   - gitcode_id: kun_8
   - gitcode_id: wiyr0
+  - gitcode_id: Tjh-UKN
 
   reviewers:
   - gitcode_id: Martin_M
@@ -23,3 +24,4 @@ repositories:
   - gitcode_id: zderry
   - gitcode_id: kun_8
   - gitcode_id: Tjh-UKN
+  - gitcode_id: jianchaoj
