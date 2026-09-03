@@ -30,6 +30,7 @@ repositories:
   - gitcode_id: yangpeng197
   - gitcode_id: shanyuelanhua
   - gitcode_id: yangjingyao
+  - gitcode_id: maybeclear
   reviewers:
   - gitcode_id: Datoo-J
   - gitcode_id: swagglian_gitcode
