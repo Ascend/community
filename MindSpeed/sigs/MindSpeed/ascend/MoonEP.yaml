@@ -1,0 +1,6 @@
+name: MoonEP
+description: MoonEP负载均衡能力的昇腾版本
+type: public
+branches:
+  - name: main
+    type: protected
