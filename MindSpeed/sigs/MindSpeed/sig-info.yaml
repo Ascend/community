@@ -144,3 +144,23 @@ repositories:
   - gitcode_id: gp513
   - gitcode_id: wuweiqiang24
   - gitcode_id: Jia_Austin
+- repo:
+  - Ascend/MoonEP
+  committers:
+  - gitcode_id: nino888
+  - gitcode_id: lishaoxun
+  - gitcode_id: Ginray1
+  - gitcode_id: weixin_49096267
+  - gitcode_id: u012145166111
+  - gitcode_id: gp513
+  - gitcode_id: wangjiangben
+  reviewers:
+  - gitcode_id: nino888
+  - gitcode_id: lishaoxun
+  - gitcode_id: Ginray1
+  - gitcode_id: weixin_49096267
+  - gitcode_id: zhangyunqi
+  - gitcode_id: zhu-wangyi
+  - gitcode_id: gcw_CXpJWhGA
+  - gitcode_id: u012145166111
+  - gitcode_id: Jia_Austin
