@@ -20,6 +20,8 @@ repositories:
     name: 向杰
   - gitcode_id: yujinzheng
     name: 于金正
+  - gitcode_id: gcw_npKwvWT2
+    name: 兰鑫
   reviewers:
   - gitcode_id: janusdu
     name: 杜利强
@@ -37,8 +39,6 @@ repositories:
     name: 唐灿辉
   - gitcode_id: chadwweng
     name: 翁旭涛
-  - gitcode_id: gcw_npKwvWT2
-    name: 兰鑫
   - gitcode_id: deepSeekya
     name: 陈治涵
   branch_configs:
