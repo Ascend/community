@@ -1,6 +1,6 @@
 name: MindCluster
 description: 昇腾训练和推理的深度学习组件，使能构建集群全流程运行
-mailing_list: NA
+mailing_list: mindcluster@lists.ascend.osinfra.cn
 meeting_url: NA
 mentors: []
 committers: []
