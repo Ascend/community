@@ -221,12 +221,14 @@ repositories:
   - gitcode_id: weilinquan
   - gitcode_id: BaiSifan
   - gitcode_id: Zackc
+  - gitcode_id: guoyipeng123
   reviewers:
   - gitcode_id: HaiLijuan
   - gitcode_id: weilinquan
   - gitcode_id: BaiSifan
   - gitcode_id: Zackc
   - gitcode_id: janssen-v
+  - gitcode_id: guoyipeng123
   entry_configs: []
 - repo:
   - Ascend/libdevice
