@@ -258,3 +258,16 @@ repositories:
   - gitcode_id: wanglijun55
   - gitcode_id: chuboning
   - gitcode_id: wangzhenwu
+- repo:
+  - Ascend/taco
+  committers:
+  - gitcode_id: li_jing_hw
+  - gitcode_id: liangsongwei
+  - gitcode_id: htchu
+  - gitcode_id: chengpeng25
+  reviewers:
+  - gitcode_id: li_jing_hw
+  - gitcode_id: liangsongwei
+  - gitcode_id: htchu
+  - gitcode_id: chengpeng25
+  - gitcode_id: wangzhenwu
