@@ -81,6 +81,11 @@ repositories:
   - gitcode_id: QianZH97
   - gitcode_id: dknightmare
   - gitcode_id: helin_1
+  - gitcode_id: ddsxfr
+  - gitcode_id: gcw_aM58drex
+  - gitcode_id: wljss
+  - gitcode_id: beau1
+  - gitcode_id: qq_51779706
   branch_configs:
   - branch:
     - branch_v6.0.0
