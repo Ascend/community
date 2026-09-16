@@ -169,3 +169,21 @@ repositories:
   - gitcode_id: gcw_CXpJWhGA
   - gitcode_id: u012145166111
   - gitcode_id: Jia_Austin
+- repo:
+  - Ascend/DeepEP
+  committers:
+  - gitcode_id: Joyce_An
+  - gitcode_id: lishaoxun
+  - gitcode_id: nino888
+  - gitcode_id: liuboxi
+  - gitcode_id: zhu-wangyi
+  - gitcode_id: zhangyunqi
+  reviewers:
+  - gitcode_id: Joyce_An
+  - gitcode_id: lishaoxun
+  - gitcode_id: nino888
+  - gitcode_id: liuboxi
+  - gitcode_id: zhu-wangyi
+  - gitcode_id: zhangyunqi
+  - gitcode_id: SimpleBright_Man
+  - gitcode_id: SuperYuan
