@@ -34,7 +34,6 @@ repositories:
     - gitcode_id: zyw-hw
     - gitcode_id: li_jing_hw
     - gitcode_id: liangsongwei
-    - gitcode_id: zqwenn
     - gitcode_id: guoqi1024
     - gitcode_id: htchu
     - gitcode_id: wasd1111222
@@ -53,6 +52,8 @@ repositories:
     - gitcode_id: chuboning
     - gitcode_id: chengpeng25
     - gitcode_id: HinPeng
+    - gitcode_id: fft1374
+    - gitcode_id: wjlflyer
     reviewers:
     - gitcode_id: huangjingwei
     - gitcode_id: xuyun15
@@ -76,6 +77,8 @@ repositories:
     - gitcode_id: ffmh
     - gitcode_id: daifu1234567
     - gitcode_id: HinPeng
+    - gitcode_id: fft1374
+    - gitcode_id: wjlflyer
   - path:
     - ".ci"
     - ".devcontainer"
@@ -246,7 +249,6 @@ repositories:
   - gitcode_id: yi_jiabin
   - gitcode_id: dshan33
   - gitcode_id: TaroKK
-  - gitcode_id: wjq1027895128
   reviewers:
   - gitcode_id: linhan37
   - gitcode_id: xushuaiyxf
@@ -257,4 +259,3 @@ repositories:
   - gitcode_id: yi_jiabin
   - gitcode_id: dshan33
   - gitcode_id: TaroKK
-  - gitcode_id: wjq1027895128

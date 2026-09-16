@@ -17,8 +17,6 @@ repositories:
     - gitcode_id: wjlflyer
     - gitcode_id: li_jing_hw
     - gitcode_id: liangsongwei
-    - gitcode_id: zqwenn
-    - gitcode_id: dilililiwhy
     - gitcode_id: guoqi1024
     - gitcode_id: htchu
     - gitcode_id: wangmin0104
@@ -29,6 +27,7 @@ repositories:
     - gitcode_id: liujunzhu
     - gitcode_id: chuboning
     - gitcode_id: chengpeng25
+    - gitcode_id: fft1374
     reviewers:
     - gitcode_id: kisnwang
     - gitcode_id: zhenyu10
@@ -37,8 +36,6 @@ repositories:
     - gitcode_id: huangjingwei
     - gitcode_id: li_jing_hw
     - gitcode_id: liangsongwei
-    - gitcode_id: zqwenn
-    - gitcode_id: dilililiwhy
     - gitcode_id: guoqi1024
     - gitcode_id: htchu
     - gitcode_id: wangmin0104
@@ -55,3 +52,5 @@ repositories:
     - gitcode_id: chengpeng25
     - gitcode_id: daifu1234567
     - gitcode_id: renyujin
+    - gitcode_id: fft1374
+    - gitcode_id: wjlflyer
