@@ -86,6 +86,8 @@ repositories:
   - gitcode_id: wljss
   - gitcode_id: beau1
   - gitcode_id: qq_51779706
+  - gitcode_id: qq_64242180
+  - gitcode_id: Linyaokai
   branch_configs:
   - branch:
     - branch_v6.0.0
