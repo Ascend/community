@@ -146,3 +146,11 @@ sigs:
       - gitcode_id: hanhan-networking
         name: 薛晗
         email: xuehan16@huawei.com
+  - sig_name: DeepEP
+    maintainers:
+      - gitcode_id: nino888
+        name: 尹祺然
+        email: yinqiran1@huawei.com
+      - gitcode_id: Joyce_An
+        name: 安宝怡
+        email: anbaoyi@huawei.com
