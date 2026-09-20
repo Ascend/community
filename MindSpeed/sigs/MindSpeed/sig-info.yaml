@@ -113,6 +113,7 @@ repositories:
   - gitcode_id: mingzhenwang
   - gitcode_id: Muuyo
   - gitcode_id: dao_qian
+  - gitcode_id: goodflower9
 - repo:
   - Ascend/FSDPTurbo
   committers:
