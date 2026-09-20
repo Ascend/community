@@ -21,6 +21,8 @@ repositories:
     - gitcode_id: chenrayray
     - gitcode_id: zyw-hw
     reviewers:
+    - gitcode_id: liudingwen
+    - gitcode_id: wzyly
     - gitcode_id: lee_jihae
     - gitcode_id: LQ1206
     - gitcode_id: molly123321
@@ -106,6 +108,8 @@ repositories:
     - gitcode_id: chenrayray
     - gitcode_id: zyw-hw
     reviewers:
+    - gitcode_id: liudingwen
+    - gitcode_id: wzyly
     - gitcode_id: lee_jihae
     - gitcode_id: LQ1206
     - gitcode_id: molly123321
@@ -124,6 +128,8 @@ repositories:
     - gitcode_id: chenrayray
     - gitcode_id: zyw-hw
     reviewers:
+    - gitcode_id: liudingwen
+    - gitcode_id: wzyly
     - gitcode_id: lee_jihae
     - gitcode_id: LQ1206
     - gitcode_id: molly123321
