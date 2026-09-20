@@ -42,6 +42,10 @@ TC 成员基于在项目中的技术和代码贡献，从各 SIG Maintainer 中�
 
 - 张海俊 [hjzhang4@iflytek.com](mailto:hjzhang4@iflytek.com)
 
+- 王涛 [wangtao123@huawei.com](mailto:wangtao123@huawei.com)
+
+- 黄桂军 [huangguijun@huawei.com](mailto:huangguijun@huawei.com)
+
 #### 列席成员
 
 - 倪宁曦 [niningxi@huawei.com](mailto:niningxi@huawei.com)

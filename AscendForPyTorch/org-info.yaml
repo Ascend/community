@@ -25,6 +25,10 @@ tc_members:
     email: robell.liu@huawei.com
   - gitcode_id: yangkaixin
     email: yangkaixin1@huawei.com
+  - gitcode_id: wqtshg_wt
+    email: wangtao123@huawei.com
+  - gitcode_id: stevenaw0
+    email: huangguijun@huawei.com
 sigs:
   - sig_name: core
     maintainers: 
