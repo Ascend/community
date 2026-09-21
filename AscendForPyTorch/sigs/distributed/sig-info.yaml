@@ -54,3 +54,8 @@ repositories:
     - gitcode_id: renyujin
     - gitcode_id: fft1374
     - gitcode_id: wjlflyer
+- repo:
+  - Ascend/torchcomms_npu
+  committers:
+  - gitcode_id: wjlflyer
+  - gitcode_id: renyujin
