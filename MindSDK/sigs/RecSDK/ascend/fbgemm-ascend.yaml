@@ -18,3 +18,5 @@ branches:
     type: protected
   - name: v1.4.0
     type: protected
+  - name: release/v1.5.0-26.2.0
+    type: protected
