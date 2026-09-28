@@ -29,6 +29,10 @@ tc_members:
     email: wangtao123@huawei.com
   - gitcode_id: stevenaw0
     email: huangguijun@huawei.com
+  - gitcode_id: chenrayray
+    email: chenxinrui11@huawei.com
+  - gitcode_id: xushuaiyxf
+    email: xushuai38@huawei-partners.com
 sigs:
   - sig_name: core
     maintainers: 
