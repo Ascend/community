@@ -143,6 +143,10 @@ repositories:
   - gitcode_id: luoxuan2607
   - gitcode_id: varChencheng
   - gitcode_id: zzw_berry
+  - gitcode_id: wenyaran
+  - gitcode_id: bai-weizhe
+  - gitcode_id: Jiayi467
+  - gitcode_id: kpkpkp
   branch_configs:
   - branch:
     - 5.0.0
@@ -243,6 +247,10 @@ repositories:
   - gitcode_id: wang-ruiju
   - gitcode_id: wangfei-w
   - gitcode_id: zzw_berry
+  - gitcode_id: wenyaran
+  - gitcode_id: bai-weizhe
+  - gitcode_id: Jiayi467
+  - gitcode_id: kpkpkp
   branch_configs:
   - branch:
     - branch_v26.1.0
