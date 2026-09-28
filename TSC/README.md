@@ -12,18 +12,18 @@
 
 ## TSC成员（排名不分先后）
 
-- 李春生 [lichunsheng@huawei.com](mailto:lichunsheng@huawei.com)
-- 孙宏伟 [sunhongwei7@huawei.com](mailto:sunhongwei7@huawei.com)
-- Yaoqing Gao [yaoqing.gao@huawei.com](mailto:yaoqing.gao@huawei.com)
-- 金雪锋 [jinxuefeng@huawei.com](mailto:jinxuefeng@huawei.com)
-- 黄　鑫 [huangxin115@huawei.com](mailto:huangxin115@huawei.com)
-- 王建辉 [wangjianhui14@huawei.com](mailto:wangjianhui14@huawei.com)
-- 高思敏 [gaosimin1@huawei.com](mailto:gaosimin1@huawei.com)
-- 姚弋宇 [yaoyiyu@huawei.com](mailto:yaoyiyu@huawei.com)
-- 海丽娟 [hailijuan@huawei.com](mailto:hailijuan@huawei.com)
-- 吴　凡 [wufan3@huawei.com](mailto:wufan3@huawei.com)
-- 刘志飘 [liuzhipiao@huawei.com](mailto:liuzhipiao@huawei.com)
+- 李春生
+- 孙宏伟
+- Yaoqing Gao
+- 金雪锋
+- 黄　鑫
+- 王建辉
+- 高思敏
+- 姚弋宇
+- 海丽娟
+- 吴　凡
+- 刘志飘
 
 ## 联系信息  
 
-<contact@ascend.osinfra.cn>
+[contact@ascend.osinfra.cn](mailto:contact@ascend.osinfra.cn)
