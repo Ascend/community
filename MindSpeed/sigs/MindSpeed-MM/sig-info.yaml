@@ -58,6 +58,9 @@ repositories:
   - gitcode_id: liuxi_
   - gitcode_id: ye_qm
   - gitcode_id: WendongPang
+  - gitcode_id: csshafu
+  - gitcode_id: fanqin-zeng
+
   entry_configs:
   - path:
     - docs
