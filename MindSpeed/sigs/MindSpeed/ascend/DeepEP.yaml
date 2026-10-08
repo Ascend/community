@@ -1,6 +1,0 @@
-name: DeepEP
-description: DeepEP底层高性能通信库的昇腾版本
-type: public
-branches:
-  - name: main
-    type: protected
