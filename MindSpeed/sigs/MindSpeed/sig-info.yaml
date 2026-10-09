@@ -15,6 +15,7 @@ repositories:
   - gitcode_id: gp513
   - gitcode_id: RyanWang1022
   - gitcode_id: Jia_Austin
+  - gitcode_id: wuweiqiang24
   reviewers:
   - gitcode_id: qingfenxiaochong1
   - gitcode_id: JialiZheng1
@@ -37,6 +38,13 @@ repositories:
   - gitcode_id: mingzhenwang
   - gitcode_id: Muuyo
   - gitcode_id: dao_qian
+  - gitcode_id: GuoHaifeng1999
+  - gitcode_id: clc2025
+  - gitcode_id: fanlu5
+  - gitcode_id: yulelanmei
+  - gitcode_id: Keilo_W
+  - gitcode_id: wangjinyi6
+  - gitcode_id: liutongtong27
   entry_configs:
   - path:
       - docs
@@ -45,6 +53,7 @@ repositories:
     - gitcode_id: bingobb
     - gitcode_id: JialiZheng1
     - gitcode_id: gp513
+    - gitcode_id: wuweiqiang24
     reviewers:
     - gitcode_id: lee_jihae
     - gitcode_id: Xin_811263
@@ -56,6 +65,7 @@ repositories:
   - gitcode_id: qingfenxiaochong1
   - gitcode_id: JialiZheng1
   - gitcode_id: gp513
+  - gitcode_id: wuweiqiang24
   reviewers:
   - gitcode_id: qingfenxiaochong1
   - gitcode_id: JialiZheng1
@@ -69,6 +79,7 @@ repositories:
     - gitcode_id: qingfenxiaochong1
     - gitcode_id: JialiZheng1
     - gitcode_id: gp513
+    - gitcode_id: wuweiqiang24
     reviewers:
     - gitcode_id: lee_jihae
     - gitcode_id: Xin_811263
@@ -91,11 +102,20 @@ repositories:
   - gitcode_id: JialiZheng1
   - gitcode_id: gp513
   - gitcode_id: Jia_Austin
+  - gitcode_id: wuweiqiang24
   reviewers:
   - gitcode_id: JialiZheng1
   - gitcode_id: gp513
   - gitcode_id: wuweiqiang24
   - gitcode_id: Jia_Austin
+  - gitcode_id: liz_
+  - gitcode_id: GuoHaifeng1999
+  - gitcode_id: clc2025
+  - gitcode_id: fanlu5
+  - gitcode_id: yulelanmei
+  - gitcode_id: Keilo_W
+  - gitcode_id: wangjinyi6
+  - gitcode_id: liutongtong27
 - repo:
   - Ascend/TransformerEngineNPU
   committers:
@@ -104,6 +124,7 @@ repositories:
   - gitcode_id: RyanWang1022
   - gitcode_id: mingzhenwang
   - gitcode_id: Jia_Austin
+  - gitcode_id: wuweiqiang24
   reviewers:
   - gitcode_id: JialiZheng1
   - gitcode_id: gp513
@@ -114,12 +135,21 @@ repositories:
   - gitcode_id: Muuyo
   - gitcode_id: dao_qian
   - gitcode_id: goodflower9
+  - gitcode_id: GuoHaifeng1999
+  - gitcode_id: liz_
+  - gitcode_id: clc2025
+  - gitcode_id: fanlu5
+  - gitcode_id: yulelanmei
+  - gitcode_id: Keilo_W
+  - gitcode_id: wangjinyi6
+  - gitcode_id: liutongtong27
 - repo:
   - Ascend/FSDPTurbo
   committers:
   - gitcode_id: JialiZheng1
   - gitcode_id: gp513
   - gitcode_id: Jia_Austin
+  - gitcode_id: wuweiqiang24
   reviewers:
   - gitcode_id: JialiZheng1
   - gitcode_id: gp513
@@ -139,17 +169,27 @@ repositories:
   - gitcode_id: mingzhenwang
   - gitcode_id: Muuyo
   - gitcode_id: dao_qian
+  - gitcode_id: GuoHaifeng1999
+  - gitcode_id: liz_
+  - gitcode_id: clc2025
+  - gitcode_id: fanlu5
+  - gitcode_id: yulelanmei
+  - gitcode_id: Keilo_W
+  - gitcode_id: wangjinyi6
+  - gitcode_id: liutongtong27
 - repo:
   - Ascend/TorchTitanTurbo
   committers:
   - gitcode_id: JialiZheng1
   - gitcode_id: gp513
   - gitcode_id: Jia_Austin
+  - gitcode_id: wuweiqiang24
   reviewers:
   - gitcode_id: JialiZheng1
   - gitcode_id: gp513
   - gitcode_id: wuweiqiang24
   - gitcode_id: Jia_Austin
+  - gitcode_id: wangjinyi6
 - repo:
   - Ascend/MoonEP
   committers:
