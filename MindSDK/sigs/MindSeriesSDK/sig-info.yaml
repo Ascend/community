@@ -142,3 +142,25 @@ repositories:
     committers:
     - gitcode_id: mulderlover
       name: 胡贇
+  - path:
+    - TrustAiSDK
+    committers:
+    - gitcode_id: BeDemo
+      name: 杨拓
+    - gitcode_id: zhengdu_628
+      name: 郑度
+    - gitcode_id: tangniaan
+      name: 汤年
+    reviewers:
+    - gitcode_id: BeDemo
+      name: 杨拓
+    - gitcode_id: zhengdu_628
+      name: 郑度
+    - gitcode_id: tangniaan
+      name: 汤年
+    - gitcode_id: yizixi_001
+      name: 李超
+    - gitcode_id: jiang_xue_bo
+      name: 蒋学博
+    - gitcode_id: bleezemlf
+      name: 马立峰
