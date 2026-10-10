@@ -22,6 +22,8 @@ repositories:
     name: 于金正
   - gitcode_id: gcw_npKwvWT2
     name: 兰鑫
+  - gitcode_id: li-da-xiong
+    name: 李雄   
   reviewers:
   - gitcode_id: janusdu
     name: 杜利强
@@ -41,6 +43,8 @@ repositories:
     name: 翁旭涛
   - gitcode_id: deepSeekya
     name: 陈治涵
+  - gitcode_id: ren-wenqian1
+    name: 任文倩
   branch_configs:
   - branch:
     - branch_v26.0.0
