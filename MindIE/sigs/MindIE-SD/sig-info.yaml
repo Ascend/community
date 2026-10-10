@@ -29,6 +29,12 @@ repositories:
   - gitcode_id: zqxu
   - gitcode_id: KexiongYu
   - gitcode_id: hid93517861
+  - gitcode_id: ZhuanJi_
+  - gitcode_id: gcw_t2Nl6ebF
+  - gitcode_id: FlyingFrost
+  - gitcode_id: kryocode
+  - gitcode_id: YawningPants
+  - gitcode_id: shijia10
 
   branch_configs:
   - branch:
@@ -37,6 +43,7 @@ repositories:
     - v2.3.0
     - v3.0.0
     - v3.1.0
+    - v3.2.0
     branch_keeper:
     - gitcode_id: lanwangli
     - gitcode_id: blian
