@@ -22,13 +22,11 @@ repositories:
   - gitcode_id: gong-siwei
   - gitcode_id: yan_yw
   - gitcode_id: MTQ999
+  - gitcode_id: lishuokp31
   reviewers:
   - gitcode_id: wiyr0
   - gitcode_id: went_code
-  - gitcode_id: AiBoGe
-  - gitcode_id: cycoe
   - gitcode_id: gong-siwei
-  - gitcode_id: mcj_0910
   - gitcode_id: yan_yw
   - gitcode_id: zzzsss1234
   - gitcode_id: MTQ999
@@ -39,6 +37,9 @@ repositories:
   - gitcode_id: h-glue
   - gitcode_id: xzm123
   - gitcode_id: luyq11
+  - gitcode_id: gcw_66CitmED
+  - gitcode_id: recovercure
+  - gitcode_id: qq_43617569
 - repo:
   - Ascend/ATK
   committers:
