@@ -1,8 +1,8 @@
-# Torch\-NPU Graph Mode SIG
+# Ascend for PyTorch Graph Mode SIG
 
 ## 简介
 
-欢迎来到Torch\-NPU Graph Mode SIG！我们致力于提升Torch\-NPU在高性能计算场景下的执行效率。我们聚焦于 Dynamo、Inductor、NPUGraph等核心技术，旨在通过自动化的图捕捉与编译优化技术，弥合“易用性”与“高性能”之间的鸿沟。
+欢迎来到Ascend for PyTorch Graph Mode SIG！我们致力于提升Torch\-NPU在高性能计算场景下的执行效率。我们聚焦于 Dynamo、Inductor、NPUGraph等核心技术，旨在通过自动化的图捕捉与编译优化技术，弥合“易用性”与“高性能”之间的鸿沟。
 
 ***
 
@@ -10,7 +10,7 @@
 
 | **名称**     | **领域** | **介绍**           |
 |------------|--------|------------------|
-| torch\_npu | 图模式    | 对标原生pytorch图模式实现 |
+| Ascend/pytorch | 图模式    | 对标原生pytorch图模式实现 |
 
 ## 工作目标
 
@@ -42,6 +42,10 @@
 
 ### Committer
 
-- 苏海波([suhaibo](https://gitcode.com/suhaibo)) [suhaibo1@huawei.com](mailto:suhaibo1@huawei.com)
+- 楚浩田([htchu](https://gitcode.com/htchu)) [chuhaotian2@huawei.com](mailto:chuhaotian2@huawei.com)
 
 - 陈睿敏([rmch](https://gitcode.com/rmch)) [chenruimin2@huawei.com](mailto:chenruimin2@huawei.com)
+
+- 戴芙([daifu1234567](https://gitcode.com/daifu1234567)) [daifu2@huawei.com](mailto:daifu2@huawei.com)
+
+- 余坚峰 [yujianfeng5@huawei.com](mailto:yujianfeng5@huawei.com)

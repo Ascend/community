@@ -36,6 +36,8 @@ repositories:
     - gitcode_id: fft1374
     - gitcode_id: wjlflyer
     - gitcode_id: ginfung
+    - gitcode_id: rmch
+    - gitcode_id: daifu1234567
     reviewers:
     - gitcode_id: yangkaixin
     - gitcode_id: rain-666
