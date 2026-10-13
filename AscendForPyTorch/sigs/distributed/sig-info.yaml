@@ -55,6 +55,20 @@ repositories:
     - gitcode_id: fft1374
     - gitcode_id: wjlflyer
 - repo:
+  - Ascend/torchtitan-ascend
+  committers:
+  - gitcode_id: renyujin
+  - gitcode_id: wjlflyer
+  - gitcode_id: gp513
+  - gitcode_id: JialiZheng1
+  reviewers:
+  - gitcode_id: renyujin
+  - gitcode_id: wjlflyer
+  - gitcode_id: gp513
+  - gitcode_id: JialiZheng1
+  - gitcode_id: jimmyisme1
+  - gitcode_id: wuweiqiang24
+- repo:
   - Ascend/torchcomms_npu
   committers:
   - gitcode_id: wjlflyer

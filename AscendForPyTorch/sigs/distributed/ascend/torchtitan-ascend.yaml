@@ -1,0 +1,7 @@
+name: torchtitan-ascend
+rename_from: TorchTitanTurbo
+description: TorchTitan的昇腾NPU适配版本，跟随上游社区持续演进，提供PyTorch原生大模型训练在昇腾NPU上的加速特性与最佳实践样例
+type: public
+branches:
+  - name: main
+    type: protected

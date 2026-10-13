@@ -178,19 +178,6 @@ repositories:
   - gitcode_id: wangjinyi6
   - gitcode_id: liutongtong27
 - repo:
-  - Ascend/TorchTitanTurbo
-  committers:
-  - gitcode_id: JialiZheng1
-  - gitcode_id: gp513
-  - gitcode_id: Jia_Austin
-  - gitcode_id: wuweiqiang24
-  reviewers:
-  - gitcode_id: JialiZheng1
-  - gitcode_id: gp513
-  - gitcode_id: wuweiqiang24
-  - gitcode_id: Jia_Austin
-  - gitcode_id: wangjinyi6
-- repo:
   - Ascend/MoonEP
   committers:
   - gitcode_id: nino888
