@@ -60,7 +60,8 @@ repositories:
   - gitcode_id: WendongPang
   - gitcode_id: csshafu
   - gitcode_id: fanqin-zeng
-
+  - gitcode_id: Florescence
+  - gitcode_id: zhaoyuhang22
   entry_configs:
   - path:
     - docs
