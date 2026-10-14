@@ -14,6 +14,7 @@ repositories:
   - gitcode_id: joejoezhou
   - gitcode_id: wangjianxin
   - gitcode_id: LeeQT
+  - gitcode_id: xyxin_006
   reviewers:
   - gitcode_id: wowenjie
   - gitcode_id: panyj1993
@@ -25,3 +26,4 @@ repositories:
   - gitcode_id: zzm30
   - gitcode_id: yejiajun
   - gitcode_id: LeeQT
+  - gitcode_id: xyxin_006
