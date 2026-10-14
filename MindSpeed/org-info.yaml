@@ -10,15 +10,6 @@ tc_members:
   - gitcode_id: dingzicha1997
     name: 丁子霖
     email: dingzilin@huawei.com
-  - gitcode_id: ghoshaw
-    name: 陈志国
-    email: chenzhiguo6@huawei.com
-  - gitcode_id: elvinp
-    name: 潘晨毅
-    email: panchenyi2@huawei.com
-  - gitcode_id: jihuazhong
-    name: 季华忠
-    email: jihuazhong1@huawei.com
   - gitcode_id: fightingzhen
     name: 丛臻
     email: congzhen@huawei.com
@@ -28,6 +19,15 @@ tc_members:
   - gitcode_id: wujianping996
     name: 吴建平
     email: wujianping5@huawei.com
+  - gitcode_id: htwang
+    name: 王海涛
+    email: wanghaitao60@huawei.com
+  - gitcode_id: Ronald1995
+    name: 刘荣
+    email: liurong55@huawei.com
+  - gitcode_id: wucong25
+    name: 吴聪
+    email: wucong25@huawei.com
 
 sigs:
   - sig_name: MindSpeed
@@ -40,9 +40,6 @@ sigs:
         email: jializheng@huawei.com
   - sig_name: MindSpeed-RL
     maintainers: 
-      - gitcode_id: fengliangjun
-        name: 冯良骏
-        email: fengliangjun@huawei.com
       - gitcode_id: zhoubeirong
         name: 周蓓蓉
         email: zhoubeirong@huawei.com
@@ -52,6 +49,9 @@ sigs:
       - gitcode_id: McFlurry100
         name: 张健翔
         email: zhangjianxiang3@huawei.com
+      - gitcode_id: fengliangjun
+        name: 冯良骏
+        email: fengliangjun@huawei.com
   - sig_name: MindSpeed-LLM
     maintainers: 
       - gitcode_id: leizhenzhen23
