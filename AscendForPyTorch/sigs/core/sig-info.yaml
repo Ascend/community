@@ -260,6 +260,7 @@ repositories:
   - gitcode_id: chuboning
   - gitcode_id: htchu
   - gitcode_id: chengpeng25
+  - gitcode_id: wanglijun55
   reviewers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
