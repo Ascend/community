@@ -15,6 +15,7 @@ repositories:
   - gitcode_id: bigdog1206
   - gitcode_id: ghoshaw
   - gitcode_id: yaoyaoxu
+  - gitcode_id: young256
   reviewers:
   - gitcode_id: fightingzhen
   - gitcode_id: chensida
@@ -62,6 +63,8 @@ repositories:
   - gitcode_id: fanqin-zeng
   - gitcode_id: Florescence
   - gitcode_id: zhaoyuhang22
+  - gitcode_id: kkkk_123
+  - gitcode_id: ZhixiangWang
   entry_configs:
   - path:
     - docs
