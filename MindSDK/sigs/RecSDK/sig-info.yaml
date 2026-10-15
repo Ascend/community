@@ -20,7 +20,6 @@ repositories:
   - gitcode_id: xavier_zw
   - gitcode_id: pluto1314
   - gitcode_id: spangebobo
-  - gitcode_id: wydewy
   - gitcode_id: FngSeven
   - gitcode_id: hjj12345678_
   reviewers:  &recsdk_reviewers
@@ -62,7 +61,6 @@ repositories:
   - gitcode_id: KingNineun
   - gitcode_id: zmingh
   - gitcode_id: Ronald_Z
-  - gitcode_id: wydewy
   - gitcode_id: hjj12345678_
   - gitcode_id: AICore
   - gitcode_id: whds5279
