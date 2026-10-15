@@ -149,8 +149,6 @@ repositories:
   - path:
     - TrustAiSDK
     committers:
-    - gitcode_id: BeDemo
-      name: 杨拓
     - gitcode_id: zhengdu_628
       name: 郑度
     - gitcode_id: tangniaan
