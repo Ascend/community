@@ -33,6 +33,7 @@ repositories:
   - gitcode_id: xuwenyue
   - gitcode_id: daixzh
   - gitcode_id: Rostellaria
+  - gitcode_id: TianyuGuo
   entry_configs:
   - path:
     - docs
@@ -62,3 +63,4 @@ repositories:
     - gitcode_id: tichang
     - gitcode_id: zhyebin01
     - gitcode_id: LinShua
+    - gitcode_id: TianyuGuo
