@@ -116,6 +116,20 @@ repositories:
   - gitcode_id: Keilo_W
   - gitcode_id: wangjinyi6
   - gitcode_id: liutongtong27
+  entry_configs:
+  - path:
+    - docs
+    committers:
+    - gitcode_id: JialiZheng1
+    - gitcode_id: gp513
+    - gitcode_id: Jia_Austin
+    - gitcode_id: wuweiqiang24
+    reviewers:
+    - gitcode_id: Xin_811263
+    - gitcode_id: LQ1206
+    - gitcode_id: kali00
+    - gitcode_id: gh_55
+    - gitcode_id: chic666
 - repo:
   - Ascend/TransformerEngineNPU
   committers:
@@ -143,6 +157,22 @@ repositories:
   - gitcode_id: Keilo_W
   - gitcode_id: wangjinyi6
   - gitcode_id: liutongtong27
+  entry_configs:
+  - path:
+    - docs
+    committers:
+    - gitcode_id: JialiZheng1
+    - gitcode_id: gp513
+    - gitcode_id: RyanWang1022
+    - gitcode_id: mingzhenwang
+    - gitcode_id: Jia_Austin
+    - gitcode_id: wuweiqiang24
+    reviewers:
+    - gitcode_id: Xin_811263
+    - gitcode_id: LQ1206
+    - gitcode_id: kali00
+    - gitcode_id: gh_55
+    - gitcode_id: chic666
 - repo:
   - Ascend/FSDPTurbo
   committers:
@@ -177,6 +207,20 @@ repositories:
   - gitcode_id: Keilo_W
   - gitcode_id: wangjinyi6
   - gitcode_id: liutongtong27
+  entry_configs:
+  - path:
+    - docs
+    committers:
+    - gitcode_id: JialiZheng1
+    - gitcode_id: gp513
+    - gitcode_id: Jia_Austin
+    - gitcode_id: wuweiqiang24
+    reviewers:
+    - gitcode_id: Xin_811263
+    - gitcode_id: LQ1206
+    - gitcode_id: kali00
+    - gitcode_id: gh_55
+    - gitcode_id: chic666
 - repo:
   - Ascend/MoonEP
   committers:
