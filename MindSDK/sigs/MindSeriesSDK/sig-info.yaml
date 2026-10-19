@@ -14,8 +14,6 @@ repositories:
   committers:
   - gitcode_id: yihao1234
     name: 易浩
-  - gitcode_id: wangyongjun
-    name: 王永俊
   - gitcode_id: xiangjie10
     name: 向杰
   - gitcode_id: yujinzheng
@@ -24,6 +22,8 @@ repositories:
     name: 兰鑫
   - gitcode_id: li-da-xiong
     name: 李雄   
+  - gitcode_id: deepSeekya
+    name: 陈治涵
   reviewers:
   - gitcode_id: janusdu
     name: 杜利强
