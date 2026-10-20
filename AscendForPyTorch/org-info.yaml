@@ -58,6 +58,10 @@ sigs:
         email: lijing202@huawei.com
       - gitcode_id: htchu
         email: chuhaotian2@huawei.com
+      - gitcode_id: daifu1234567
+        email: daifu2@huawei.com
+      - gitcode_id: rmch
+        email: chenruimin2@huawei.com
   - sig_name: usability
     maintainers:
       - gitcode_id: zyw-hw
