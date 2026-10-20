@@ -14,6 +14,7 @@ repositories:
     - torch_npu/dynamo
     - third_party/torch-mlir
     - torch_npu/csrc/inductor
+    - benchmarks
     committers:
     - gitcode_id: anyrenwei
     - gitcode_id: zichun_ye
