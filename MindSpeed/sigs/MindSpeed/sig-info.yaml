@@ -207,6 +207,9 @@ repositories:
   - gitcode_id: Keilo_W
   - gitcode_id: wangjinyi6
   - gitcode_id: liutongtong27
+  - gitcode_id: dingzicha1997
+  - gitcode_id: wenjiang23
+  - gitcode_id: pengnuoheng
   entry_configs:
   - path:
     - docs
