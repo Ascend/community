@@ -13,58 +13,41 @@ repositories:
   - gitcode_id: hhhzhuyizhi
   - gitcode_id: cxiaolong
   - gitcode_id: bigdog1206
-  - gitcode_id: ghoshaw
   - gitcode_id: yaoyaoxu
   - gitcode_id: young256
   reviewers:
-  - gitcode_id: fightingzhen
-  - gitcode_id: chensida
-  - gitcode_id: AZe_404
-  - gitcode_id: ghoshaw
-  - gitcode_id: HANHU1CHEN
-  - gitcode_id: htchu
-  - gitcode_id: wangmin0104
-  - gitcode_id: wjlflyer
-  - gitcode_id: adrian07110
-  - gitcode_id: htwang
-  - gitcode_id: yangx_sy
-  - gitcode_id: hhhzhuyizhi
-  - gitcode_id: PIPIXIU
-  - gitcode_id: cxiaolong
-  - gitcode_id: LinMingZhe
-  - gitcode_id: mr-lin125
-  - gitcode_id: bigdog1206
   - gitcode_id: yaoyaoxu
-  - gitcode_id: shaojiemike
-  - gitcode_id: ningmenglh
-  - gitcode_id: vectorwhh
-  - gitcode_id: lu-jinfu1999
-  - gitcode_id: chenpeizhe
-  - gitcode_id: song_hello_world
-  - gitcode_id: ruanhao9656
-  - gitcode_id: feng0w0
-  - gitcode_id: MoCuishle-M
-  - gitcode_id: peng-hengduo
-  - gitcode_id: young256
-  - gitcode_id: zs-derrick1
-  - gitcode_id: meng-coding
-  - gitcode_id: chengchengyyy
-  - gitcode_id: wanglikai1019
-  - gitcode_id: gaojie
-  - gitcode_id: z_yaoxue
+  - gitcode_id: LinMingZhe
   - gitcode_id: gaojie_
-  - gitcode_id: vasileone
-  - gitcode_id: qq_31502577
-  - gitcode_id: Miss_min
-  - gitcode_id: liuxi_
-  - gitcode_id: ye_qm
-  - gitcode_id: WendongPang
+  - gitcode_id: young256
   - gitcode_id: csshafu
-  - gitcode_id: fanqin-zeng
+  - gitcode_id: ye_qm
+  - gitcode_id: wenjiang23
+  - gitcode_id: MoCuishle-M
+  - gitcode_id: songke029
+  - gitcode_id: AZe_404
+  - gitcode_id: feng0w0
+  - gitcode_id: hhhzhuyizhi
+  - gitcode_id: ningmenglh
+  - gitcode_id: bonjour_rzq1998
+  - gitcode_id: WendongPang
+  - gitcode_id: htwang
+  - gitcode_id: yxt_943037
+  - gitcode_id: song_hello_world
+  - gitcode_id: cxiaolong
+  - gitcode_id: ruanhao9656
+  - gitcode_id: suis-moi
+  - gitcode_id: bigdog1206
+  - gitcode_id: Miss_min
+  - gitcode_id: vasileone
   - gitcode_id: Florescence
-  - gitcode_id: zhaoyuhang22
-  - gitcode_id: kkkk_123
   - gitcode_id: ZhixiangWang
+  - gitcode_id: zhaoyuhang22
+  - gitcode_id: fanqin-zeng
+  - gitcode_id: wanglikai1019
+  - gitcode_id: liuxi_
+  - gitcode_id: yp010425
+  - gitcode_id: mhh111
   entry_configs:
   - path:
     - docs
@@ -80,3 +63,5 @@ repositories:
     - gitcode_id: Xin_811263
     - gitcode_id: kali00
     - gitcode_id: LQ1206
+    - gitcode_id: liuxi_
+    - gitcode_id: csshafu
