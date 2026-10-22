@@ -77,13 +77,13 @@ repositories:
   - path:  
     - docs
     committers: 
-    - gitcode_id: wuying211
+    - gitcode_id: wuying123wy
     - gitcode_id: huchengbei
     - gitcode_id: tanshengshun
     - gitcode_id: ccdedreams
     - gitcode_id: blueyi       
     reviewers: 
-    - gitcode_id: wuying211
+    - gitcode_id: wuying123wy
     - gitcode_id: huchengbei
     - gitcode_id: tanshengshun
     - gitcode_id: ccdedreams
