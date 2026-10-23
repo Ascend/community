@@ -2,9 +2,6 @@ name: MindSDK
 description: 提供昇腾AI处理器加速的各类AI软件开发套件（SDK），提供极简易用的API，加速高性能AI应用的开发，赋能千行百业。
 mailing_list: tc-mindsdk@lists.ascend.osinfra.cn
 tc_members:
-  - gitcode_id: HLiuzp
-    name: 刘志飘
-    email: liuzhipiao@huawei.com
   - gitcode_id: yukunQin
     name: 秦钰昆
     email: qinyukun@huawei.com

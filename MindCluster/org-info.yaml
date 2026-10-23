@@ -4,9 +4,6 @@ description: MindCluster（AI集群系统软件）是支持NPU（昇腾AI处理�
             快速使能合作伙伴基于MindCluster开发深度学习平台。
 mailing_list: tc-mindcluster@lists.ascend.osinfra.cn
 tc_members:
-  - gitcode_id: HLiuzp
-    name: 刘志飘
-    email: liuzhipiao@huawei.com
   - gitcode_id: yukunQin
     name: 秦钰昆
     email: qinyukun@huawei.com
@@ -46,6 +43,9 @@ tc_members:
   - gitcode_id: edmund_hu
     name: 胡德鹏
     email: hudepeng2@huawei.com
+  - gitcode_id: yangjingyao
+    name: 杨晶垚
+    email: yangjingyao@huawei.com
 
 sigs:
   - sig_name: MindCluster

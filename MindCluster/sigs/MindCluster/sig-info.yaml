@@ -106,6 +106,7 @@ repositories:
     - branch_v7.3.0
     - branch_v26.0.0
     - branch_v26.1.0
+    - release_v26.2.0
     branch_keeper:                    #branch_keeper指仓库某个分支的版本经理角色，此角色有权限对PR评论/merge，打上keeper_approved标签
     - gitcode_id: chenyuanming008
     - gitcode_id: xiangjie10
@@ -160,6 +161,7 @@ repositories:
     - 7.3.0
     - 26.0.0
     - branch_v26.1.0
+    - release_v26.2.0
     branch_keeper:                    #branch_keeper指仓库某个分支的版本经理角色，此角色有权限对PR评论/merge，打上keeper_approved标签
     - gitcode_id: chenyuanming008
     - gitcode_id: xiangjie10
@@ -214,6 +216,7 @@ repositories:
   branch_configs:
   - branch:
     - branch_v26.0.0
+    - release_v25.07.0-0.104-26.2.0
     branch_keeper:                    #branch_keeper指仓库某个分支的版本经理角色，此角色有权限对PR评论/merge，打上keeper_approved标签
     - gitcode_id: chenyuanming008
     - gitcode_id: xiangjie10
@@ -254,6 +257,7 @@ repositories:
   branch_configs:
   - branch:
     - branch_v26.1.0
+    - release_v26.2.0
     branch_keeper: #branch_keeper指仓库某个分支的版本经理角色，此角色有权限对PR评论/merge，打上keeper_approved标签
     - gitcode_id: chenyuanming008
     - gitcode_id: xiangjie10
