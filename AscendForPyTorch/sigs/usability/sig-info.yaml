@@ -150,6 +150,7 @@ repositories:
     - gitcode_id: fu-hao-huawei
     - gitcode_id: zhukkk
     - gitcode_id: XDaoHong
+    - gitcode_id: yurongkun
     reviewers:
     - gitcode_id: lee_jihae
     - gitcode_id: LQ1206
@@ -157,6 +158,7 @@ repositories:
     - gitcode_id: lyx324521
     - gitcode_id: gitcode-chenjiao
     - gitcode_id: lyz0328
+    - gitcode_id: yurongkun
 - repo:
   - Ascend/modelzoo
   committers:
