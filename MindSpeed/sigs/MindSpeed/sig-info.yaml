@@ -210,6 +210,8 @@ repositories:
   - gitcode_id: dingzicha1997
   - gitcode_id: wenjiang23
   - gitcode_id: pengnuoheng
+  - gitcode_id: LinMingZhe
+  - gitcode_id: gaojie_
   entry_configs:
   - path:
     - docs
