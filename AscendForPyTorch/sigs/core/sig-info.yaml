@@ -29,6 +29,7 @@ repositories:
   - gitcode_id: daifu1234567
   - gitcode_id: rmch
   - gitcode_id: xuyun15
+  - gitcode_id: ffmh
   reviewers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
