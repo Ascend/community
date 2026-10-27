@@ -20,6 +20,16 @@ repositories:
     committers:
     - gitcode_id: chenrayray
     - gitcode_id: zyw-hw
+    - gitcode_id: chengpeng25
+    - gitcode_id: rmch
+    - gitcode_id: htchu
+    - gitcode_id: daifu1234567
+    - gitcode_id: ffmh
+    - gitcode_id: liangsongwei
+    - gitcode_id: li_jing_hw
+    - gitcode_id: renyujin
+    - gitcode_id: wanglijun55
+    - gitcode_id: xuyun15
     reviewers:
     - gitcode_id: liudingwen
     - gitcode_id: wzyly
@@ -107,6 +117,16 @@ repositories:
     committers:
     - gitcode_id: chenrayray
     - gitcode_id: zyw-hw
+    - gitcode_id: chengpeng25
+    - gitcode_id: rmch
+    - gitcode_id: htchu
+    - gitcode_id: daifu1234567
+    - gitcode_id: ffmh
+    - gitcode_id: liangsongwei
+    - gitcode_id: li_jing_hw
+    - gitcode_id: renyujin
+    - gitcode_id: wanglijun55
+    - gitcode_id: xuyun15
     reviewers:
     - gitcode_id: liudingwen
     - gitcode_id: wzyly
