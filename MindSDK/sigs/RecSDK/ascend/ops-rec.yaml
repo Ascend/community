@@ -4,5 +4,3 @@
  branches: 
    - name: master 
      type: protected
-   - name: release/v26.2.0
-     type: protected

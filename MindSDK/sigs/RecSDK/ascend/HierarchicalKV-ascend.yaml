@@ -6,7 +6,5 @@
      type: protected
    - name: branch_v26.1.0
      type: protected
-   - name: release/v26.2.0
-     type: protected
    - name: develop
      type: protected
