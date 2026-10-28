@@ -35,6 +35,7 @@ repositories:
   - gitcode_id: kryocode
   - gitcode_id: YawningPants
   - gitcode_id: shijia10
+  - gitcode_id: number1lbw
 
   branch_configs:
   - branch:
