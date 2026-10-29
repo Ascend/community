@@ -1,8 +1,8 @@
-# Ascend community 仓库整体介绍
+# Huawei Ascend community 仓库整体介绍
 
 ## community简介
 
-community 仓库是昇腾（Ascend）社区的权限与治理中心，用于实现**组织级权限的统一管理**。通过层级化目录与结构化 YAML 配置，实现对项目、SIG、代码仓和成员角色（TC、maintainers、committers、reviewers 等）的统一管理。
+community 仓库是华为昇腾（Ascend）社区的权限与治理中心，用于实现**组织级权限的统一管理**。通过层级化目录与结构化 YAML 配置，实现对项目、SIG、代码仓和成员角色（TC、maintainers、committers、reviewers 等）的统一管理。
 
 ## 📌社区治理架构
 
