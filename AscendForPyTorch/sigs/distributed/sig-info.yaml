@@ -73,3 +73,19 @@ repositories:
   committers:
   - gitcode_id: wjlflyer
   - gitcode_id: renyujin
+- repo:
+  - Ascend/torchft-ascend
+  committers:
+  - gitcode_id: renyujin
+  - gitcode_id: wjlflyer
+  - gitcode_id: ffmh
+  - gitcode_id: xuyun15
+  - gitcode_id: hwcaifubi
+  reviewers:
+  - gitcode_id: renyujin
+  - gitcode_id: wjlflyer
+  - gitcode_id: ffmh
+  - gitcode_id: xuyun15
+  - gitcode_id: huangyunlong2022
+  - gitcode_id: xiu_21
+  - gitcode_id: hwcaifubi

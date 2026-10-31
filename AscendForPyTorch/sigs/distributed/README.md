@@ -12,6 +12,7 @@
 |----------|----------|----------|
 | [Ascend/pytorch](https://gitcode.com/Ascend/pytorch) | 分布式 | TorchNPU 分布式模块源码仓，覆盖 HCCL 集合通信后端适配、分布式进程启动（`torch_npu.distributed.run`）、DTensor/DeviceMesh 并行编排、Distributed Checkpoint 等能力的 NPU 适配与优化 |
 | [Ascend/torchtitan-ascend](https://gitcode.com/Ascend/torchtitan-ascend) | 训练加速 | TorchTitan 的昇腾 NPU 适配版本，跟随上游社区持续演进，提供 PyTorch 原生大模型训练在昇腾 NPU 上的加速特性与最佳实践样例 |
+| [Ascend/torchft-ascend](https://gitcode.com/Ascend/torchft-ascend) | 可靠性 | TorchFT 的昇腾 NPU 适配版本，跟随上游社区持续演进，提供单步级别的容错（Per-step Fault Tolerance）技术，实现运行时训练快恢 |
 
 ***
 
