@@ -17,6 +17,8 @@ repositories:
   - gitcode_id: zhoubeirong
   - gitcode_id: jayhua
   - gitcode_id: JialiZheng1
+  - gitcode_id: zhizaidicengshehua
+  - gitcode_id: qq_45570708
   reviewers:
   - gitcode_id: Ginray1
   - gitcode_id: hhhzhuyizhi
@@ -46,6 +48,8 @@ repositories:
   - gitcode_id: zheliuyu
   - gitcode_id: gitcode_lhp
   - gitcode_id: zjchenn
+  - gitcode_id: qq_45570708
+  - gitcode_id: EliasKaslan
   entry_configs:
   - path:
     - docs
