@@ -96,6 +96,11 @@ repositories:
     - gitcode_id: HinPeng
     - gitcode_id: fft1374
     - gitcode_id: wjlflyer
+    - gitcode_id: hbhu_bin
+    - gitcode_id: luochao60
+    - gitcode_id: huangyunlong2022
+    - gitcode_id: ginfung
+    - gitcode_id: LucciC
   - path:
     - ".ci"
     - ".devcontainer"
