@@ -285,3 +285,14 @@ sigs:
       - gitcode_id: xzm123
         name: 谢作孟
         email: xiezuomeng@huawei.com
+  - sig_name: sig-msci
+    maintainers:
+      - gitcode_id: AvadaKedavrua
+        name: 刘家旺
+        email: liujiawang11@huawei.com
+      - gitcode_id: panyj1993
+        name: 潘杨杰
+        email: panyangjie@huawei.com
+      - gitcode_id: A1streomeria
+        name: 李冠池
+        email: liguanchi@h-partners.com
