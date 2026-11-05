@@ -11,6 +11,9 @@ repositories:
   committers:
   - gitcode_id: jayhua
   - gitcode_id: wangxiaoxin-sherie
+  - gitcode_id: zhang_qianqian46
+  - gitcode_id: captain_jing
+  - gitcode_id: z00558966
   reviewers:
   - gitcode_id: jayhua
   - gitcode_id: captain_jing
@@ -33,6 +36,8 @@ repositories:
     committers:
     - gitcode_id: jayhua
     - gitcode_id: wangxiaoxin-sherie
+    - gitcode_id: zhang_qianqian46
+    - gitcode_id: captain_jing
     reviewers:
     - gitcode_id: captain_jing
     - gitcode_id: zhang_qianqian46
@@ -46,6 +51,8 @@ repositories:
     committers:
     - gitcode_id: jayhua
     - gitcode_id: wangxiaoxin-sherie
+    - gitcode_id: zhang_qianqian46
+    - gitcode_id: captain_jing
     reviewers:
     - gitcode_id: captain_jing
     - gitcode_id: zhang_qianqian46
@@ -60,6 +67,8 @@ repositories:
     committers:
     - gitcode_id: jayhua
     - gitcode_id: wangxiaoxin-sherie
+    - gitcode_id: zhang_qianqian46
+    - gitcode_id: captain_jing
     reviewers:
     - gitcode_id: captain_jing
     - gitcode_id: zhang_qianqian46
@@ -74,6 +83,8 @@ repositories:
     committers:
     - gitcode_id: jayhua
     - gitcode_id: wangxiaoxin-sherie
+    - gitcode_id: zhang_qianqian46
+    - gitcode_id: captain_jing
     reviewers:
     - gitcode_id: zhang_qianqian46
     - gitcode_id: qiucan4

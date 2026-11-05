@@ -79,6 +79,15 @@ sigs:
       - gitcode_id: wangxiaoxin-sherie
         name: 王晓歆
         email: wangxiaoxin7@huawei.com
+      - gitcode_id: zhang_qianqian46
+        name: 张乾乾
+        email: zhangqianqian46@huawei.com
+      - gitcode_id: captain_jing
+        name: 靖深进
+        email: jingshenjin@huawei.com
+      - gitcode_id: z00558966
+        name: 曾宪彬
+        email: zengxianbin@huawei.com
   - sig_name: AgentSDK
     maintainers:
       - gitcode_id: yanghw1111
