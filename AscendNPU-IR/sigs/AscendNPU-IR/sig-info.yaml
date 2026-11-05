@@ -79,6 +79,7 @@ repositories:
   - gitcode_id: ZhaoWentengZWT
   - gitcode_id: AmmarDab3an
   - gitcode_id: kresna
+  - gitcode_id: kang-ingu
   entry_configs:
   - path:  
     - docs
