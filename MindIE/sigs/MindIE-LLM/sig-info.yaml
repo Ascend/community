@@ -8,14 +8,11 @@ repositories:
   - Ascend/MindIE-LLM
   committers:
   - gitcode_id: masiming
-  - gitcode_id: wu_yushan
   - gitcode_id: Katrina-CXY
   - gitcode_id: jyoung6652
   - gitcode_id: maoxx241
   - gitcode_id: zk123
-  - gitcode_id: senxiangms
   - gitcode_id: wumingjing
-  - gitcode_id: coding-lz
   - gitcode_id: taojiovvo
   - gitcode_id: you-zhiyuan-0511
   - gitcode_id: niushiya
@@ -30,7 +27,6 @@ repositories:
   - gitcode_id: freyfwt
   - gitcode_id: chuyuelin
   - gitcode_id: syli1107
-  - gitcode_id: guanxinghua
   - gitcode_id: chenyangwang2
   - gitcode_id: zzhao2012
   - gitcode_id: jiangkaiqiang
