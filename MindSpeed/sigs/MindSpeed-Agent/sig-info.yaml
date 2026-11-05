@@ -12,6 +12,8 @@ repositories:
   - gitcode_id: liu_zhi_xu
   - gitcode_id: wangxiaoxin-sherie
   - gitcode_id: Ronald1995
+  - gitcode_id: qq_45570708
+  - gitcode_id: Liccol
   reviewers:
   - gitcode_id: liu_zhi_xu
   - gitcode_id: wangxiaoxin-sherie
@@ -24,6 +26,8 @@ repositories:
   - gitcode_id: zhoubeirong
   - gitcode_id: jayhua
   - gitcode_id: JialiZheng1
+  - gitcode_id: qq_45570708
+  - gitcode_id: Liccol
   entry_configs:
   - path:
     - docs
