@@ -38,6 +38,7 @@ repositories:
   - gitcode_id: Hu_JJN
   - gitcode_id: lijiawei_123
   - gitcode_id: ZhaoWentengZWT
+  - gitcode_id: AmmarDab3an
 
   reviewers:
   - gitcode_id: ccdedreams
@@ -75,6 +76,7 @@ repositories:
   - gitcode_id: Hu_JJN
   - gitcode_id: lijiawei_123
   - gitcode_id: ZhaoWentengZWT
+  - gitcode_id: AmmarDab3an
   entry_configs:
   - path:  
     - docs
