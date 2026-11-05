@@ -39,6 +39,7 @@ repositories:
   - gitcode_id: lijiawei_123
   - gitcode_id: ZhaoWentengZWT
   - gitcode_id: AmmarDab3an
+  - gitcode_id: kresna
 
   reviewers:
   - gitcode_id: ccdedreams
@@ -77,6 +78,7 @@ repositories:
   - gitcode_id: lijiawei_123
   - gitcode_id: ZhaoWentengZWT
   - gitcode_id: AmmarDab3an
+  - gitcode_id: kresna
   entry_configs:
   - path:  
     - docs
