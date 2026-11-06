@@ -40,6 +40,7 @@ repositories:
   - gitcode_id: ZhaoWentengZWT
   - gitcode_id: AmmarDab3an
   - gitcode_id: kresna
+  - gitcode_id: kang-ingu
 
   reviewers:
   - gitcode_id: ccdedreams
