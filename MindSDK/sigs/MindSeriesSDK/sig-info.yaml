@@ -144,10 +144,17 @@ repositories:
     name: 项攀霄
   entry_configs:
   - path:
-    - AgentSDK/data_generation_platform
+    - AgentSDK
     committers:
     - gitcode_id: mulderlover
       name: 胡贇
+    reviewers:
+    - gitcode_id: chenhua46
+      name: 陈华
+    - gitcode_id: caowenbin2
+      name: 曹文彬
+    - gitcode_id: Qi_xuanhui
+      name: 戚嘉胤
   - path:
     - TrustAiSDK
     committers:
