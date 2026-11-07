@@ -61,6 +61,7 @@ repositories:
   - gitcode_id: wjlflyer
   - gitcode_id: gp513
   - gitcode_id: JialiZheng1
+  - gitcode_id: senzhen-town
   reviewers:
   - gitcode_id: renyujin
   - gitcode_id: wjlflyer
@@ -68,6 +69,7 @@ repositories:
   - gitcode_id: JialiZheng1
   - gitcode_id: jimmyisme1
   - gitcode_id: wuweiqiang24
+  - gitcode_id: senzhen-town
 - repo:
   - Ascend/torchcomms_npu
   committers:
