@@ -1,0 +1,50 @@
+name: FSDPTraining
+description: 华为昇腾面向大规模分布式训练的端到端FSDP2最佳实践，支持大语言模型、多模态生成和多模态理解。
+mailing_list: NA
+meeting_url: NA
+mentors: []
+committers: []
+reviewers: []
+repositories:
+- repo:
+  - Ascend/FSDPTraining
+  committers:
+  - gitcode_id: hhhzhuyizhi
+  - gitcode_id: yaoyaoxu
+  - gitcode_id: htwang
+  - gitcode_id: young256
+  - gitcode_id: cxiaolong
+  reviewers:
+  - gitcode_id: yaoyaoxu
+  - gitcode_id: htwang
+  - gitcode_id: young256
+  - gitcode_id: cxiaolong
+  - gitcode_id: hhhzhuyizhi
+  - gitcode_id: LinMingZhe
+  - gitcode_id: gaojie_
+  - gitcode_id: csshafu
+  - gitcode_id: ye_qm
+  - gitcode_id: Rostellaria
+  - gitcode_id: wenjiang23
+  - gitcode_id: MoCuishle-M
+  - gitcode_id: wxy1105
+  - gitcode_id: WendongPang
+  - gitcode_id: song_hello_world
+  - gitcode_id: vasileone
+  - gitcode_id: qyzqyz
+  - gitcode_id: yxt_943037
+  entry_configs:
+  - path:
+    - docs
+    committers:
+    - gitcode_id: yaoyaoxu
+    - gitcode_id: htwang
+    - gitcode_id: young256
+    - gitcode_id: cxiaolong
+    - gitcode_id: hhhzhuyizhi
+    reviewers:
+    - gitcode_id: lee_jihae
+    - gitcode_id: Xin_811263
+    - gitcode_id: kali00
+    - gitcode_id: LQ1206
+    - gitcode_id: csshafu

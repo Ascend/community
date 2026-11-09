@@ -134,3 +134,11 @@ sigs:
       - gitcode_id: McFlurry100
         name: 张健翔
         email: zhangjianxiang3@huawei.com
+  - sig_name: FSDPTraining
+    maintainers:
+      - gitcode_id: yaoyaoxu
+        name: 徐瑶瑶
+        email: xuyaoyao.824404@huawei.com
+      - gitcode_id: htwang
+        name: 王海涛
+        email: wanghaitao60@huawei.com
