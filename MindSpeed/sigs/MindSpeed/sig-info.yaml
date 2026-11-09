@@ -26,10 +26,7 @@ repositories:
   - gitcode_id: zhao-yifan27
   - gitcode_id: liuzhexu
   - gitcode_id: htchu
-  - gitcode_id: wangmin0104
   - gitcode_id: gp513
-  - gitcode_id: wjlflyer
-  - gitcode_id: adrian07110
   - gitcode_id: wuweiqiang24
   - gitcode_id: libaokui
   - gitcode_id: EX_mitsuX
@@ -87,15 +84,9 @@ repositories:
 - repo:
   - Ascend/MindSpeed-Core-MS
   committers:
-  - gitcode_id: wjlflyer
   - gitcode_id: htchu
-  - gitcode_id: wangmin0104
-  - gitcode_id: adrian07110
   reviewers:
-  - gitcode_id: wjlflyer
   - gitcode_id: htchu
-  - gitcode_id: wangmin0104
-  - gitcode_id: adrian07110
 - repo:
   - Ascend/MegatronAdaptor
   committers:
@@ -191,9 +182,6 @@ repositories:
   - gitcode_id: RyanWang1022
   - gitcode_id: liuzhexu
   - gitcode_id: htchu
-  - gitcode_id: wangmin0104
-  - gitcode_id: wjlflyer
-  - gitcode_id: adrian07110
   - gitcode_id: EX_mitsuX
   - gitcode_id: Liz_
   - gitcode_id: mingzhenwang

@@ -24,7 +24,6 @@ repositories:
   - gitcode_id: quancs001
   - gitcode_id: Hcm03
   - gitcode_id: zjchenn
-  - gitcode_id: hanhan-networking
   entry_configs:
   - path:
     - docs

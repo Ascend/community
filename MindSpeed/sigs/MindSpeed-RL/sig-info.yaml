@@ -9,14 +9,10 @@ repositories:
 - repo:
   - Ascend/MindSpeed-RL
   committers:
-  - gitcode_id: fengliangjun
   - gitcode_id: zhoubeirong
-  - gitcode_id: elvinp
   - gitcode_id: wucong25
-  - gitcode_id: sz19991010
   - gitcode_id: McFlurry100
   reviewers:
-  - gitcode_id: fengliangjun
   - gitcode_id: Ginray1
   - gitcode_id: leizhenzhen23
   - gitcode_id: jzh
@@ -28,7 +24,6 @@ repositories:
   - gitcode_id: qyzqyz
   - gitcode_id: may_feimei
   - gitcode_id: zhoubeirong
-  - gitcode_id: sz19991010
   - gitcode_id: ghoshaw
   - gitcode_id: Hcm03
   - gitcode_id: Minds66
@@ -51,11 +46,8 @@ repositories:
   - path:
     - docs
     committers:
-    - gitcode_id: fengliangjun
     - gitcode_id: zhoubeirong
-    - gitcode_id: elvinp
     - gitcode_id: wucong25
-    - gitcode_id: sz19991010
     - gitcode_id: Xin_811263
     - gitcode_id: lee_jihae
     - gitcode_id: McFlurry100
