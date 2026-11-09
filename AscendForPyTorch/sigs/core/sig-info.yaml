@@ -147,6 +147,11 @@ repositories:
     - gitcode_id: rmch
     - gitcode_id: fft1374
     - gitcode_id: wjlflyer
+  - path:
+    - fxrt
+    committers:
+    reviewers:
+    - gitcode_id: c_34
 - repo:
   - Ascend/op-plugin
   committers:
