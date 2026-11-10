@@ -261,7 +261,7 @@ repositories:
   - gitcode_id: qinchuanyu
   - gitcode_id: zhukkk
 - repo:
-  - Ascend/torchao_npu
+  - Ascend/torchao-ascend
   committers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei

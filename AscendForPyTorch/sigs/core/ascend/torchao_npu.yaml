@@ -1,6 +1,0 @@
-name: torchao_npu
-description: "Ascend Extension for PyTorchAO"
-type: public
-branches:
-  - name: master
-    type: protected

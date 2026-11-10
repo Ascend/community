@@ -1,0 +1,6 @@
+name: torchao-ascend
+description: "Ascend Extension for TorchAO"
+type: public
+branches:
+  - name: master
+    type: protected
