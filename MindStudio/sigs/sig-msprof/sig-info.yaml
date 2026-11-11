@@ -17,6 +17,9 @@ repositories:
   - gitcode_id: kali20gakki1
   - gitcode_id: leo920320
   - gitcode_id: panyj1993
+  - gitcode_id: wuyulong17
+  - gitcode_id: tangke28
+  - gitcode_id: codeasier
   reviewers:
   - gitcode_id: aerfaliang
   - gitcode_id: chenhao_1209
@@ -33,3 +36,5 @@ repositories:
   - gitcode_id: yangqisheng
   - gitcode_id: jliu9100
   - gitcode_id: rozwel_dx
+  - gitcode_id: wuyulong17
+  - gitcode_id: codeasier
