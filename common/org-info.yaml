@@ -59,6 +59,12 @@ sigs:
       - gitcode_id: Xu-yejie
         name: 徐正虎
         email: xuzhenghu2@huawei.com
+      - gitcode_id: yejingjing
+        name: 叶晶晶
+        email: yejingjing4@huawei.com
+      - gitcode_id: liyixue_chelsea
+        name: 李轶雪
+        email: liyixue2@huawei.com
   - sig_name: doc
     maintainers:
       - gitcode_id: cherry_03
