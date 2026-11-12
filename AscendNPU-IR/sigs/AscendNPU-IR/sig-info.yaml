@@ -41,6 +41,7 @@ repositories:
   - gitcode_id: AmmarDab3an
   - gitcode_id: kresna
   - gitcode_id: kang-ingu
+  - gitcode_id: codeer1
 
   reviewers:
   - gitcode_id: ccdedreams
@@ -81,6 +82,7 @@ repositories:
   - gitcode_id: AmmarDab3an
   - gitcode_id: kresna
   - gitcode_id: kang-ingu
+  - gitcode_id: codeer1
   entry_configs:
   - path:  
     - docs
