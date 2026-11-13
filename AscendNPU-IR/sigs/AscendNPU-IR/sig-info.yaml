@@ -241,6 +241,7 @@ repositories:
   - gitcode_id: Zackc
   - gitcode_id: janssen-v
   - gitcode_id: guoyipeng123
+  - gitcode_id: gaobingyuu
   entry_configs: []
 - repo:
   - Ascend/libdevice
