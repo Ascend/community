@@ -249,8 +249,10 @@ repositories:
   - gitcode_id: haizaibali
   - gitcode_id: qq_43310834
   - gitcode_id: tabrisling
+  - gitcode_id: xiangyunwu
   reviewers:
   - gitcode_id: haizaibali
   - gitcode_id: qq_43310834
   - gitcode_id: tabrisling
+  - gitcode_id: xiangyunwu
   entry_configs: []
