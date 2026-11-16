@@ -21,7 +21,6 @@ repositories:
   - gitcode_id: pluto1314
   - gitcode_id: spangebobo
   - gitcode_id: FngSeven
-  - gitcode_id: hjj12345678_
   reviewers:  &recsdk_reviewers
   - gitcode_id: zxorange_321
   - gitcode_id: tanfeng_cc
@@ -55,16 +54,13 @@ repositories:
   - gitcode_id: FngSeven
   - gitcode_id: CD1114
   - gitcode_id: zhouyubuzhaozhong
-  - gitcode_id: wangzenan
   - gitcode_id: yz53665
   - gitcode_id: Fionazm
   - gitcode_id: KingNineun
   - gitcode_id: zmingh
   - gitcode_id: Ronald_Z
-  - gitcode_id: hjj12345678_
   - gitcode_id: AICore
   - gitcode_id: whds5279
-  - gitcode_id: Marlon213
   - gitcode_id: CUIZIBO
   - gitcode_id: ww1881
   - gitcode_id: heydatatalks
@@ -117,10 +113,8 @@ repositories:
   - gitcode_id: xavier_zw 
   - gitcode_id: pluto1314 
   - gitcode_id: spangebobo 
-  - gitcode_id: wangzenan 
   - gitcode_id: zhy_brian 
   - gitcode_id: FngSeven
-  - gitcode_id: Marlon213
   reviewers: 
   - gitcode_id: zxorange_321 
   - gitcode_id: tanfeng_cc 
@@ -154,12 +148,10 @@ repositories:
   - gitcode_id: FngSeven 
   - gitcode_id: CD1114 
   - gitcode_id: zhouyubuzhaozhong 
-  - gitcode_id: wangzenan 
   - gitcode_id: yz53665 
   - gitcode_id: Fionazm 
   - gitcode_id: KingNineun
   - gitcode_id: lijiang007
-  - gitcode_id: Marlon213
   - gitcode_id: helin_1
   branch_configs: 
   - branch: 

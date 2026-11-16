@@ -90,9 +90,6 @@ sigs:
         email: zengxianbin@huawei.com
   - sig_name: AgentSDK
     maintainers:
-      - gitcode_id: yanghw1111
-        name: 杨宏伟
-        email: yanghongwei27@huawei.com
       - gitcode_id: li_cen
         name: 李岑
         email: lgc2013sjtu@gmail.com
