@@ -197,6 +197,7 @@ repositories:
   - gitcode_id: rmch
   - gitcode_id: fft1374
   - gitcode_id: wjlflyer
+  - gitcode_id: L1919_snow
 - repo:
   - Ascend/Tensorpipe
   committers:
@@ -296,3 +297,4 @@ repositories:
   - gitcode_id: htchu
   - gitcode_id: chengpeng25
   - gitcode_id: wangzhenwu
+  - gitcode_id: L1919_snow
