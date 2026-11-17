@@ -2,7 +2,7 @@
 
 ## 简介
 
-Ascend for PyTorch Core SIG 聚焦于昇腾 NPU 平台上的 PyTorch 核心适配层开发，负责 `Ascend for PyTorch Core` 扩展库及其算子插件 `OpPlugin` 的设计、实现与维护。SIG 的核心职责包括：
+Ascend for PyTorch Core SIG 聚焦于昇腾 NPU 平台上的 PyTorch 核心适配层开发，负责 `Ascend for PyTorch Core` 扩展库、算子插件 `OpPlugin` 及量化生态适配库 `torchao-ascend` 的设计、实现与维护。SIG 的核心职责包括：
 
 * **PyTorch 原生适配：** 在 NPU 设备上提供与 PyTorch 一致的张量操作、自动微分、分布式通信等核心 API，确保用户代码无需修改即可运行。
 
@@ -20,6 +20,7 @@ Ascend for PyTorch Core SIG 聚焦于昇腾 NPU 平台上的 PyTorch 核心适�
 |-----------------------------------------------------------|--------|-----------------------------------------------------------------------------------------------------------|
 | [Ascend/pytorch](https://gitcode.com/Ascend/pytorch)      | 核心适配库  | torch\_npu 的源码仓库，包含 NPU 设备后端注册、张量操作适配、显存管理、Stream 调度、分布式通信等核心功能的 C++/Python 实现。同时承载 TorchAir 图模式编译方案的集成工作 |
 | [Ascend/op\-plugin](https://gitcode.com/Ascend/op-plugin) | 算子插件库  | 基于 CANN ACLNN 接口的 PyTorch 自定义算子集合，提供标准算子的 NPU 高性能实现以及融合算子等扩展算子。支持 OpPlugin 内建适配、C++ 扩展和单算子 API 三种接入方式     |
+| [Ascend/torchao\-ascend](https://gitcode.com/Ascend/torchao-ascend) | 量化适配库  | torchao 的昇腾 NPU 适配插件，使 torchao 的量化方案（FP8 / Blockwise FP8 / MX 系列）以及昇腾原生 HiFloat8（HIF8）数据类型能够在 Ascend NPU 上运行，支持量化训练与量化推理场景 |
 
 ***
 
@@ -80,6 +81,8 @@ Ascend for PyTorch Core SIG 聚焦于昇腾 NPU 平台上的 PyTorch 核心适�
     * [Ascend/pytorch @ GitCode](https://gitcode.com/Ascend/pytorch) \| [Gitee](https://gitee.com/ascend/pytorch)
 
     * [Ascend/op\-plugin @ GitCode](https://gitcode.com/Ascend/op-plugin) \| [GitHub](https://github.com/Ascend/op-plugin)
+
+    * [Ascend/torchao\-ascend @ GitCode](https://gitcode.com/Ascend/torchao-ascend)
 
 * **技术博客：** [PyTorch Blog \- Ascend Backend Integration](https://pytorch.org/blog/ascend-backend-w-torchtune/)
 
