@@ -14,14 +14,11 @@ repositories:
   - gitcode_id: xhahn77
   - gitcode_id: aerfaliang
   - gitcode_id: wangchao285
-  - gitcode_id: brightly
   - gitcode_id: chenhao_1209
   - gitcode_id: ly-qianxiao0309
   - gitcode_id: blian
   - gitcode_id: kun_8
   - gitcode_id: uniteone001
-  - gitcode_id: wqc01202410
-  - gitcode_id: pengxiaopeng1
   - gitcode_id: zderry
   - gitcode_id: kali20gakki1
   - gitcode_id: wuyulong17
@@ -57,9 +54,6 @@ repositories:
     committers:
     - gitcode_id: wangchao285
     - gitcode_id: kun_8
-    - gitcode_id: brightly
-    - gitcode_id: wqc01202410
-    - gitcode_id: pengxiaopeng1
     - gitcode_id: zderry
     - gitcode_id: wugengjun
     - gitcode_id: Tjh-UKN
@@ -92,23 +86,14 @@ repositories:
     - gitcode_id: eejiechu
   - path:
     - plugins/mindstudio-vscode-plugins
-    committers:
-    - gitcode_id: duanhaomiao25
-    - gitcode_id: jiangzhichao
-    - gitcode_id: aoyouweilai
-    - gitcode_id: mlh0101
-    - gitcode_id: kaocong
+    committers: []
     reviewers:
-    - gitcode_id: duanhaomiao25
-    - gitcode_id: jiangzhichao
     - gitcode_id: weixin_45939871
     - gitcode_id: zhenghanqiao
     - gitcode_id: yujialin888888
-    - gitcode_id: aoyouweilai
     - gitcode_id: ryakagic
     - gitcode_id: gcw_uWoexP7l
     - gitcode_id: genius52
-    - gitcode_id: mlh0101
     - gitcode_id: weixin_43368449
     - gitcode_id: liuhaoran18
     - gitcode_id: ljtyzx

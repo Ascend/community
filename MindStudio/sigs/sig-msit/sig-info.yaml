@@ -13,13 +13,11 @@ repositories:
   - gitcode_id: panyj1993
   - gitcode_id: jhon-117
   - gitcode_id: xhahn77
-  - gitcode_id: Kuwatoro
   - gitcode_id: Martin_M
   - gitcode_id: yaohan404
   - gitcode_id: mjsz11
   - gitcode_id: kun_8
   - gitcode_id: wangchao285
-  - gitcode_id: pengxiaopeng1
   - gitcode_id: zderry
   reviewers:
   - gitcode_id: Martin_M
@@ -30,7 +28,6 @@ repositories:
   - gitcode_id: jhon-117
   - gitcode_id: kun_8
   - gitcode_id: wangchao285
-  - gitcode_id: pengxiaopeng1
   - gitcode_id: zhengxinqian
   - gitcode_id: minghang_c
   - gitcode_id: zderry
@@ -43,14 +40,12 @@ repositories:
     committers:
     - gitcode_id: wowenjie
     - gitcode_id: jhon-117
-    - gitcode_id: Kuwatoro
     - gitcode_id: Martin_M
     - gitcode_id: yaohan404
     - gitcode_id: panyj1993
     - gitcode_id: mjsz11
     - gitcode_id: kun_8
     - gitcode_id: wangchao285
-    - gitcode_id: pengxiaopeng1
     - gitcode_id: zderry
     - gitcode_id: chenhao_1209
     - gitcode_id: kali20gakki1
@@ -60,7 +55,6 @@ repositories:
     - gitcode_id: yejiajun
     - gitcode_id: kun_8
     - gitcode_id: wangchao285
-    - gitcode_id: pengxiaopeng1
     - gitcode_id: minghang_c
     - gitcode_id: yaohan404
     - gitcode_id: jhon-117
@@ -77,7 +71,6 @@ repositories:
     committers:
     - gitcode_id: wowenjie
     - gitcode_id: jhon-117
-    - gitcode_id: Kuwatoro
     - gitcode_id: Martin_M
     - gitcode_id: panyj1993
     - gitcode_id: joejoezhou
@@ -124,7 +117,6 @@ repositories:
     - gitcode_id: jhon-117
     - gitcode_id: kun_8
     - gitcode_id: wangchao285
-    - gitcode_id: pengxiaopeng1
     - gitcode_id: zhengxinqian
     - gitcode_id: minghang_c
     - gitcode_id: zderry
@@ -133,7 +125,5 @@ repositories:
     - eco_contri
     committers:
     - gitcode_id: hu-xiao-bo                      
-    - gitcode_id: sure-sun
-    - gitcode_id: liu_jiaxu
     reviewers:
     - gitcode_id: wangqihui10
