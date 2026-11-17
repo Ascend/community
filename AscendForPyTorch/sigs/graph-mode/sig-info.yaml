@@ -71,6 +71,7 @@ repositories:
     - gitcode_id: wjlflyer
     - gitcode_id: ginfung
     - gitcode_id: LucciC
+    - gitcode_id: LiNuohang
 - repo:
   - Ascend/torchair
   committers:
