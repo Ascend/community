@@ -70,6 +70,9 @@ sigs:
       - gitcode_id: xzm123
         name: 谢作孟
         email: xiezuomeng@huawei.com
+      - gitcode_id: codeasier
+        name: 柳叶康
+        email: liuyekang@huawei.com
   - sig_name: sig-msot
     maintainers:
       - gitcode_id: went_code
