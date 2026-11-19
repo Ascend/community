@@ -54,6 +54,9 @@ repositories:
     - gitcode_id: renyujin
     - gitcode_id: fft1374
     - gitcode_id: wjlflyer
+    - gitcode_id: limuan
+    - gitcode_id: zzzzzzk
+    - gitcode_id: jimmyisme1
 - repo:
   - Ascend/torchtitan-ascend
   committers:
@@ -70,6 +73,8 @@ repositories:
   - gitcode_id: jimmyisme1
   - gitcode_id: wuweiqiang24
   - gitcode_id: senzhen-town
+  - gitcode_id: limuan
+  - gitcode_id: zzzzzzk
 - repo:
   - Ascend/torchcomms_npu
   committers:
@@ -91,3 +96,6 @@ repositories:
   - gitcode_id: huangyunlong2022
   - gitcode_id: xiu_21
   - gitcode_id: hwcaifubi
+  - gitcode_id: limuan
+  - gitcode_id: zzzzzzk
+  - gitcode_id: jimmyisme1

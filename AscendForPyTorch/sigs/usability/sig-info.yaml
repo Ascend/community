@@ -101,6 +101,9 @@ repositories:
     - gitcode_id: huangyunlong2022
     - gitcode_id: ginfung
     - gitcode_id: LucciC
+    - gitcode_id: limuan
+    - gitcode_id: zzzzzzk
+    - gitcode_id: jimmyisme1
   - path:
     - ".ci"
     - ".devcontainer"
