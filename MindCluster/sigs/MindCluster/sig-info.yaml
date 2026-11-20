@@ -94,6 +94,14 @@ repositories:
   - gitcode_id: stonezy
   - gitcode_id: liuyuqin
   - gitcode_id: RobustJay
+  - gitcode_id: zhug4l333
+  - gitcode_id: YangTian2216
+  - gitcode_id: raolong
+  - gitcode_id: huizhu6
+  - gitcode_id: GoldenKnife
+  - gitcode_id: menghao418
+  - gitcode_id: hidden178
+  - gitcode_id: gkawuiq8
   branch_configs:
   - branch:
     - branch_v5.0.0
@@ -147,6 +155,15 @@ repositories:
   - gitcode_id: bai-weizhe
   - gitcode_id: Jiayi467
   - gitcode_id: kpkpkp
+  - gitcode_id: zhug4l333
+  - gitcode_id: YangTian2216
+  - gitcode_id: raolong
+  - gitcode_id: huizhu6
+  - gitcode_id: GoldenKnife
+  - gitcode_id: menghao418
+  - gitcode_id: yangjingyao
+  - gitcode_id: hidden178
+  - gitcode_id: gkawuiq8
   branch_configs:
   - branch:
     - 5.0.0
@@ -252,6 +269,15 @@ repositories:
   - gitcode_id: bai-weizhe
   - gitcode_id: Jiayi467
   - gitcode_id: kpkpkp
+  - gitcode_id: zhug4l333
+  - gitcode_id: YangTian2216
+  - gitcode_id: raolong
+  - gitcode_id: huizhu6
+  - gitcode_id: GoldenKnife
+  - gitcode_id: menghao418
+  - gitcode_id: yangjingyao
+  - gitcode_id: hidden178
+  - gitcode_id: gkawuiq8
   branch_configs:
   - branch:
     - branch_v26.1.0
