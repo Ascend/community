@@ -90,12 +90,12 @@ sigs:
         email: zengxianbin@huawei.com
   - sig_name: AgentSDK
     maintainers:
-      - gitcode_id: li_cen
-        name: 李岑
-        email: lgc2013sjtu@gmail.com
-      - gitcode_id: linY0001
-        name: 林镱
-        email: linyiprc@gmail.com
       - gitcode_id: yujinzheng
         name: 于金正
         email: yujinzheng@huawei.com
+      - gitcode_id: freakycharlotte
+        name: 孙婷
+        email: sunting24@huawei.com
+      - gitcode_id: weihan-ren
+        name: 任伟晗
+        email: renweihan@huawei.com

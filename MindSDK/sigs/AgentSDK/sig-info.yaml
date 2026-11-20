@@ -11,8 +11,6 @@ repositories:
   committers:
   - gitcode_id: yujinzheng
     name: 于金正
-  - gitcode_id: dd5577854
-    name: 狄啸
   - gitcode_id: infzo
     name: 刘江
   - gitcode_id: ppzhou
@@ -21,13 +19,9 @@ repositories:
     name: 周进华
   - gitcode_id: xiejun207
     name: 谢俊
-  - gitcode_id: jm2787
-    name: 孟健
   reviewers:
   - gitcode_id: yujinzheng
     name: 于金正
-  - gitcode_id: dd5577854
-    name: 狄啸
   - gitcode_id: infzo
     name: 刘江
   - gitcode_id: ppzhou
@@ -36,14 +30,6 @@ repositories:
     name: 周进华
   - gitcode_id: xiejun207
     name: 谢俊
-  - gitcode_id: jm2787
-    name: 孟健
-  - gitcode_id: HLiuzp
-    name: 刘志飘
-  - gitcode_id: duduzeng
-    name: 曾硕
-  - gitcode_id: XIEGUOQING_A
-    name: 谢国庆
   - gitcode_id: lqh2025
     name: 林琦宏
   - gitcode_id: yhbuse
@@ -56,8 +42,6 @@ repositories:
     name: 谢昕宇
   - gitcode_id: qiulinyuan
     name: 邱林源
-  - gitcode_id: yanghw1111
-    name: 杨宏伟
   - gitcode_id: li_cen
     name: 李岑
   - gitcode_id: linY0001
@@ -66,20 +50,12 @@ repositories:
     name: 刘涛
   - gitcode_id: chadwweng
     name: 翁旭涛
-  - gitcode_id: dailydeath
-    name: 高航
-  - gitcode_id: damttty
-    name: 叶羽铭
   - gitcode_id: freakycharlotte
     name: 孙婷
   - gitcode_id: evanTang
     name: 唐灿辉
-  - gitcode_id: hidden178
-    name: 陈聪
   - gitcode_id: tree-zby
     name: 朱伯扬
-  - gitcode_id: qq_49552963
-    name: 叶蕴瑶
   branch_configs:
   - branch:
     - branch_v26.1.0
