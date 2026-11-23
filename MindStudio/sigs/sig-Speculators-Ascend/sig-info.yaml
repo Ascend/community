@@ -5,4 +5,20 @@ meeting_url: NA
 mentors: []
 committers: []
 reviewers: []
+repositories:
+- repo:
+  - Ascend/Speculators-Ascend
+  committers:
+  - gitcode_id: wowenjie
+  - gitcode_id: panyj1993
+  - gitcode_id: joejoezhou
+  - gitcode_id: LeeQT
+  reviewers:
+  - gitcode_id: wowenjie
+  - gitcode_id: panyj1993
+  - gitcode_id: joejoezhou
+  - gitcode_id: LeeQT
+  - gitcode_id: sunny_infra
+  - gitcode_id: rookie_hongchuan
+  - gitcode_id: xzm123
 
