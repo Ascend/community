@@ -1,0 +1,6 @@
+name: qa-sig
+description: "QA（质量保障）项目团队主导Ascend社区的测试活动，保证社区发布质量并提升社区测试能力！"
+type: public
+branches:
+  - name: master
+    type: protected
