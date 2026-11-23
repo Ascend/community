@@ -1,0 +1,6 @@
+name: Speculators-Ascend
+description: Speculators-Ascend（Speculators-Ascend） 为 vllm-speculators 投机推理草稿模型训练框架提供昇腾 NPU 适配与优化，通过 Ascend 配方与组件 override 接入设备实现。
+type: public
+branches:
+  - name: master
+    type: protected 

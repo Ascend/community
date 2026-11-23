@@ -299,3 +299,20 @@ sigs:
       - gitcode_id: A1streomeria
         name: 李冠池
         email: liguanchi@h-partners.com
+  - sig_name: sig-Speculators-Ascend
+    maintainers:
+      - gitcode_id: panyj1993
+        name: 潘杨杰
+        email: panyangjie@huawei.com
+      - gitcode_id: wowenjie
+        name: 沃文杰
+        email: wowenjie@huawei.com
+      - gitcode_id: joejoezhou
+        name: 周容辰
+        email: zhourongchen1@huawei.com
+      - gitcode_id: LeeQT
+        name: 李启统
+        email: liqitong@huawei.com
+      - gitcode_id: xzm123
+        name: 谢作孟
+        email: xiezuomeng@huawei.com
