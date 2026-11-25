@@ -8,3 +8,5 @@ branches:
       type: protected
     - name: tech_v26.2.0
       type: protected
+    - name: experimental
+      type: protected

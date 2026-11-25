@@ -6,3 +6,5 @@ branches:
       type: protected
     - name: master
       type: protected
+    - name: experimental
+      type: protected
