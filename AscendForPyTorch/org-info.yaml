@@ -33,6 +33,8 @@ tc_members:
     email: chenxinrui11@huawei.com
   - gitcode_id: xushuaiyxf
     email: xushuai38@huawei-partners.com
+  - gitcode_id: Lin-Bert
+    email: heqinglin4@huawei.com
 sigs:
   - sig_name: core
     maintainers: 

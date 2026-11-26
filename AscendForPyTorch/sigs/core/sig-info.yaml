@@ -13,8 +13,6 @@ repositories:
   - gitcode_id: liangsongwei
   - gitcode_id: guoqi1024
   - gitcode_id: htchu
-  - gitcode_id: wasd1111222
-  - gitcode_id: wangqiang160
   - gitcode_id: medivh-x
   - gitcode_id: chujinjin
   - gitcode_id: liujunzhu
@@ -64,8 +62,6 @@ repositories:
     - gitcode_id: liangsongwei
     - gitcode_id: guoqi1024
     - gitcode_id: htchu
-    - gitcode_id: wasd1111222
-    - gitcode_id: wangqiang160
     - gitcode_id: medivh-x
     - gitcode_id: chujinjin
     - gitcode_id: liujunzhu
@@ -78,7 +74,6 @@ repositories:
     - gitcode_id: ffmh
     reviewers:
     - gitcode_id: daifu1234567
-    - gitcode_id: probiotics_53
     - gitcode_id: ffmh
     - gitcode_id: wanglijun55
     - gitcode_id: li_jing_hw
@@ -113,8 +108,6 @@ repositories:
     - gitcode_id: liangsongwei
     - gitcode_id: guoqi1024
     - gitcode_id: htchu
-    - gitcode_id: wasd1111222
-    - gitcode_id: wangqiang160
     - gitcode_id: medivh-x
     - gitcode_id: chujinjin
     - gitcode_id: liujunzhu
@@ -234,11 +227,9 @@ repositories:
 - repo:
   - Ascend/torchair
   committers:
-  - gitcode_id: wasd1111222
   - gitcode_id: medivh-x
   - gitcode_id: li_jing_hw
   - gitcode_id: dingdairong
-  - gitcode_id: wangqiang160
   - gitcode_id: yang-binrong
   - gitcode_id: qinchuanyu
   - gitcode_id: fu-hao-huawei
@@ -251,9 +242,7 @@ repositories:
   - gitcode_id: li_jing_hw
   - gitcode_id: zhanj
   - gitcode_id: dingdairong
-  - gitcode_id: wangqianmia
   - gitcode_id: XDaoHong
-  - gitcode_id: wujunliang
   - gitcode_id: fu-hao-huawei
   - gitcode_id: wuyi_huawei
   - gitcode_id: songkai111

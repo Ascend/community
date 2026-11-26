@@ -46,21 +46,19 @@ TC 成员基于在项目中的技术和代码贡献，从各 SIG Maintainer 中�
 
 - 黄桂军 [huangguijun@huawei.com](mailto:huangguijun@huawei.com)
 
+- 何青林 [heqinglin4@huawei.com](mailto:heqinglin4@huawei.com)
+
 #### 列席成员
 
 - 倪宁曦 [niningxi@huawei.com](mailto:niningxi@huawei.com)
 
 - 王神迪 [wangshendi@huawei.com](mailto:wangshendi@huawei.com)
 
-- 何青林 [heqinglin4@huawei.com](mailto:heqinglin4@huawei.com)
-
-- 陈梦云 [chenmengyun1@huawei.com](mailto:chenmengyun1@huawei.com)
-
 - 李文 [liwen120@huawei.com](mailto:liwen120@huawei.com)
 
 - 欧国琴 [ouguoqin@huawei.com](mailto:ouguoqin@huawei.com)
 
-- 俞佳程 [yujiacheng2@huawei.com](mailto:yujiacheng2@huawei.com)
+- 李轶雪 [liyixue2@huawei.com](mailto:liyixue2@huawei.com)
 
 - 曹锦业 [caojinye@huawei.com](mailto:caojinye@huawei.com)
 

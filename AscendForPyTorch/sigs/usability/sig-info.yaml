@@ -48,8 +48,6 @@ repositories:
     - gitcode_id: liangsongwei
     - gitcode_id: guoqi1024
     - gitcode_id: htchu
-    - gitcode_id: wasd1111222
-    - gitcode_id: wangqiang160
     - gitcode_id: medivh-x
     - gitcode_id: anyrenwei
     - gitcode_id: zichun_ye
@@ -81,7 +79,6 @@ repositories:
     - gitcode_id: zhenyu10
     - gitcode_id: senzhen-town
     - gitcode_id: pengjingyou
-    - gitcode_id: probiotics_53
     - gitcode_id: chenhao_1209
     - gitcode_id: wangchao285
     - gitcode_id: culechan
@@ -173,11 +170,9 @@ repositories:
   - path:
     - docs
     committers:
-    - gitcode_id: wasd1111222
     - gitcode_id: medivh-x
     - gitcode_id: li_jing_hw
     - gitcode_id: dingdairong
-    - gitcode_id: wangqiang160
     - gitcode_id: yang-binrong
     - gitcode_id: qinchuanyu
     - gitcode_id: fu-hao-huawei
@@ -288,8 +283,6 @@ repositories:
   - gitcode_id: ltllt1
   - gitcode_id: xuyun15
   - gitcode_id: yi_jiabin
-  - gitcode_id: dshan33
-  - gitcode_id: TaroKK
   - gitcode_id: Giotto0025
   reviewers:
   - gitcode_id: linhan37
