@@ -80,6 +80,10 @@ repositories:
   committers:
   - gitcode_id: wjlflyer
   - gitcode_id: renyujin
+  reviewers:
+  - gitcode_id: limuan
+  - gitcode_id: zzzzzzk
+  - gitcode_id: jimmyisme1
 - repo:
   - Ascend/torchft-ascend
   committers:
@@ -96,6 +100,3 @@ repositories:
   - gitcode_id: huangyunlong2022
   - gitcode_id: xiu_21
   - gitcode_id: hwcaifubi
-  - gitcode_id: limuan
-  - gitcode_id: zzzzzzk
-  - gitcode_id: jimmyisme1
