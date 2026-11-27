@@ -11,6 +11,8 @@ repositories:
   - Ascend/MultimodalSDK
   - Ascend/faiss
   - Ascend/MindInferenceService
+  - Ascend/RAGSDK
+  - Ascend/text-embeddings-inference
   committers:
   - gitcode_id: yihao1234
     name: 易浩
@@ -56,8 +58,6 @@ repositories:
     - gitcode_id: xiangjie10
 - repo:
   - Ascend/VisionSDK
-  - Ascend/RAGSDK
-  - Ascend/text-embeddings-inference
   committers:
   - gitcode_id: xiangjie10
     name: 向杰
