@@ -1,0 +1,6 @@
+name: pytest-infra
+description: "A pytest plugin that integrates framework with pytest, automatically generating HTML logs for test execution."
+type: public
+branches:
+  - name: main
+    type: protected
