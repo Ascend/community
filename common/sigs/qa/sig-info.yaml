@@ -31,4 +31,6 @@ committers:
 - gitcode_id:  cora_19
   name: 彭攀冬
 repositories:
-- repo: []
+  - repo:
+    - Ascend/qa-sig
+    - Ascend/pytest-infra
