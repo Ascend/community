@@ -1,0 +1,6 @@
+name: vllm-inspect
+description: "vllm-inspect 仓库是昇腾（Ascend）社区用于 vLLM 推理服务慢请求观测与治理的工具仓，通过 vLLM 插件与管控中心双组件提供请求级状态探查、慢请求识别与多层查杀、多集群纳管与可视化管控等能力，帮助用户定位和处置推理服务中的慢请求。"
+type: public
+branches:
+  - name: master
+    type: protected
