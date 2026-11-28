@@ -23,6 +23,10 @@ repositories:
   - gitcode_id: zhou-wenxue
   - gitcode_id: shaopeng666
   - gitcode_id: muziyuhui666
+  - gitcode_id: gcw_LqYBdzql
+  - gitcode_id: gcw_wuIsw4Zz
+  - gitcode_id: qq_48159150
+  - gitcode_id: Huangzjun
   branch_configs:
   - branch:
     - master
