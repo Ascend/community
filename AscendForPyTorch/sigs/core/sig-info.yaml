@@ -191,6 +191,7 @@ repositories:
   - gitcode_id: fft1374
   - gitcode_id: wjlflyer
   - gitcode_id: l1919_snow
+  - gitcode_id: LucciC
 - repo:
   - Ascend/Tensorpipe
   committers:
