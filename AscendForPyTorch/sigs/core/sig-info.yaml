@@ -12,7 +12,6 @@ repositories:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
   - gitcode_id: guoqi1024
-  - gitcode_id: htchu
   - gitcode_id: medivh-x
   - gitcode_id: chujinjin
   - gitcode_id: liujunzhu
@@ -61,7 +60,6 @@ repositories:
     - gitcode_id: li_jing_hw
     - gitcode_id: liangsongwei
     - gitcode_id: guoqi1024
-    - gitcode_id: htchu
     - gitcode_id: medivh-x
     - gitcode_id: chujinjin
     - gitcode_id: liujunzhu
@@ -107,7 +105,6 @@ repositories:
     - gitcode_id: li_jing_hw
     - gitcode_id: liangsongwei
     - gitcode_id: guoqi1024
-    - gitcode_id: htchu
     - gitcode_id: medivh-x
     - gitcode_id: chujinjin
     - gitcode_id: liujunzhu
@@ -115,6 +112,8 @@ repositories:
     - gitcode_id: chengpeng25
     - gitcode_id: fft1374
     - gitcode_id: wjlflyer
+    - gitcode_id: xuyun15
+    - gitcode_id: ffmh
     reviewers:
     - gitcode_id: chenhao_1209
     - gitcode_id: wangchao285
@@ -143,15 +142,20 @@ repositories:
   - path:
     - fxrt
     committers:
+    - gitcode_id: xuyun15
+    - gitcode_id: ffmh
     reviewers:
     - gitcode_id: c_34
+    - gitcode_id: xuyun15
+    - gitcode_id: ffmh
+    - gitcode_id: xiu_21
+    - gitcode_id: huangyunlong2022
 - repo:
   - Ascend/op-plugin
   committers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
   - gitcode_id: guoqi1024
-  - gitcode_id: htchu
   - gitcode_id: renyujin
   - gitcode_id: zichun_ye
   - gitcode_id: chuboning
@@ -164,6 +168,7 @@ repositories:
   - gitcode_id: daifu1234567
   - gitcode_id: rmch
   - gitcode_id: xuyun15
+  - gitcode_id: ffmh
   reviewers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
@@ -192,14 +197,16 @@ repositories:
   - gitcode_id: wjlflyer
   - gitcode_id: l1919_snow
   - gitcode_id: LucciC
+  - gitcode_id: huangyunlong2022
 - repo:
   - Ascend/Tensorpipe
   committers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
   - gitcode_id: guoqi1024
-  - gitcode_id: htchu
   - gitcode_id: chengpeng25
+  - gitcode_id: xuyun15
+  - gitcode_id: ffmh
   reviewers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
@@ -211,20 +218,29 @@ repositories:
   - gitcode_id: lyx324521
   - gitcode_id: gitcode-chenjiao
   - gitcode_id: chengpeng25
+  - gitcode_id: xuyun15
+  - gitcode_id: ffmh
+  - gitcode_id: xiu_21
+  - gitcode_id: huangyunlong2022
 - repo:
   - Ascend/vision
   committers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
   - gitcode_id: guoqi1024
-  - gitcode_id: htchu
   - gitcode_id: chengpeng25
+  - gitcode_id: xuyun15
+  - gitcode_id: ffmh
   reviewers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
   - gitcode_id: guoqi1024
   - gitcode_id: htchu
   - gitcode_id: chengpeng25
+  - gitcode_id: xuyun15
+  - gitcode_id: ffmh
+  - gitcode_id: xiu_21
+  - gitcode_id: huangyunlong2022
 - repo:
   - Ascend/torchair
   committers:
@@ -236,6 +252,8 @@ repositories:
   - gitcode_id: fu-hao-huawei
   - gitcode_id: zhukkk
   - gitcode_id: XDaoHong
+  - gitcode_id: xuyun15
+  - gitcode_id: ffmh
   reviewers:
   - gitcode_id: wasd1111222
   - gitcode_id: medivh-x
@@ -251,15 +269,20 @@ repositories:
   - gitcode_id: yang-binrong
   - gitcode_id: qinchuanyu
   - gitcode_id: zhukkk
+  - gitcode_id: xuyun15
+  - gitcode_id: ffmh
+  - gitcode_id: xiu_21
+  - gitcode_id: huangyunlong2022
 - repo:
   - Ascend/torchao-ascend
   committers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
   - gitcode_id: chuboning
-  - gitcode_id: htchu
   - gitcode_id: chengpeng25
   - gitcode_id: wanglijun55
+  - gitcode_id: xuyun15
+  - gitcode_id: ffmh
   reviewers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
@@ -274,13 +297,18 @@ repositories:
   - gitcode_id: ll-pen
   - gitcode_id: weixin_38374194
   - gitcode_id: culechan
+  - gitcode_id: xuyun15
+  - gitcode_id: ffmh
+  - gitcode_id: xiu_21
+  - gitcode_id: huangyunlong2022
 - repo:
   - Ascend/taco
   committers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
-  - gitcode_id: htchu
   - gitcode_id: chengpeng25
+  - gitcode_id: xuyun15
+  - gitcode_id: ffmh
   reviewers:
   - gitcode_id: li_jing_hw
   - gitcode_id: liangsongwei
@@ -288,3 +316,7 @@ repositories:
   - gitcode_id: chengpeng25
   - gitcode_id: wangzhenwu
   - gitcode_id: l1919_snow
+  - gitcode_id: xuyun15
+  - gitcode_id: ffmh
+  - gitcode_id: xiu_21
+  - gitcode_id: huangyunlong2022
