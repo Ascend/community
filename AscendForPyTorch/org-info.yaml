@@ -38,12 +38,12 @@ tc_members:
 sigs:
   - sig_name: core
     maintainers: 
-      - gitcode_id: htchu
-        email: chuhaotian2@huawei.com
       - gitcode_id: chujinjin
         email: chujinjin52@huawei.com
       - gitcode_id: liangsongwei
         email: liangsongwei@huawei.com
+      - gitcode_id: ffmh
+        email: fengminghao2@huawei.com
   - sig_name: distributed
     maintainers:
       - gitcode_id: renyujin
