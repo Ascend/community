@@ -72,3 +72,11 @@ sigs:
         email: chenxinrui11@huawei.com
       - gitcode_id: huangjingwei
         email: huangjingwei4@huawei.com
+  - sig_name: gnn
+    maintainers:
+      - gitcode_id: huatee
+        email: chengliming@huawei.com
+      - gitcode_id: fana
+        email: fanaoxiang@huawei.com
+      - gitcode_id: zZ18566236246
+        email: zhangxinjia@huawei.com

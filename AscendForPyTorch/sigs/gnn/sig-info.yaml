@@ -1,0 +1,29 @@
+name: gnn
+description: 是面向图神经网络领域的特别兴趣小组，覆盖电力、电网、交通、金融等垂直场景中的图计算与图学习需求，聚焦图神经网络在昇腾平台上的算子开发、模型适配、训推优化与行业落地。
+mailing_list: NA
+meeting_url: NA
+mentors: []
+repositories:
+  - repo:
+    committers:
+    - gitcode_id: huatee
+      name: 程黎明
+    - gitcode_id: fana
+      name: 范翱翔
+    - gitcode_id: zZ18566236246
+      name: 张新家
+    - gitcode_id: dodo10
+      name: 袁都佳
+    - gitcode_id: y00776512
+      name: 岳东立
+    - gitcode_id: wangyongjun
+      name: 王永俊
+    reviewers:
+    - gitcode_id: y00776512
+      name: 岳东立
+    - gitcode_id: wangyongjun
+      name: 王永俊
+    - gitcode_id: dodo10
+      name: 袁都佳
+    - gitcode_id: pengsc
+      name: 彭思诚

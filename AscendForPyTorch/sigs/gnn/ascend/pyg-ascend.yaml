@@ -1,0 +1,6 @@
+name: pyg-ascend
+description: Ascend 适配pytorch-geometric（简称PyG）开源仓，包括主流GNN模型在昇腾NPU训推、图处理策略与物理后处理等。
+type: public
+branches:
+  - name: master
+    type: protected
