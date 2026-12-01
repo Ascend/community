@@ -1,0 +1,6 @@
+name: AscendGraphAgent
+description: AscendGraphAgent是面向Ascend NPU模型的Agent驱动图优化引擎
+type: public
+branches:
+  - name: master
+    type: protected

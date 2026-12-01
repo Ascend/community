@@ -185,4 +185,29 @@ repositories:
     branch_keeper:                    #branch_keeper指仓库某个分支的版本经理角色，此角色有权限对PR评论/merge，打上keeper_approved标签
     - gitcode_id: chenyuanming008
     - gitcode_id: xiangjie10
-
+- repo:
+  - Ascend/AscendGraphAgent
+  committers: 
+    - gitcode_id: yihao1234 
+      name: 易浩
+    - gitcode_id: li-da-xiong
+      name: 李雄
+    - gitcode_id: spangebobo
+      name: 龙万彬
+    - gitcode_id: lihao_huawei 
+      name: 李浩
+  reviewers:
+    - gitcode_id: ren-wenqian1
+      name: 任文倩
+    - gitcode_id: damttty
+      name: 叶羽铭
+    - gitcode_id: Menghong-CAI
+      name: 蔡孟宏
+    - gitcode_id: chadwweng
+      name: 翁旭涛
+    - gitcode_id: littleboyyoh
+      name: 孙凡
+    - gitcode_id: tanglei0501
+      name: 唐磊
+    - gitcode_id: suhaolong
+      name: 苏昊龙
