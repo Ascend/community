@@ -38,6 +38,24 @@ repositories:
   - gitcode_id: number1lbw
   - gitcode_id: qq_48159150
   - gitcode_id: gcw_LqYBdzql
+  - gitcode_id: gcw_wuIsw4Zz
+
+  # Docker 目录使用专属评审人员，保留原有 Committer。
+  entry_configs:
+  - path:
+    - docker
+    reviewers:
+    - gitcode_id: duping
+    - gitcode_id: wujinyuan1
+    committers:
+    - gitcode_id: guowenna1
+    - gitcode_id: lanwangli
+    - gitcode_id: blian
+    - gitcode_id: mazhixin00_00
+    - gitcode_id: weixin_44144262
+    - gitcode_id: betta18
+    - gitcode_id: hyh_hh
+    - gitcode_id: fan2956
 
   branch_configs:
   - branch:
