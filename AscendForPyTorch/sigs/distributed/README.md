@@ -90,6 +90,6 @@ SIG 为上述领域的专家、爱好者提供了一个交流、合作的平台�
 
 ### Committer
 
-- 彭竞由([pengjingyou](https://gitcode.com/pengjingyou)) [pengjingyou@huawei.com](mailto:pengjingyou@huawei.com)
-
 - 张森镇([senzhen-town](https://gitcode.com/senzhen-town)) [zhangsenzhen1@huawei.com](mailto:zhangsenzhen1@huawei.com)
+
+- 李俊标([jimmyisme1](https://gitcode.com/jimmyisme1)) [lijunbiao6@huawei.com](mailto:lijunbiao6@huawei.com)

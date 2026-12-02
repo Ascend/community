@@ -25,11 +25,11 @@ repositories:
     - gitcode_id: chuboning
     - gitcode_id: chengpeng25
     - gitcode_id: fft1374
+    - gitcode_id: jimmyisme1
     reviewers:
     - gitcode_id: kisnwang
     - gitcode_id: zhenyu10
     - gitcode_id: senzhen-town
-    - gitcode_id: pengjingyou
     - gitcode_id: huangjingwei
     - gitcode_id: li_jing_hw
     - gitcode_id: liangsongwei
@@ -62,6 +62,7 @@ repositories:
   - gitcode_id: gp513
   - gitcode_id: JialiZheng1
   - gitcode_id: senzhen-town
+  - gitcode_id: jimmyisme1
   reviewers:
   - gitcode_id: renyujin
   - gitcode_id: wjlflyer
@@ -77,6 +78,7 @@ repositories:
   committers:
   - gitcode_id: wjlflyer
   - gitcode_id: renyujin
+  - gitcode_id: jimmyisme1
   reviewers:
   - gitcode_id: limuan
   - gitcode_id: zzzzzzk
@@ -89,6 +91,7 @@ repositories:
   - gitcode_id: ffmh
   - gitcode_id: xuyun15
   - gitcode_id: hwcaifubi
+  - gitcode_id: jimmyisme1
   reviewers:
   - gitcode_id: renyujin
   - gitcode_id: wjlflyer

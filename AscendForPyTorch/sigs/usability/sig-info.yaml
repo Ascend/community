@@ -69,6 +69,7 @@ repositories:
     - gitcode_id: rmch
     - gitcode_id: xuyun15
     - gitcode_id: ffmh
+    - gitcode_id: jimmyisme1
     reviewers:
     - gitcode_id: huangjingwei
     - gitcode_id: xuyun15
@@ -78,7 +79,6 @@ repositories:
     - gitcode_id: kisnwang
     - gitcode_id: zhenyu10
     - gitcode_id: senzhen-town
-    - gitcode_id: pengjingyou
     - gitcode_id: chenhao_1209
     - gitcode_id: wangchao285
     - gitcode_id: culechan
