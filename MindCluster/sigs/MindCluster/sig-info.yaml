@@ -102,6 +102,8 @@ repositories:
   - gitcode_id: menghao418
   - gitcode_id: hidden178
   - gitcode_id: gkawuiq8
+  - gitcode_id: qq_45152971
+  - gitcode_id: Chen_Xii
   branch_configs:
   - branch:
     - branch_v5.0.0
@@ -164,6 +166,8 @@ repositories:
   - gitcode_id: yangjingyao
   - gitcode_id: hidden178
   - gitcode_id: gkawuiq8
+  - gitcode_id: qq_45152971
+  - gitcode_id: Chen_Xii
   branch_configs:
   - branch:
     - 5.0.0
@@ -278,6 +282,8 @@ repositories:
   - gitcode_id: yangjingyao
   - gitcode_id: hidden178
   - gitcode_id: gkawuiq8
+  - gitcode_id: qq_45152971
+  - gitcode_id: Chen_Xii
   branch_configs:
   - branch:
     - branch_v26.1.0
