@@ -148,6 +148,8 @@ repositories:
     committers:
     - gitcode_id: mulderlover
       name: 胡贇
+    - gitcode_id: lrz900815
+      name: 李如中
     reviewers:
     - gitcode_id: chenhua46
       name: 陈华
