@@ -25,6 +25,7 @@ repositories:
   - gitcode_id: tangke28
   - gitcode_id: wugengjun
   - gitcode_id: Tjh-UKN
+  - gitcode_id: tangmengcheng
   reviewers:
   - gitcode_id: lv-kaimeng
   - gitcode_id: wowenjie
@@ -48,6 +49,7 @@ repositories:
   - gitcode_id: Tjh-UKN
   - gitcode_id: xzm123
   - gitcode_id: cai-weiwei1989
+  - gitcode_id: tangmengcheng
   entry_configs:
   - path:
     - debug

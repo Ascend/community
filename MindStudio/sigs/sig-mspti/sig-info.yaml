@@ -19,6 +19,7 @@ repositories:
   - gitcode_id: yan_yw
   - gitcode_id: leo920320
   - gitcode_id: panyj1993
+  - gitcode_id: tangmengcheng
   reviewers:
   - gitcode_id: aerfaliang
   - gitcode_id: chenhao_1209
@@ -34,3 +35,4 @@ repositories:
   - gitcode_id: MTQ999
   - gitcode_id: yan_yw
   - gitcode_id: leo920320
+  - gitcode_id: tangmengcheng

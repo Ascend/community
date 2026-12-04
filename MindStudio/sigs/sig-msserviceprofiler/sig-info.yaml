@@ -16,6 +16,7 @@ repositories:
   - gitcode_id: chenhao_1209
   - gitcode_id: kali20gakki1
   - gitcode_id: leo920320
+  - gitcode_id: tangmengcheng
   reviewers:
   - gitcode_id: mjsz11
   - gitcode_id: yaohan404
@@ -29,6 +30,7 @@ repositories:
   - gitcode_id: kali20gakki1
   - gitcode_id: leo920320
   - gitcode_id: mei-feiyao
+  - gitcode_id: tangmengcheng
   entry_configs:
   - path:
     - docs

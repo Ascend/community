@@ -15,6 +15,7 @@ repositories:
   - gitcode_id: yan_yw
   - gitcode_id: MTQ999
   - gitcode_id: lishuokp31
+  - gitcode_id: tangmengcheng
   reviewers:
   - gitcode_id: wiyr0
   - gitcode_id: went_code
@@ -32,3 +33,4 @@ repositories:
   - gitcode_id: gcw_66CitmED
   - gitcode_id: recovercure
   - gitcode_id: qq_43617569
+  - gitcode_id: tangmengcheng

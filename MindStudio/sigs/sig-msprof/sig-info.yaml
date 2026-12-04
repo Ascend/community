@@ -20,6 +20,7 @@ repositories:
   - gitcode_id: wuyulong17
   - gitcode_id: tangke28
   - gitcode_id: codeasier
+  - gitcode_id: tangmengcheng
   reviewers:
   - gitcode_id: aerfaliang
   - gitcode_id: chenhao_1209
@@ -38,3 +39,4 @@ repositories:
   - gitcode_id: rozwel_dx
   - gitcode_id: wuyulong17
   - gitcode_id: codeasier
+  - gitcode_id: tangmengcheng
