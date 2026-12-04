@@ -1,10 +1,8 @@
 entry_configs:
   - path:
     - .gitcode/workflows
+    - .atomgit/workflows
     committers:
     - gitcode_id: pengxie
     - gitcode_id: dilililiwhy
-    - gitcode_id: zhangdiago
     - gitcode_id: wujinyuan1
-    - gitcode_id: overfitting_zh
-
