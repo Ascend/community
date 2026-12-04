@@ -104,6 +104,11 @@ repositories:
   - gitcode_id: gkawuiq8
   - gitcode_id: qq_45152971
   - gitcode_id: Chen_Xii
+  - gitcode_id: zhushilin0206
+  - gitcode_id: h3288824963
+  - gitcode_id: huayanpei66
+  - gitcode_id: CrazyTomatoOo
+  - gitcode_id: huanghongli
   branch_configs:
   - branch:
     - branch_v5.0.0
