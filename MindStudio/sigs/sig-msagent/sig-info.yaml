@@ -58,3 +58,11 @@ repositories:
       - gitcode_id: jliu9100
       - gitcode_id: codeasier
       - gitcode_id: ayatoychen
+    entry_configs:
+    - path:
+      - docs
+      - "*.md"
+      committers:
+      - gitcode_id: xzm123
+      reviewers:
+      - gitcode_id: xzm123
