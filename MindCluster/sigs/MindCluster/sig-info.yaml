@@ -109,6 +109,7 @@ repositories:
   - gitcode_id: huayanpei66
   - gitcode_id: CrazyTomatoOo
   - gitcode_id: huanghongli
+  - gitcode_id: HEIcby
   branch_configs:
   - branch:
     - branch_v5.0.0
