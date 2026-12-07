@@ -39,6 +39,7 @@ repositories:
   - gitcode_id: qq_48159150
   - gitcode_id: gcw_LqYBdzql
   - gitcode_id: gcw_wuIsw4Zz
+  - gitcode_id: cflin1
 
   # Docker 目录使用专属评审人员，保留原有 Committer。
   entry_configs:
