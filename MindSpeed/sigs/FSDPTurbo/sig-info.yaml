@@ -21,6 +21,10 @@ repositories:
   - gitcode_id: wenjiang23
   - gitcode_id: pengnuoheng
   - gitcode_id: LinMingZhe
+  - gitcode_id: csshafu
+  - gitcode_id: ye_qm
+  - gitcode_id: vasileone
+  - gitcode_id: yaoyaoxu
   entry_configs:
   - path:
     - docs
