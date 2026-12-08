@@ -70,6 +70,8 @@ repositories:
     - gitcode_id: ginfung
     - gitcode_id: LucciC
     - gitcode_id: LiNuohang
+    - gitcode_id: shi-yufeng99
+    - gitcode_id: stonexxx
 - repo:
   - Ascend/torchair
   committers:

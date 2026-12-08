@@ -101,6 +101,8 @@ repositories:
     - gitcode_id: limuan
     - gitcode_id: zzzzzzk
     - gitcode_id: jimmyisme1
+    - gitcode_id: shi-yufeng99
+    - gitcode_id: stonexxx
   - path:
     - ".ci"
     - ".devcontainer"
