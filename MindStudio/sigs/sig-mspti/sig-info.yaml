@@ -27,6 +27,7 @@ repositories:
   - gitcode_id: Seanesmhxocism
   - gitcode_id: eejiechu
   - gitcode_id: fanglanyue0916
+  - gitcode_id: xzm123
   - gitcode_id: cai-weiwei1989
   - gitcode_id: mei-feiyao
   - gitcode_id: went_code
@@ -35,11 +36,3 @@ repositories:
   - gitcode_id: yan_yw
   - gitcode_id: leo920320
   - gitcode_id: tangmengcheng
-  entry_configs:
-  - path:
-    - docs
-    - "*.md"
-    committers:
-    - gitcode_id: xzm123
-    reviewers:
-    - gitcode_id: xzm123

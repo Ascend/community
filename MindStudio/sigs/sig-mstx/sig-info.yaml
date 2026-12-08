@@ -28,16 +28,9 @@ repositories:
   - gitcode_id: zsz_wlf
   - gitcode_id: lishuokp31
   - gitcode_id: h-glue
+  - gitcode_id: xzm123
   - gitcode_id: luyq11
   - gitcode_id: gcw_66CitmED
   - gitcode_id: recovercure
   - gitcode_id: qq_43617569
   - gitcode_id: tangmengcheng
-  entry_configs:
-  - path:
-    - docs
-    - "*.md"
-    committers:
-    - gitcode_id: xzm123
-    reviewers:
-    - gitcode_id: xzm123

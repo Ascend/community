@@ -33,6 +33,7 @@ repositories:
       - gitcode_id: xiaoy2459
       - gitcode_id: lx_guanyq
       - gitcode_id: sun-cha
+      - gitcode_id: xzm123
       - gitcode_id: liuying-1022
       - gitcode_id: uniteone001
       - gitcode_id: yanglei0101
@@ -41,11 +42,3 @@ repositories:
       - gitcode_id: jliu9100
       - gitcode_id: vincent_wu1
       - gitcode_id: erchao_zhang
-    entry_configs:
-    - path:
-      - docs
-      - "*.md"
-      committers:
-      - gitcode_id: xzm123
-      reviewers:
-      - gitcode_id: xzm123
