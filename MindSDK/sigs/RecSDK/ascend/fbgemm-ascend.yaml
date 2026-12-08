@@ -20,3 +20,9 @@ branches:
     type: protected
   - name: release_v1.5.0-26.2.0
     type: protected
+  - name: release_v1.5.0-26.3.0
+    type: protected
+  - name: release_v1.6.0-26.3.0
+    type: protected
+  - name: release_v1.7.0-26.3.0
+    type: protected
