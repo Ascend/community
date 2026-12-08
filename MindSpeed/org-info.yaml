@@ -142,3 +142,11 @@ sigs:
       - gitcode_id: htwang
         name: 王海涛
         email: wanghaitao60@huawei.com
+  - sig_name: FSDPTurbo
+    maintainers:
+      - gitcode_id: gp513
+        name: 郭鹏
+        email: guopeng34@huawei.com
+      - gitcode_id: JialiZheng1
+        name: 郑加利
+        email: jializheng@huawei.com

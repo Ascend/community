@@ -1,0 +1,37 @@
+name: FSDPTurbo
+description: 提供NPU亲和的FSDP增强特性
+mailing_list: NA
+meeting_url: NA
+mentors: []
+committers: []
+reviewers: []
+repositories:
+- repo:
+  - Ascend/FSDPTurbo
+  committers:
+  - gitcode_id: JialiZheng1
+  - gitcode_id: gp513
+  reviewers:
+  - gitcode_id: JialiZheng1
+  - gitcode_id: gp513
+  - gitcode_id: wuweiqiang24
+  - gitcode_id: sunjunjie1587
+  - gitcode_id: dao_qian
+  - gitcode_id: dingzicha1997
+  - gitcode_id: wenjiang23
+  - gitcode_id: pengnuoheng
+  - gitcode_id: LinMingZhe
+  entry_configs:
+  - path:
+    - docs
+    committers:
+    - gitcode_id: JialiZheng1
+    - gitcode_id: gp513
+    - gitcode_id: Jia_Austin
+    - gitcode_id: wuweiqiang24
+    reviewers:
+    - gitcode_id: Xin_811263
+    - gitcode_id: LQ1206
+    - gitcode_id: kali00
+    - gitcode_id: gh_55
+    - gitcode_id: chic666
