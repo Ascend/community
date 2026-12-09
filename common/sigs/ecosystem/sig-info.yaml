@@ -77,3 +77,31 @@ repositories:
     - gitcode_id: pengsc
       name: 彭思诚
       email: pengsicheng@h-partners.com
+  - repo:
+    - Ascend/vllm-inspect
+    committers:
+    - gitcode_id: ihujun
+      name: 胡军
+      email: hujun101@huawei.com
+    - gitcode_id: daHaa
+      name: 黄俊
+      email: huangjun@sdc.icbc.com.cn
+    reviewers:
+    - gitcode_id: Qi_xuanhui
+      name: 戚嘉胤
+      email: qijy@sdc.icbc.com.cn
+    - gitcode_id: alex7355
+      name: 宋胜康
+      email: songshengkang@abchina.com.cn
+    - gitcode_id: gcw_rNniMaNk
+      name: 刘星
+      email: liuxing35@huawei.com
+    - gitcode_id: mazhonghua
+      name: 马中华
+      email: mazhonghua@huawei.com
+    - gitcode_id: bianyunpeng
+      name: 卞云鹏
+      email: bianyunpeng2@huawei.com
+    - gitcode_id: lrz900815
+      name: 李如中
+      email: liruzhong@huawei.com
