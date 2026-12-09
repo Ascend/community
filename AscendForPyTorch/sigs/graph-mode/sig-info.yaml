@@ -77,19 +77,16 @@ repositories:
   committers:
   - gitcode_id: medivh-x
   - gitcode_id: li_jing_hw
-  - gitcode_id: dingdairong
   - gitcode_id: yang-binrong
   - gitcode_id: qinchuanyu
   - gitcode_id: fu-hao-huawei
   - gitcode_id: zhukkk
-  - gitcode_id: XDaoHong
   - gitcode_id: yurongkun
+  - gitcode_id: ling-DT
+  - gitcode_id: weizhaoyang
   reviewers:
   - gitcode_id: medivh-x
   - gitcode_id: li_jing_hw
-  - gitcode_id: zhanj
-  - gitcode_id: dingdairong
-  - gitcode_id: XDaoHong
   - gitcode_id: fu-hao-huawei
   - gitcode_id: wuyi_huawei
   - gitcode_id: songkai111
@@ -98,3 +95,5 @@ repositories:
   - gitcode_id: qinchuanyu
   - gitcode_id: zhukkk
   - gitcode_id: yurongkun
+  - gitcode_id: ling-DT
+  - gitcode_id: weizhaoyang
