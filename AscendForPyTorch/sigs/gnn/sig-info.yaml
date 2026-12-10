@@ -5,13 +5,16 @@ meeting_url: NA
 mentors: []
 repositories:
   - repo:
+    - Ascend/pyg-ascend
     committers:
     - gitcode_id: huatee
       name: 程黎明
-    - gitcode_id: fana
+    - gitcode_id: fanax
       name: 范翱翔
     - gitcode_id: zZ18566236246
       name: 张新家
+    - gitcode_id: weixin_39683494
+      name: 李萍
     - gitcode_id: dodo10
       name: 袁都佳
     - gitcode_id: y00776512
