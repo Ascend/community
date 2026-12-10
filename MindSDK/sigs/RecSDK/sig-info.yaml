@@ -171,7 +171,6 @@ repositories:
   reviewers: *recsdk_reviewers
   branch_configs:
   - branch:
-    - main
     - release_v1.5.0-26.2.0
     - release_v1.5.0-26.3.0
     - release_v1.6.0-26.3.0
