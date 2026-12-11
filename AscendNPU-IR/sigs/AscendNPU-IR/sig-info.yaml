@@ -17,6 +17,7 @@ repositories:
   - gitcode_id: blueyi
   - gitcode_id: zhouhao176
   - gitcode_id: Zz_zl
+  - gitcode_id: SL25
   - gitcode_id: lingfei_wu
   - gitcode_id: hocky
   - gitcode_id: wangtao489
@@ -53,6 +54,7 @@ repositories:
   - gitcode_id: wangtao489
   - gitcode_id: zhouhao176
   - gitcode_id: Zz_zl
+  - gitcode_id: SL25
   - gitcode_id: tanshengshun
   - gitcode_id: huchengbei
   - gitcode_id: lingfei_wu
@@ -162,6 +164,7 @@ repositories:
   - gitcode_id: blueyi
   - gitcode_id: zhouhao176
   - gitcode_id: Zz_zl
+  - gitcode_id: SL25
   - gitcode_id: lingfei_wu
   - gitcode_id: hocky
   - gitcode_id: wangtao489
@@ -176,6 +179,7 @@ repositories:
   - gitcode_id: wangtao489
   - gitcode_id: zhouhao176
   - gitcode_id: Zz_zl
+  - gitcode_id: SL25
   - gitcode_id: tanshengshun
   - gitcode_id: huchengbei
   - gitcode_id: lingfei_wu
@@ -195,6 +199,7 @@ repositories:
   - gitcode_id: blueyi
   - gitcode_id: zhouhao176
   - gitcode_id: Zz_zl
+  - gitcode_id: SL25
   - gitcode_id: lingfei_wu
   - gitcode_id: hocky
   - gitcode_id: wangtao489
@@ -209,6 +214,7 @@ repositories:
   - gitcode_id: wangtao489
   - gitcode_id: zhouhao176
   - gitcode_id: Zz_zl
+  - gitcode_id: SL25
   - gitcode_id: tanshengshun
   - gitcode_id: huchengbei
   - gitcode_id: lingfei_wu
