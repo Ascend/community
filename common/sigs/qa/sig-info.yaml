@@ -30,6 +30,8 @@ committers:
   name: 曹锦业
 - gitcode_id:  cora_19
   name: 彭攀冬
+- gitcode_id:  waei0201
+  name: 董梁
 repositories:
   - repo:
     - Ascend/qa-sig
