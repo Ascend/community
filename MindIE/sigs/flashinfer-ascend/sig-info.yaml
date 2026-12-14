@@ -1,0 +1,34 @@
+name: flashinfer-ascend
+description: 对标生态实现，统一算子接口，提供昇腾高性能算子实现。支持自定义算子接入与灵活发布，助力模型极致性能。
+mailing_list: NA
+meeting_url: NA
+mentors: []
+repositories:
+- repo:
+  - Ascend/flashinfer-ascend
+  committers:
+  - gitcode_id: wo4xu1zhe
+    name: 徐轶喆
+    email: yizhe_xu@sjtu.edu.cn
+  - gitcode_id: JinfengHu
+    name: 胡锦峰
+    email: firerat2020@sjtu.edu.cn
+  - gitcode_id: yuhao_
+    name: 俞浩
+    email: yuhao93@huawei.com
+  - gitcode_id: yu-xinjie62
+    name: 於欣洁
+    email: yuxinjie1@huawei.com
+  - gitcode_id: hz36amy_00
+    name: 周扬帆
+    email: zhouyangfan8@huawei.com
+  - gitcode_id: xuchengyang
+    name: 徐诚阳
+    email: xuchengyang4@huawei.com
+  branch_configs:
+  - branch:
+    - master
+    - develop
+    branch_keeper:
+    - gitcode_id: ztj0209
+    - gitcode_id: xuanyuandy

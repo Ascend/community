@@ -95,3 +95,14 @@ sigs:
   - gitcode_id: blian
     name: 连斌
     email: lianbin@huawei.com
+- sig_name: flashinfer-ascend
+  maintainers: 
+  - gitcode_id: lijianATsjtu
+    name: 李健
+    email: li-jian@sjtu.edu.cn
+  - gitcode_id: xuanyuandy
+    name: 丁勇
+    email: dingyong19@huawei.com
+  - gitcode_id: ztj0209
+    name: 张天骄
+    email: zhangtianjiao6@huawei.com

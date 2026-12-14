@@ -1,0 +1,8 @@
+name: flashinfer-ascend
+description: 对标生态实现，统一算子接口，提供昇腾高性能算子实现。支持自定义算子接入与灵活发布，助力模型极致性能。
+type: public
+branches:
+  - name: master
+    type: protected
+  - name: develop
+    type: protected
