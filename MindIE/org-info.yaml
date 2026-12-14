@@ -106,3 +106,14 @@ sigs:
   - gitcode_id: ztj0209
     name: 张天骄
     email: zhangtianjiao6@huawei.com
+- sig_name: MindIE-Agent
+  maintainers:
+  - gitcode_id: maoxx241
+    name: 毛琦
+    email: maoqi7@huawei.com
+  - gitcode_id: pengxiao
+    name: 彭晓
+    email: vince.pengxiao@huawei.com
+  - gitcode_id: jyoung6652
+    name: 杨健
+    email: yangjian184@huawei.com

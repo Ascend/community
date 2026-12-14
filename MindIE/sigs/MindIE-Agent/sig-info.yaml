@@ -1,0 +1,25 @@
+name: MindIE-Agent
+description: MindIE-Agent SIG致力于构建开放的昇腾智能工程与持续自我优化（RSI）引擎，面向多模态与大模型适配、服务化部署及真实负载运行全场景，融合领域知识、机理建模与真机剖析排障闭环，持续释放昇腾硬件算力上限。
+mailing_list: NA
+meeting_url: https://etherpad.ascend.osinfra.cn/p/sig-MindIE-Agent
+mentors: []
+repositories:
+- repo:
+  - Ascend/MindIE-Agent
+  committers:
+  - gitcode_id: maoxx241
+    name: 毛琦
+    email: maoqi7@huawei.com
+  - gitcode_id: pengxiao
+    name: 彭晓
+    email: vince.pengxiao@huawei.com
+  - gitcode_id: jyoung6652
+    name: 杨健
+    email: yangjian184@huawei.com
+  branch_configs:
+  - branch:
+    - master
+    branch_keeper:
+    - gitcode_id: maoxx241
+    - gitcode_id: pengxiao
+    - gitcode_id: jyoung6652
