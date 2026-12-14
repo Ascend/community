@@ -33,6 +33,11 @@ repositories:
   - gitcode_id: zqwenn
   - gitcode_id: Ginray1
   - gitcode_id: addsubmuldiv
+  - gitcode_id: qq_44032157
+  - gitcode_id: xiaolan_1
+  - gitcode_id: hidooonWuu
+  - gitcode_id: wky_888
+  - gitcode_id: hazeldxq
   entry_configs:
   - path:
     - docs
@@ -57,3 +62,8 @@ repositories:
     - gitcode_id: zqwenn
     - gitcode_id: Ginray1
     - gitcode_id: addsubmuldiv
+    - gitcode_id: qq_44032157
+    - gitcode_id: xiaolan_1
+    - gitcode_id: hidooonWuu
+    - gitcode_id: wky_888
+    - gitcode_id: hazeldxq
