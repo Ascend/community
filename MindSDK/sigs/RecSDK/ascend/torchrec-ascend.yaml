@@ -1,0 +1,6 @@
+name: torchrec-ascend
+description: 基于昇腾平台，面向大规模推荐系统的 TorchRec 稀疏框架仓库
+type: public
+branches:
+  - name: master
+    type: protected
