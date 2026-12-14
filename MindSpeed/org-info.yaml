@@ -98,6 +98,12 @@ sigs:
       - gitcode_id: wangxiaoxin-sherie
         name: 王晓歆
         email: wangxiaoxin7@huawei.com
+      - gitcode_id: zqwenn
+        name: 张琼文
+        email: zhangqiongwen@huawei.com
+      - gitcode_id: Ginray1
+        name: 孙银磊
+        email: sunyinlei@huawei.com
   - sig_name: TransferQueue
     maintainers: 
       - gitcode_id: hanzhenyu8
