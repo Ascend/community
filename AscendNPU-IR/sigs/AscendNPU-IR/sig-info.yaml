@@ -102,6 +102,19 @@ repositories:
     - gitcode_id: tanshengshun
     - gitcode_id: ccdedreams
     - gitcode_id: blueyi       
+  - path:  
+    - .gitcode/workflows
+    - .atomgit/workflows
+    committers: 
+    - gitcode_id: huchengbei
+    - gitcode_id: tanshengshun
+    - gitcode_id: lvcava
+    - gitcode_id: DKL_gitcode
+    reviewers: 
+    - gitcode_id: huchengbei
+    - gitcode_id: tanshengshun
+    - gitcode_id: lvcava
+    - gitcode_id: DKL_gitcode
 - repo:
   - Ascend/triton-ascend
   committers:
