@@ -1,0 +1,6 @@
+name: Training-Recipes
+description: 昇腾NPU训练实践案例
+type: public
+branches:
+  - name: master
+    type: protected

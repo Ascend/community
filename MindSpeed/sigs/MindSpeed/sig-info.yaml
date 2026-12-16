@@ -186,3 +186,19 @@ repositories:
   - gitcode_id: u012145166111
   - gitcode_id: zengzihao
   - gitcode_id: Jia_Austin
+- repo:
+  - Ascend/Training-Recipes
+  committers:
+  - gitcode_id: fightingzhen
+  - gitcode_id: leizhenzhen23
+  - gitcode_id: yaoyaoxu
+  - gitcode_id: young256
+  - gitcode_id: McFlurry100
+  - gitcode_id: bigdog1206
+  reviewers:
+  - gitcode_id: fightingzhen
+  - gitcode_id: dingzicha1997
+  - gitcode_id: htwang
+  - gitcode_id: cxiaolong
+  - gitcode_id: menjiantong
+  - gitcode_id: ningmenglh
