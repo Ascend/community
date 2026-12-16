@@ -242,6 +242,7 @@ repositories:
   - gitcode_id: zzw_berry
   - gitcode_id: raolong
   - gitcode_id: longlivethepeople_
+  - gitcode_id: adamcaoyang
   branch_configs:
   - branch:
     - branch_v26.0.0
