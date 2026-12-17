@@ -56,6 +56,9 @@ repositories:
     - Ascend/infrastructure
     - Ascend/.gitcode
     - Ascend/ci-infra
+    committers:
+    - gitcode_id: wujinyuan1
+    - gitcode_id: dilililiwhy
     reviewers:
     - gitcode_id: A1streomeria
     - gitcode_id: fufeng123_
