@@ -50,18 +50,24 @@ reviewers:
 - gitcode_id: ZeesangPie
   name: 程郎
   email: chenglang11@huawei.com
+- gitcode_id: A1streomeria
+  name: 李冠池
+  email: liguanchi@h-partners.com
+- gitcode_id: fufeng123_
+  name: 武凤翔
+  email: wufengxiang@h-partners.com
+- gitcode_id: xqchen7
+  name: 陈雪情
+  email: chenxueqing7@h-partners.com
+- gitcode_id: BOCHENGZHANG
+  name: 张博程
+  email: zhangbocheng6@h-partners.com
+- gitcode_id: s0707
+  name: 宋春龙
+  email: songchunlong4@h-partners.com
 repositories:
   - repo:
     - Ascend/community
     - Ascend/infrastructure
     - Ascend/.gitcode
     - Ascend/ci-infra
-    committers:
-    - gitcode_id: wujinyuan1
-    - gitcode_id: dilililiwhy
-    reviewers:
-    - gitcode_id: A1streomeria
-    - gitcode_id: fufeng123_
-    - gitcode_id: xqchen7
-    - gitcode_id: s0707
-    - gitcode_id: BOCHENGZHANG
