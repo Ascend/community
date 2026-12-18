@@ -38,6 +38,9 @@ repositories:
   - gitcode_id: hidooonWuu
   - gitcode_id: wky_888
   - gitcode_id: hazeldxq
+  - gitcode_id: ChenZeZhong
+  - gitcode_id: cqq601399
+  - gitcode_id: jin-yongxu
   entry_configs:
   - path:
     - docs
@@ -67,3 +70,6 @@ repositories:
     - gitcode_id: hidooonWuu
     - gitcode_id: wky_888
     - gitcode_id: hazeldxq
+    - gitcode_id: ChenZeZhong
+    - gitcode_id: cqq601399
+    - gitcode_id: jin-yongxu
