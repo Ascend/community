@@ -13,23 +13,15 @@ repositories:
     name: 于金正
   - gitcode_id: infzo
     name: 刘江
-  - gitcode_id: ppzhou
-    name: 周治
   - gitcode_id: zhoujh125
     name: 周进华
-  - gitcode_id: xiejun207
-    name: 谢俊
   reviewers:
   - gitcode_id: yujinzheng
     name: 于金正
   - gitcode_id: infzo
     name: 刘江
-  - gitcode_id: ppzhou
-    name: 周治
   - gitcode_id: zhoujh125
     name: 周进华
-  - gitcode_id: xiejun207
-    name: 谢俊
   - gitcode_id: lqh2025
     name: 林琦宏
   - gitcode_id: yhbuse
