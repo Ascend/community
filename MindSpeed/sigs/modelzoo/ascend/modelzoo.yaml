@@ -1,0 +1,5 @@
+name: modelzoo
+description: Ascend ModelZoo
+type: public
+branches:
+  - name: master

@@ -1,0 +1,8 @@
+name: ModelZoo-PyTorch
+description: 提供 PyTorch 模型在昇腾平台上的训练和推理示例。
+type: public
+branches:
+  - name: master
+    type: protected
+  - name: ci-pipeline
+    type: protected

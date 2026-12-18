@@ -156,3 +156,14 @@ sigs:
       - gitcode_id: JialiZheng1
         name: 郑加利
         email: jializheng@huawei.com
+  - sig_name: modelzoo
+    maintainers:
+      - gitcode_id: Ginray1
+        name: 孙银磊
+        email: sunyinlei@huawei.com
+      - gitcode_id: fightingzhen
+        name: 丛臻
+        email: congzhen@huawei.com
+      - gitcode_id: zqwenn
+        name: 张琼文
+        email: zhangqiongwen@huawei.com

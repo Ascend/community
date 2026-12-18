@@ -1,0 +1,100 @@
+name: modelzoo
+description: 维护昇腾 ModelZoo 模型库，提供模型训练和推理示例及使用指南。
+mailing_list: NA
+meeting_url: NA
+mentors: []
+committers: []
+reviewers: []
+repositories:
+- repo:
+  - Ascend/modelzoo
+  committers:
+  - gitcode_id: Ginray1
+  - gitcode_id: fightingzhen
+  - gitcode_id: zqwenn
+  reviewers:
+  - gitcode_id: Ginray1
+  - gitcode_id: fightingzhen
+  - gitcode_id: mamba-chen
+  - gitcode_id: fightingzhen
+  - gitcode_id: calvinhuang
+  - gitcode_id: cheetah-sun
+  - gitcode_id: humphrey0007
+  - gitcode_id: xiaolan_1
+  - gitcode_id: jayhua
+  - gitcode_id: A1wayzBeenHere
+  - gitcode_id: jin-yongxu
+  - gitcode_id: addsubmuldiv
+  - gitcode_id: cqq_wink
+  - gitcode_id: zqwenn
+
+- repo:
+  - Ascend/modelzoo-GPL
+  committers:
+  - gitcode_id: Ginray1
+  - gitcode_id: fightingzhen
+  - gitcode_id: gp513
+  - gitcode_id: dilililiwhy
+  - gitcode_id: niushiya
+  - gitcode_id: zqwenn
+  reviewers:
+  - gitcode_id: Ginray1
+  - gitcode_id: fightingzhen
+  - gitcode_id: gp513
+  - gitcode_id: dilililiwhy
+  - gitcode_id: niushiya
+  - gitcode_id: pu-zhe
+  - gitcode_id: LJ_1998
+  - gitcode_id: mamba-chen
+  - gitcode_id: fightingzhen
+  - gitcode_id: calvinhuang
+  - gitcode_id: cheetah-sun
+  - gitcode_id: humphrey0007
+  - gitcode_id: xiaolan_1
+  - gitcode_id: jayhua
+  - gitcode_id: A1wayzBeenHere
+  - gitcode_id: jin-yongxu
+  - gitcode_id: addsubmuldiv
+  - gitcode_id: cqq_wink
+  - gitcode_id: zouyizhou
+  - gitcode_id: wangzihan-zzz
+  - gitcode_id: zqwenn
+- repo:
+  - Ascend/ModelZoo-PyTorch
+  committers:
+  - gitcode_id: Ginray1
+  - gitcode_id: fightingzhen
+  - gitcode_id: gp513
+  - gitcode_id: dilililiwhy
+  - gitcode_id: hhhzhuyizhi
+  - gitcode_id: htwang
+  - gitcode_id: fengliangjun
+  - gitcode_id: guowenna1
+  - gitcode_id: niushiya
+  - gitcode_id: zqwenn
+  reviewers:
+  - gitcode_id: Ginray1
+  - gitcode_id: fightingzhen
+  - gitcode_id: gp513
+  - gitcode_id: dilililiwhy
+  - gitcode_id: hhhzhuyizhi
+  - gitcode_id: htwang
+  - gitcode_id: fengliangjun
+  - gitcode_id: guowenna1
+  - gitcode_id: niushiya
+  - gitcode_id: pu-zhe
+  - gitcode_id: LJ_1998
+  - gitcode_id: mamba-chen
+  - gitcode_id: fightingzhen
+  - gitcode_id: calvinhuang
+  - gitcode_id: cheetah-sun
+  - gitcode_id: humphrey0007
+  - gitcode_id: xiaolan_1
+  - gitcode_id: jayhua
+  - gitcode_id: A1wayzBeenHere
+  - gitcode_id: jin-yongxu
+  - gitcode_id: addsubmuldiv
+  - gitcode_id: cqq_wink
+  - gitcode_id: zouyizhou
+  - gitcode_id: wangzihan-zzz
+  - gitcode_id: zqwenn

@@ -1,0 +1,6 @@
+name: modelzoo-GPL
+description: ModelZoo-GPL 提供昇腾平台上的模型训练和推理示例。
+type: public
+branches:
+  - name: master
+    type: protected
