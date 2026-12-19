@@ -38,7 +38,7 @@ repositories:
     name: 莫宇
     email: 635761952@qq.com
 
-  reviewers:
+  reviewers: &motor_reviewers
   - gitcode_id: Jechin
     name: 於泽辰
     email: yuzechen1@huawei.com
@@ -82,15 +82,151 @@ repositories:
     name: 谢昌秀
     email: xiechangxiu3@h-partners.com
 
+  # 目录级权限配置
+  entry_configs:
+  - path:
+    - .gitcode
+    - ci
+    - docker
+    - pre-commit
+    committers:
+    - gitcode_id: wujinyuan1
+      name: 吴金源
+      email: wujinyuan1@huawei.com
+    - gitcode_id: zhoujing101
+      name: 周晶
+      email: zhoujing101@huawei.com
+    - gitcode_id: towncharlie
+      name: 王洋
+      email: kevin.wangyang@huawei.com
+    reviewers: *motor_reviewers
+  - path:
+    - docs
+    committers:
+    - gitcode_id: liqian79
+      name: 李倩
+      email: liqian79@huawei.com
+    - gitcode_id: weixin_63825906
+      name: 高鹏
+      email: gaopeng140@huawei.com
+    - gitcode_id: zhoujing101
+      name: 周晶
+      email: zhoujing101@huawei.com
+    - gitcode_id: towncharlie
+      name: 王洋
+      email: kevin.wangyang@huawei.com
+    reviewers: *motor_reviewers
+  - path:
+    - examples
+    - model_configs
+    committers:
+    - gitcode_id: weixin_63825906
+      name: 高鹏
+      email: gaopeng140@huawei.com
+    - gitcode_id: zhoujing101
+      name: 周晶
+      email: zhoujing101@huawei.com
+    - gitcode_id: towncharlie
+      name: 王洋
+      email: kevin.wangyang@huawei.com
+    reviewers: *motor_reviewers
+  - path:
+    - motor
+    - motor/kv_conductor
+    committers:
+    - gitcode_id: codeDogPro
+      name: 吕有辉
+      email: lvyouhui@huawei.com
+    - gitcode_id: tobking
+      name: 王君
+      email: wangjun292@huawei.com
+    - gitcode_id: zhoujing101
+      name: 周晶
+      email: zhoujing101@huawei.com
+    - gitcode_id: towncharlie
+      name: 王洋
+      email: kevin.wangyang@huawei.com
+    reviewers: *motor_reviewers
+  - path:
+    - motor/common
+    - motor/config
+    committers:
+    - gitcode_id: codeDogPro
+      name: 吕有辉
+      email: lvyouhui@huawei.com
+    - gitcode_id: weixin_63825906
+      name: 高鹏
+      email: gaopeng140@huawei.com
+    - gitcode_id: hu-xinyi_555
+      name: 胡心仪
+      email: huxinyi9@huawei.com
+    - gitcode_id: yilunh
+      name: 韩依伦
+      email: hanyilun1@huawei.com
+    - gitcode_id: tobking
+      name: 王君
+      email: wangjun292@huawei.com
+    - gitcode_id: zhoujing101
+      name: 周晶
+      email: zhoujing101@huawei.com
+    - gitcode_id: towncharlie
+      name: 王洋
+      email: kevin.wangyang@huawei.com
+    reviewers: *motor_reviewers
+  - path:
+    - motor/controller
+    - motor/node_manager
+    committers:
+    - gitcode_id: yilunh
+      name: 韩依伦
+      email: hanyilun1@huawei.com
+    - gitcode_id: codeDogPro
+      name: 吕有辉
+      email: lvyouhui@huawei.com
+    - gitcode_id: tobking
+      name: 王君
+      email: wangjun292@huawei.com
+    - gitcode_id: zhoujing101
+      name: 周晶
+      email: zhoujing101@huawei.com
+    - gitcode_id: towncharlie
+      name: 王洋
+      email: kevin.wangyang@huawei.com
+    reviewers: *motor_reviewers
+  - path:
+    - motor/coord
+    - motor/coordinator
+    - packaging
+    committers:
+    - gitcode_id: hu-xinyi_555
+      name: 胡心仪
+      email: huxinyi9@huawei.com
+    - gitcode_id: codeDogPro
+      name: 吕有辉
+      email: lvyouhui@huawei.com
+    - gitcode_id: tobking
+      name: 王君
+      email: wangjun292@huawei.com
+    - gitcode_id: zhoujing101
+      name: 周晶
+      email: zhoujing101@huawei.com
+    - gitcode_id: towncharlie
+      name: 王洋
+      email: kevin.wangyang@huawei.com
+    reviewers: *motor_reviewers
+
   branch_configs:
   - branch:
-    - master
-    - dev
+    - v3.3.0
+    - v3.2.0
     - v3.1.0
     branch_keeper:
     - gitcode_id: tobking
       name: 王君
       email: wangjun292@huawei.com
+    - gitcode_id: zhoujing101
+      name: 周晶
+      email: zhoujing101@huawei.com
     - gitcode_id: towncharlie
       name: 王洋
       email: kevin.wangyang@huawei.com
