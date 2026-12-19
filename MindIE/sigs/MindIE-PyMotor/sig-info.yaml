@@ -217,10 +217,15 @@ repositories:
 
   branch_configs:
   - branch:
-    - v3.3.0
-    - v3.2.0
-    - v3.1.0
+    - master
+    - dev
     branch_keeper:
+    - gitcode_id: liqian79
+      name: 李倩
+      email: liqian79@huawei.com
+    - gitcode_id: codeDogPro
+      name: 吕有辉
+      email: lvyouhui@huawei.com
     - gitcode_id: tobking
       name: 王君
       email: wangjun292@huawei.com
