@@ -11,33 +11,13 @@ repositories:
   committers:
   - gitcode_id: yujinzheng
     name: 于金正
-  - gitcode_id: infzo
-    name: 刘江
   - gitcode_id: zhoujh125
     name: 周进华
   reviewers:
   - gitcode_id: yujinzheng
     name: 于金正
-  - gitcode_id: infzo
-    name: 刘江
   - gitcode_id: zhoujh125
     name: 周进华
-  - gitcode_id: lqh2025
-    name: 林琦宏
-  - gitcode_id: yhbuse
-    name: 严华兵
-  - gitcode_id: zhangqin2001
-    name: 张秦
-  - gitcode_id: mmzhij
-    name: 孟杰
-  - gitcode_id: xiexinyucrab
-    name: 谢昕宇
-  - gitcode_id: qiulinyuan
-    name: 邱林源
-  - gitcode_id: li_cen
-    name: 李岑
-  - gitcode_id: linY0001
-    name: 林镱
   - gitcode_id: uto
     name: 刘涛
   - gitcode_id: chadwweng

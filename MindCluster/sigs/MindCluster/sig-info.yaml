@@ -31,7 +31,6 @@ repositories:
   - gitcode_id: yangjingyao
   - gitcode_id: maybeclear
   reviewers:
-  - gitcode_id: Datoo-J
   - gitcode_id: swagglian_gitcode
   - gitcode_id: wuqiangroy
   - gitcode_id: liujp20
@@ -43,7 +42,6 @@ repositories:
   - gitcode_id: tands7
   - gitcode_id: wang-ruiju
   - gitcode_id: easycurd
-  - gitcode_id: luxiang
   - gitcode_id: daisycc1
   - gitcode_id: lirui2381
   - gitcode_id: SoberMinded
@@ -53,9 +51,7 @@ repositories:
   - gitcode_id: tiankaijin
   - gitcode_id: lijinghan1
   - gitcode_id: dongpeng18
-  - gitcode_id: getee0506
   - gitcode_id: zhoupan39
-  - gitcode_id: gpxin
   - gitcode_id: lmztju
   - gitcode_id: chenyuanming008
   - gitcode_id: yuncliu
@@ -65,9 +61,7 @@ repositories:
   - gitcode_id: hujianrong
   - gitcode_id: shanyuelanhua
   - gitcode_id: lululuwenbo
-  - gitcode_id: zhoushixian
   - gitcode_id: leon_xun
-  - gitcode_id: yangyouchuan
   - gitcode_id: adamcaoyang
   - gitcode_id: wangtianyul
   - gitcode_id: chentian007
@@ -82,13 +76,7 @@ repositories:
   - gitcode_id: p_chenhui
   - gitcode_id: zengyihang
   - gitcode_id: east-yuan
-  - gitcode_id: Henry_jihaoen
-  - gitcode_id: jupitergone
-  - gitcode_id: xu-jingru
-  - gitcode_id: youngzhou66
-  - gitcode_id: Crookiebird
   - gitcode_id: cqchou
-  - gitcode_id: Wenlin7150
   - gitcode_id: tianaq
   - gitcode_id: yangjingyao
   - gitcode_id: stonezy
@@ -212,7 +200,6 @@ repositories:
   - gitcode_id: printSSS
   - gitcode_id: damttty
   - gitcode_id: wangyongjun
-  - gitcode_id: Datoo-J
   - gitcode_id: wangtianyul
   - gitcode_id: zja4gitcode
 - repo:
@@ -259,17 +246,11 @@ repositories:
   - gitcode_id: yuncliu
   reviewers:
   - gitcode_id: tands7
-  - gitcode_id: feng_zy
   - gitcode_id: liujp20
-  - gitcode_id: cjzcjz
   - gitcode_id: swagglian_gitcode
   - gitcode_id: qq_36698204
-  - gitcode_id: buaacc
   - gitcode_id: yangpeng197
   - gitcode_id: coobeam
-  - gitcode_id: rdwithoutt
-  - gitcode_id: wzhgc
-  - gitcode_id: zhangyuqi28
   - gitcode_id: varChencheng
   - gitcode_id: wuqiangroy
   - gitcode_id: cmdpkqqq

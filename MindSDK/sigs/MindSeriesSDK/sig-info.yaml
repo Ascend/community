@@ -78,8 +78,6 @@ repositories:
     name: 叶羽铭
   - gitcode_id: wangyongjun
     name: 王永俊
-  - gitcode_id: Datoo-J
-    name: 周靖
   - gitcode_id: xxzzqqvvqq
     name: 杨小伟
   - gitcode_id: wangtianyul
@@ -130,8 +128,6 @@ repositories:
     name: 兰鑫
   - gitcode_id: deepSeekya
     name: 陈治涵
-  - gitcode_id: Datoo-J
-    name: 周靖
   - gitcode_id: xxzzqqvvqq
     name: 杨小伟
   - gitcode_id: wangtianyul
@@ -153,18 +149,12 @@ repositories:
     reviewers:
     - gitcode_id: chenhua46
       name: 陈华
-    - gitcode_id: caowenbin2
-      name: 曹文彬
-    - gitcode_id: Qi_xuanhui
-      name: 戚嘉胤
   - path:
     - TrustAiSDK
     committers:
     - gitcode_id: tangniaan
       name: 汤年
     reviewers:
-    - gitcode_id: BeDemo
-      name: 杨拓
     - gitcode_id: tangniaan
       name: 汤年
     - gitcode_id: yizixi_001
