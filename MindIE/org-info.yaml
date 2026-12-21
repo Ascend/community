@@ -78,9 +78,15 @@ sigs:
     email: chenbo113@huawei.com
 - sig_name: MindIE-PyMotor
   maintainers: 
-  - gitcode_id: wumingjing
-    name: 吴铭泾
-    email: wumingjing@huawei.com
+  - gitcode_id: codeDogPro
+    name: 吕有辉
+    email: lvyouhui@huawei.com
+  - gitcode_id: tobking
+    name: 王君
+    email: wangjun292@huawei.com
+  - gitcode_id: zhoujing101
+    name: 周晶
+    email: zhoujing101@huawei.com
   - gitcode_id: towncharlie
     name: 王洋
     email: kevin.wangyang@huawei.com
