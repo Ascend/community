@@ -18,6 +18,10 @@
       <span style="font-size:16px">Ascend for PyTorch</span><br>
       <span style="font-size:16px">・<a href="https://gitcode.com/Ascend/pytorch">TorchNPU</a> - 基于昇腾NPU的PyTorch适配插件</span><br>
       <span style="font-size:16px">・<a href="https://gitcode.com/Ascend/op-plugin">OpPlugin</a> - TorchNPU的算子适配插件</span><br>
+      <span style="font-size:16px">・<a href="https://gitcode.com/Ascend/torchtitan-ascend">TorchTitan Ascend</a> - TorchTitan的昇腾NPU适配扩展，支持大模型分布式训练</span><br>
+      <span style="font-size:16px">・<a href="https://gitcode.com/Ascend/torchao-ascend">TorchAO Ascend</a> - TorchAO的昇腾NPU适配扩展，支持量化训练与推理</span><br>
+      <span style="font-size:16px">・<a href="https://gitcode.com/Ascend/torchft-ascend">TorchFT Ascend</a> - TorchFT的昇腾NPU适配扩展，支持分布式容错训练</span><br>
+      <span style="font-size:16px">・<a href="https://gitcode.com/Ascend/taco">TACO</a> - PyTorch的昇腾NPU自定义算子扩展包</span><br>
       <span style="font-size:16px">・<a href="https://gitcode.com/Ascend/torchair">TorchAir</a> - TorchNPU的图模式能力扩展库</span><br>
     </td>
   </tr>
