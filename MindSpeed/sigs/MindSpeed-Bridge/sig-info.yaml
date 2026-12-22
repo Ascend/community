@@ -34,6 +34,7 @@ repositories:
   - gitcode_id: daixzh
   - gitcode_id: Rostellaria
   - gitcode_id: TianyuGuo
+  - gitcode_id: wxy1105
   entry_configs:
   - path:
     - docs
@@ -64,3 +65,4 @@ repositories:
     - gitcode_id: zhyebin01
     - gitcode_id: LinShua
     - gitcode_id: TianyuGuo
+    - gitcode_id: wxy1105
