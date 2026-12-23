@@ -166,7 +166,7 @@ repositories:
     - gitcode_id: chenyuanming008
     - gitcode_id: xiangjie10
 - repo:
-  - Ascend/AscendGraphAgent
+  - Ascend/MindSDK-GraphAgent
   committers: 
     - gitcode_id: yihao1234 
       name: 易浩

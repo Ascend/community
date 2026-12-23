@@ -7,12 +7,12 @@ committers: []
 reviewers: []
 repositories:
 - repo:
-  - Ascend/IndexSDK
-  - Ascend/MultimodalSDK
-  - Ascend/faiss
+  - Ascend/MindSDK-Index
+  - Ascend/MindSDK-Multimodal
+  - Ascend/faiss-ascend
   - Ascend/MindInferenceService
-  - Ascend/RAGSDK
-  - Ascend/text-embeddings-inference
+  - Ascend/MindSDK-RAG
+  - Ascend/text-embeddings-inference-ascend
   committers:
   - gitcode_id: yihao1234
     name: 易浩
@@ -57,7 +57,7 @@ repositories:
     - gitcode_id: chenyuanming008
     - gitcode_id: xiangjie10
 - repo:
-  - Ascend/VisionSDK
+  - Ascend/MindSDK-Vision
   committers:
   - gitcode_id: xiangjie10
     name: 向杰
