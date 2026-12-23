@@ -64,6 +64,9 @@ repositories:
   - gitcode_id: qq_64242180
   - gitcode_id: Linyaokai
   - gitcode_id: littleboyyoh
+  - gitcode_id: ghs_huawei
+  - gitcode_id: lbyyyyyyyyyy
+  - gitcode_id: m0_66365099
   branch_configs:
   - branch:
     - branch_v6.0.0
