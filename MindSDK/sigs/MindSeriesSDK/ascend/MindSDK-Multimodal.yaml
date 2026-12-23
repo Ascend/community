@@ -1,5 +1,6 @@
-name: MultimodalSDK
-description: MultimodalSDK
+name: MindSDK-Multimodal
+rename_from: MultimodalSDK
+description: MindSDK-Multimodal是面向昇腾设备优化的多模态大模型推理预处理加速套件。
 type: public
 branches:
   - name: master

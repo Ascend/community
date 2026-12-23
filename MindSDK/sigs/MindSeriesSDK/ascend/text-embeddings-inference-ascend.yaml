@@ -1,4 +1,5 @@
-name: text-embeddings-inference
+name: text-embeddings-inference-ascend
+rename_from: text-embeddings-inference
 description: fork开源text-embeddings-inference，提供昇腾NPU加速能力。
 type: public
 branches:

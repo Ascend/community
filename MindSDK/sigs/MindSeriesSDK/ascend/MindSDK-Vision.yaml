@@ -1,4 +1,5 @@
-name: VisionSDK
+name: MindSDK-Vision
+rename_from: VisionSDK
 description: 面向图片和视频视觉分析的SDK，提供了基本的视频、图像智能分析能力及编程框架
 type: public
 branches:

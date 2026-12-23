@@ -1,4 +1,5 @@
-name: faiss
+name: faiss-ascend
+rename_from: faiss
 description: fork开源faiss，提供向量检索NPU加速能力。
 type: public
 branches:

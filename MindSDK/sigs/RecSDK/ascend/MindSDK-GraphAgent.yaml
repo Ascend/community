@@ -1,0 +1,7 @@
+name: MindSDK-GraphAgent
+rename_from: AscendGraphAgent
+description: MindSDK-GraphAgent是面向Ascend NPU模型的Agent驱动图优化引擎
+type: public
+branches:
+  - name: master
+    type: protected
