@@ -45,6 +45,7 @@ repositories:
   - gitcode_id: kresna
   - gitcode_id: kang-ingu
   - gitcode_id: codeer1
+  - gitcode_id: l00814797
 
   reviewers:
   - gitcode_id: ccdedreams
