@@ -30,6 +30,7 @@ repositories:
     - gitcode_id: renyujin
     - gitcode_id: wanglijun55
     - gitcode_id: xuyun15
+    - gitcode_id: fft1374
     reviewers:
     - gitcode_id: liudingwen
     - gitcode_id: wzyly
@@ -116,6 +117,7 @@ repositories:
     committers:
     - gitcode_id: chenrayray
     - gitcode_id: zyw-hw
+    - gitcode_id: fft1374
     reviewers:
     - gitcode_id: huangjingwei
 - repo:
@@ -141,6 +143,7 @@ repositories:
     - gitcode_id: renyujin
     - gitcode_id: wanglijun55
     - gitcode_id: xuyun15
+    - gitcode_id: fft1374
     reviewers:
     - gitcode_id: liudingwen
     - gitcode_id: wzyly
@@ -161,6 +164,7 @@ repositories:
     committers:
     - gitcode_id: chenrayray
     - gitcode_id: zyw-hw
+    - gitcode_id: fft1374
     reviewers:
     - gitcode_id: liudingwen
     - gitcode_id: wzyly
