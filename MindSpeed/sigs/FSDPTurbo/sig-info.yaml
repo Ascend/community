@@ -25,6 +25,8 @@ repositories:
   - gitcode_id: ye_qm
   - gitcode_id: vasileone
   - gitcode_id: yaoyaoxu
+  - gitcode_id: lihaozhe777
+  - gitcode_id: guihaowen666
   entry_configs:
   - path:
     - docs
