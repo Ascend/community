@@ -47,6 +47,7 @@ repositories:
   - gitcode_id: codeer1
   - gitcode_id: l00814797
   - gitcode_id: nocarend
+  - gitcode_id: MrZhuyuan
 
   reviewers:
   - gitcode_id: ccdedreams
@@ -90,6 +91,7 @@ repositories:
   - gitcode_id: kang-ingu
   - gitcode_id: codeer1
   - gitcode_id: nocarend
+  - gitcode_id: MrZhuyuan
 
   entry_configs:
   - path:  
