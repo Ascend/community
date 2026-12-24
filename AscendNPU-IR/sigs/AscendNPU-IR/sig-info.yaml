@@ -46,6 +46,7 @@ repositories:
   - gitcode_id: kang-ingu
   - gitcode_id: codeer1
   - gitcode_id: l00814797
+  - gitcode_id: nocarend
 
   reviewers:
   - gitcode_id: ccdedreams
@@ -88,6 +89,8 @@ repositories:
   - gitcode_id: kresna
   - gitcode_id: kang-ingu
   - gitcode_id: codeer1
+  - gitcode_id: nocarend
+
   entry_configs:
   - path:  
     - docs
