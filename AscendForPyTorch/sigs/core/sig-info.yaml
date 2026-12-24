@@ -95,12 +95,20 @@ repositories:
     - gitcode_id: fft1374
     - gitcode_id: wjlflyer
   - path:
+    - third_party/mstx
+    - third_party/mspti
+    - third_party/acl/inc/profiling
     - torch_npu/profiler
     - torch_npu/csrc/profiler
     - torch_npu/csrc/toolkit/profiler
+    - "torch_npu/csrc/framework/interface/Ms*Interface.*"
+    - torch_npu/npu/mstx.py
+    - torch_npu/utils/profiler.py
     - torch_npu/contrib/transfer_to_npu.py
+    - torch_npu/_init/patches/profiler_patches.py
     committers:
     - gitcode_id: chenhao_1209
+    - gitcode_id: tangmengcheng
     - gitcode_id: wangchao285
     - gitcode_id: li_jing_hw
     - gitcode_id: liangsongwei
@@ -116,6 +124,7 @@ repositories:
     - gitcode_id: ffmh
     reviewers:
     - gitcode_id: chenhao_1209
+    - gitcode_id: tangmengcheng
     - gitcode_id: wangchao285
     - gitcode_id: li_jing_hw
     - gitcode_id: liangsongwei
