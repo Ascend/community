@@ -271,9 +271,13 @@ repositories:
   - gitcode_id: qq_43310834
   - gitcode_id: tabrisling
   - gitcode_id: xiangyunwu
+  - gitcode_id: mompccc
+  - gitcode_id: haoyuanL
   reviewers:
   - gitcode_id: haizaibali
   - gitcode_id: qq_43310834
   - gitcode_id: tabrisling
   - gitcode_id: xiangyunwu
+  - gitcode_id: mompccc
+  - gitcode_id: haoyuanL
   entry_configs: []
