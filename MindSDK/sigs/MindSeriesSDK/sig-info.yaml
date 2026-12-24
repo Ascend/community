@@ -9,7 +9,7 @@ repositories:
 - repo:
   - Ascend/MindSDK-Index
   - Ascend/MindSDK-Multimodal
-  - Ascend/faiss-ascend
+  - Ascend/faiss
   - Ascend/MindInferenceService
   - Ascend/MindSDK-RAG
   - Ascend/text-embeddings-inference-ascend
