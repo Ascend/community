@@ -1,6 +1,0 @@
-name: MindStudio-CI
-description: MindStudio CI
-type: public
-branches:
-  - name: master
-    type: protected

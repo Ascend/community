@@ -71,3 +71,17 @@ repositories:
     - Ascend/infrastructure
     - Ascend/.gitcode
     - Ascend/ci-infra
+  - repo:
+    - Ascend/MindStudio-CI
+    committers:
+    - gitcode_id: AvadaKedavrua
+      name: 刘家旺
+      email: liujiawang11@huawei.com
+    - gitcode_id: panyj1993
+      name: 潘杨杰
+      email: panyangjie@huawei.com
+    - gitcode_id: A1streomeria
+      name: 李冠池
+      email: liguanchi@h-partners.com
+    - gitcode_id: Leexp123
+    - gitcode_id: EvoMoment37
