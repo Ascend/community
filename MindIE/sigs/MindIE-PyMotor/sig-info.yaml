@@ -105,6 +105,15 @@ repositories:
   - gitcode_id: linjiayu02
     name: 林佳煜
     email: 582160953@qq.com
+  - gitcode_id: jicheng27
+    name: 吉城
+    email: jicheng27@huawei.com
+  - gitcode_id: xuanwei66
+    name: 许安伟
+    email: xuanwei5@huawei.com
+  - gitcode_id: aower
+    name: 胡季傲
+    email: hujiao12@huawei.com
 
   # 目录级权限配置
   entry_configs:
@@ -140,6 +149,7 @@ repositories:
       email: gaopeng140@huawei.com
     reviewers: *motor_reviewers
   - path:
+    - .agents
     - motor/common
     - motor/config
     committers:
