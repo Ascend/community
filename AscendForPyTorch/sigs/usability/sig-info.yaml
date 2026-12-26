@@ -121,6 +121,38 @@ repositories:
     reviewers:
     - gitcode_id: huangjingwei
 - repo:
+  - Ascend/torchtitan-ascend
+  - Ascend/torchft-ascend
+  - Ascend/torchao-ascend
+  - Ascend/taco
+  entry_configs:
+  - path:
+    - docs
+    - "*.md"
+    - "**/*.md"
+    committers:
+    - gitcode_id: chenrayray
+    - gitcode_id: zyw-hw
+    - gitcode_id: chengpeng25
+    - gitcode_id: rmch
+    - gitcode_id: htchu
+    - gitcode_id: daifu1234567
+    - gitcode_id: ffmh
+    - gitcode_id: liangsongwei
+    - gitcode_id: li_jing_hw
+    - gitcode_id: renyujin
+    - gitcode_id: wanglijun55
+    - gitcode_id: xuyun15
+    - gitcode_id: fft1374
+    reviewers:
+    - gitcode_id: liudingwen
+    - gitcode_id: wzyly
+    - gitcode_id: lee_jihae
+    - gitcode_id: LQ1206
+    - gitcode_id: molly123321
+    - gitcode_id: lyx324521
+    - gitcode_id: huangjingwei
+- repo:
   - Ascend/op-plugin
   entry_configs:
   - path:
