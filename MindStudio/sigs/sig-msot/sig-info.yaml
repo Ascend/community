@@ -54,3 +54,31 @@ repositories:
   - gitcode_id: gcw_kkJlVrFB
   - gitcode_id: Icaret
   - gitcode_id: bowen-wu
+- repo:
+  - Ascend/mspyprof
+  committers:
+  - gitcode_id: wiyr0
+  - gitcode_id: went_code
+  - gitcode_id: gong-siwei
+  - gitcode_id: yan_yw
+  - gitcode_id: MTQ999
+  - gitcode_id: lishuokp31
+  - gitcode_id: ssq0404
+  reviewers:
+  - gitcode_id: wiyr0
+  - gitcode_id: went_code
+  - gitcode_id: gong-siwei
+  - gitcode_id: yan_yw
+  - gitcode_id: zzzsss1234
+  - gitcode_id: MTQ999
+  - gitcode_id: liusa002
+  - gitcode_id: RainbowWhp
+  - gitcode_id: zsz_wlf
+  - gitcode_id: lishuokp31
+  - gitcode_id: h-glue
+  - gitcode_id: xzm123
+  - gitcode_id: luyq11
+  - gitcode_id: gcw_66CitmED
+  - gitcode_id: recovercure
+  - gitcode_id: qq_43617569
+  - gitcode_id: ssq0404
