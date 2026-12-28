@@ -72,6 +72,7 @@ repositories:
     - gitcode_id: LiNuohang
     - gitcode_id: shi-yufeng99
     - gitcode_id: stonexxx
+    - gitcode_id: gavinwang269
 - repo:
   - Ascend/torchair
   committers:
