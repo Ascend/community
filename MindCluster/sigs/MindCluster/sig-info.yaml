@@ -30,6 +30,7 @@ repositories:
   - gitcode_id: shanyuelanhua
   - gitcode_id: yangjingyao
   - gitcode_id: maybeclear
+  - gitcode_id: RobustJay
   reviewers:
   - gitcode_id: swagglian_gitcode
   - gitcode_id: wuqiangroy
