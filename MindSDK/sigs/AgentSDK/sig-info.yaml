@@ -7,7 +7,7 @@ committers: []
 reviewers: []
 repositories:
 - repo:
-  - Ascend/AgentSDK
+  - Ascend/MindSDK-Agent
   committers:
   - gitcode_id: yujinzheng
     name: 于金正

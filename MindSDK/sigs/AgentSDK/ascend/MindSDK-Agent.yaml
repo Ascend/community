@@ -1,5 +1,6 @@
-name: AgentSDK
-description: AgentSDK
+name: MindSDK-Agent
+rename_from: AgentSDK
+description: MindSDK-Agent
 type: public
 branches:
   - name: master
