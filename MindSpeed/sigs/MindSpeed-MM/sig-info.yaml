@@ -15,6 +15,7 @@ repositories:
   - gitcode_id: bigdog1206
   - gitcode_id: yaoyaoxu
   - gitcode_id: young256
+  - gitcode_id: LinMingZhe
   reviewers:
   - gitcode_id: yaoyaoxu
   - gitcode_id: LinMingZhe
@@ -58,6 +59,7 @@ repositories:
     - gitcode_id: bigdog1206
     - gitcode_id: ghoshaw
     - gitcode_id: yaoyaoxu
+    - gitcode_id: LinMingZhe
     reviewers:
     - gitcode_id: lee_jihae
     - gitcode_id: Xin_811263
