@@ -106,6 +106,7 @@ repositories:
     - gitcode_id: jimmyisme1
     - gitcode_id: shi-yufeng99
     - gitcode_id: stonexxx
+    - gitcode_id: gavinwang269
   - path:
     - ".ci"
     - ".devcontainer"
