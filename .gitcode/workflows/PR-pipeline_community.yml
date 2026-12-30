@@ -1,0 +1,152 @@
+name: PR-pipeline_community
+
+concurrency:
+  max: 5
+  exceed-action: QUEUE
+  enable: true
+  preemption:
+    enable: true
+    events: [mr_id]
+
+on:
+  pull_request_target:
+    types: [open, reopen, update]
+    branches: ['**']
+
+  pr_comment:
+    types: [created]
+    keyword: '^(?:/)?(?:compile|retest)$'
+
+  pull_request_comment:
+    types: [created]
+    branches: ['**']
+    comments: ['^(?:/)?(?:compile|retest)$']
+
+  workflow_dispatch:
+
+env:
+  GITCODE_NAMESPACE: ${{ atomgit.repository_owner || atomgit.event.repository.namespace.path || 'Ascend' }}
+  GITCODE_PROJECT: ${{ atomgit.event.repository.name || 'community' }}
+  PR_ID: ${{ atomgit.event.pull_request.number }}
+  TARGET_BRANCH: ${{ atomgit.event.pull_request.base.ref || 'master' }}
+
+stages:
+  stage_1:
+    name: pre
+    select: selected_by_default
+    jobs:
+      associate_pr_comment:
+        name: associate_pr_comment
+        if: ${{ atomgit.event_name != 'workflow_dispatch' }}
+        runs-on: [ self-hosted, default, x86, cpu=2 ]
+        permissions:
+          project: read
+          repository: read
+          pr: write
+          note: write
+          action: read
+        container:
+          image: swr.cn-north-4.myhuaweicloud.com/atlas-ci/common:latest
+        steps:
+          - name: associate-pr-comment
+            uses: associate-pr-comment
+            continue-on-error: true
+          - name: pre_pipeline
+            id: pre_pipeline
+            uses: cann/.gitcode/actions/pre-pipeline@689551d6b29a77d8c2a005b8f1b3883db24820ef
+            with:
+              owner: ${{ env.GITCODE_NAMESPACE }}
+              repo: ${{ env.GITCODE_PROJECT }}
+              pr_number: ${{ atomgit.event.pull_request.number }}
+              token: ${{ atomgit.token }}
+              apply_label: 'true'
+              run_url: https://gitcode.com/${{ env.GITCODE_NAMESPACE }}/${{ env.GITCODE_PROJECT }}/actions/runs/${{ atomgit.workflow_run_id }}
+
+  stage_2:
+    name: Check
+    select: selected_by_default
+    jobs:
+      check_community:
+        name: check_community
+        runs-on: [ self-hosted, default, x86, cpu=2 ]
+        permissions:
+          project: read
+          repository: read
+          pr: read
+          action: read
+        container:
+          image: swr.cn-north-4.myhuaweicloud.com/atlas-ci/common:latest
+        env:
+          GIT_CONFIG_COUNT: "0"
+          GIT_CONFIG_PARAMETERS: ""
+        steps:
+          - name: checkout_pr
+            uses: checkout
+            with:
+              ref: ${{ atomgit.event.pull_request.merge_commit_sha || atomgit.sha || 'master' }}
+              fetch-depth: 0
+              allow-unsafe-pr-checkout: true
+          - name: run_gate_check
+            uses: Ascend/ci-infra/.gitcode/actions/community-gate@a5bc245dfa1d56934c63c4d9a96ae21d9c142b2c
+            with:
+              mode: check
+              profile: ascend-public
+              token: ${{ atomgit.token }}
+              namespace: ${{ env.GITCODE_NAMESPACE }}
+              project: ${{ env.GITCODE_PROJECT }}
+              pr_id: ${{ atomgit.event.pull_request.number }}
+              target_branch: ${{ env.TARGET_BRANCH }}
+              run_id: ${{ atomgit.workflow_run_id }}
+              result_output: .gate-result/result.md
+          - name: upload_gate_result
+            if: ${{ always() }}
+            uses: upload-artifact
+            with:
+              name: gate-result
+              path: .gate-result/result.md
+
+post:
+  jobs:
+    report_result:
+      name: report_result
+      if: ${{ always() && atomgit.event_name != 'workflow_dispatch' }}
+      runs-on: [ self-hosted, default, x86, cpu=2 ]
+      permissions:
+        project: read
+        repository: read
+        pr: write
+        note: write
+        action: read
+      container:
+        image: swr.cn-north-4.myhuaweicloud.com/atlas-ci/common:latest
+      env:
+        GIT_CONFIG_COUNT: "0"
+        GIT_CONFIG_PARAMETERS: ""
+      steps:
+        - name: query_pipeline
+          id: query_pipeline
+          uses: cann/.gitcode/actions/query-pipeline@689551d6b29a77d8c2a005b8f1b3883db24820ef
+          with:
+            owner: ${{ env.GITCODE_NAMESPACE }}
+            repo: ${{ env.GITCODE_PROJECT }}
+            run_id: ${{ atomgit.workflow_run_id }}
+            token: ${{ atomgit.token }}
+            pr_number: ${{ atomgit.event.pull_request.number }}
+            apply_label: 'true'
+        - name: download_gate_result
+          uses: download-artifact
+          continue-on-error: true
+          with:
+            name: gate-result
+            path: /tmp/gate-result
+        - name: comment_check_result
+          uses: Ascend/ci-infra/.gitcode/actions/community-gate@a5bc245dfa1d56934c63c4d9a96ae21d9c142b2c
+          with:
+            mode: comment
+            token: ${{ atomgit.token }}
+            namespace: ${{ env.GITCODE_NAMESPACE }}
+            project: ${{ env.GITCODE_PROJECT }}
+            pr_id: ${{ atomgit.event.pull_request.number }}
+            run_id: ${{ atomgit.workflow_run_id }}
+            check_job_name: check_community
+            result_dir: /tmp/gate-result
