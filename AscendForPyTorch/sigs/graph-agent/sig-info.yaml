@@ -1,0 +1,28 @@
+name: graph-agent
+description: 是面向图模式与多智能体（LLM Agent）方向的特别兴趣小组，聚焦昇腾 NPU 上图模式（torch.compile/Dynamo/FX graph）优化与多智能体驱动的算子生成、图融合与编译后端方向。
+mailing_list: NA
+meeting_url: NA
+mentors: []
+repositories:
+  - repo:
+    - Ascend/MindSDK-GraphAgent
+    committers:
+    - gitcode_id: u011801161
+      name: 黄诗磊
+    - gitcode_id: LucciC
+      name: 崔良铖
+    - gitcode_id: daifu
+      name: 戴芙
+    - gitcode_id: li-da-xiong
+      name: 李雄
+    - gitcode_id: lihao_huawei
+      name: 李浩
+    - gitcode_id: yihao1234
+      name: 易浩
+    - gitcode_id: liyifan610
+      name: 李一凡
+    - gitcode_id: spangebobo
+      name: 龙万彬
+    reviewers:
+    - gitcode_id: u011801161
+      name: 黄诗磊

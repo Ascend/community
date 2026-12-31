@@ -80,3 +80,11 @@ sigs:
         email: fanaoxiang@huawei.com
       - gitcode_id: zZ18566236246
         email: zhangxinjia@huawei.com
+  - sig_name: graph-agent
+    maintainers:
+      - gitcode_id: u011801161
+        email: huangshilei3@huawei.com
+      - gitcode_id: rmch
+        email: chenruimin2@huawei.com
+      - gitcode_id: Atomo
+        email: love.song@huawei.com

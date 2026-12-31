@@ -1,0 +1,6 @@
+name: MindSDK-GraphAgent
+description: 昇腾 NPU 上图模式（torch.compile/Dynamo/FX graph）优化与多智能体驱动的算子生成、图融合、编译后端开源仓。
+type: public
+branches:
+  - name: master
+    type: protected
