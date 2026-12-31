@@ -1,0 +1,6 @@
+name: MindStudio-Ops-Modeling
+description: MindStudio-Ops-Modeling（msOpModeling）昇腾算子算法建模工具，基于TileSim基础能力，支持理论（Roofline）与工程（Tile 级仿真）双模预测，可通过JSON评估内置算子或DSL扩展自定义算子，免上板高精度预估性能。
+type: public
+branches:
+  - name: master
+    type: protected

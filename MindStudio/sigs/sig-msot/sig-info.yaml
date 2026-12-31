@@ -82,3 +82,28 @@ repositories:
   - gitcode_id: recovercure
   - gitcode_id: qq_43617569
   - gitcode_id: ssq0404
+- repo:
+  - Ascend/msopmodeling
+  committers:
+  - gitcode_id: wiyr0
+  - gitcode_id: uniteone001
+  - gitcode_id: went_code
+  - gitcode_id: gong-siwei
+  - gitcode_id: yan_yw
+  - gitcode_id: xiabingli1996
+  - gitcode_id: XingkaiWang
+  - gitcode_id: wowenjie
+  - gitcode_id: MTQ999
+  reviewers:
+  - gitcode_id: wiyr0
+  - gitcode_id: went_code
+  - gitcode_id: gong-siwei
+  - gitcode_id: yan_yw
+  - gitcode_id: xiabingli1996
+  - gitcode_id: XingkaiWang
+  - gitcode_id: ZhangZGC
+  - gitcode_id: shane_hxl
+  - gitcode_id: wowenjie
+  - gitcode_id: MTQ999
+  - gitcode_id: qq_43617569
+  - gitcode_id: gcw_66CitmED
